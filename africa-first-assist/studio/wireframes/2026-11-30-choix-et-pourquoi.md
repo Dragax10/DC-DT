@@ -40,3 +40,22 @@ Sources : revue critique du 30/11 (reviews/2026-11-30-flows-journeys-storyboards
 - **Une page « Screen flow »** : les écrans clés de gauche à droite, dans l'ordre de la journey J1, reliés par des flèches, avec les embranchements nommés. C'est la page à montrer.
 - **Un prototype cliquable** sur le chemin principal : SOS → Demande envoyée → sécurité → compléments → suivi → arrivée → dossier clos.
 - **Pourquoi.** Des directeurs comprennent mieux en touchant un parcours qu'en lisant un diagramme. Les notes répondent à « pourquoi c'est comme ça » sans que vous ayez à tout dire à l'oral.
+
+## 5. Révision après les notes du responsable (30/11, notes Figma)
+
+### 5.1 Le SOS, seule porte d'entrée de l'aide
+- **Choix.** Un toucher sur SOS envoie l'alerte (identité, contrat, position, heure). L'écran S02 devient le carrefour : **Appeler maintenant**, **Être rappelé par AFA** (délai estimé), **Continuer par chat**. La barre d'aide à trois boutons est supprimée de tous les écrans. « Je ne peux pas téléphoner » disparaît : le chat est le canal sans voix.
+- **Pourquoi.** Note du responsable : trois portes séparées dispersent l'aide. Une seule porte est plus simple à apprendre et à retrouver sous stress (heuristique 6, reconnaître plutôt que se souvenir). Le chat couvre le besoin des personnes sourdes ou malentendantes (standards 3.6).
+- **Pendant l'attente.** Le chat reste ouvert pendant la prestation. Le suivi (F03) garde un accès « Chat » et un accès « Appeler », liés à la même demande.
+- **Reste une question pour AFA.** Qui répond dans le chat : une personne, un bot, ou un bot puis une personne ? (métier, opérations)
+
+### 5.2 Le chatbot Al Amana, source de vérité pour la déclaration
+- **Choix.** Les questions de F02 suivent l'ordre du chatbot : position, identité, pour qui, événement, date, téléphone, contrôle des doublons, récapitulatif, référence, un chargé reprend l'échange (avec SMS).
+- **Dans l'app.** L'identité et le téléphone sont déjà connus : ils sont affichés préremplis, à confirmer ou modifier, pas ressaisis (standards 3.2, on ne redemande pas ce qu'AFA sait).
+- **Ce qui n'est pas dans le chatbot est marqué « Proposition »** : reprise d'un brouillon, « voici ce que nous savons », cas non couvert expliqué, récit libre, document, événements véhicule et voyage (périmètre « application complète » du brief). Modifier et Recommencer ne sont pas des propositions : c'est une décision du responsable (27/11).
+- **Pourquoi.** Le métier connaît ce parcours et l'a déjà validé avec un partenaire. Partir de lui réduit le risque ; les écarts sont visibles et discutables un par un.
+
+### 5.3 Une étape document, générique et facultative
+- **Choix.** Une étape « Ajouter un document (facultatif) » dans le chat, avant le récapitulatif : Prendre une photo, Choisir un fichier, Plus tard. Générique, sans liste par événement. Marquée « Proposition ».
+- **Pourquoi.** Le chatbot Al Amana ne demande aucun document (vérifié dans la démo) : rien à copier. Une étape générique montre l'intention sans inventer la liste des pièces, qui appartient à AFA. « Plus tard » évite de bloquer une déclaration urgente (Baymard, GOV.UK : dire pourquoi, accepter la photo, permettre de revenir).
+- **Question pour AFA.** Quels documents pour quel événement, et à quel moment ?

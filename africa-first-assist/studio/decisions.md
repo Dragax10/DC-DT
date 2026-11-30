@@ -78,3 +78,10 @@
 - Other review fixes applied in the wireframes: exits on every end, missing states, proposals marked, fixed arrival time instead of a ticking countdown, one noun "dossier".
 - Wireframes in a new Figma file in the IRIS team, with a kit page copying Figkit's styling (Figkit components are local, not published).
 - Whys: wireframes/2026-11-30-choix-et-pourquoi.md. Screen list: wireframes/2026-11-30-ecrans-F01-F03.md.
+
+## 2026-11-30 · Wireframe revision after the lead's Figma notes
+- Decided by: studio lead (notes in Figma, plan confirmed in chat).
+- SOS is the single entry point for help: one tap sends the alert, then S02 offers Appeler maintenant / Être rappelé / Continuer par chat. The three-button help bar is removed everywhere; "Je ne peux pas téléphoner" is replaced by the chat. Chat stays available during the service; tracking keeps one Chat and one Appeler access for the same request.
+- The Al Amana chatbot is the source of truth for the declaration: F02 follows its order (location, ID, who, event, date, phone, duplicate, summary, reference, agent takes over). Anything not in the chatbot is marked as a proposal.
+- One generic, optional document step ("Ajouter un document (facultatif)"), marked as a proposal; the chatbot asks for no documents.
+- Whys: wireframes/2026-11-30-choix-et-pourquoi.md §5.
