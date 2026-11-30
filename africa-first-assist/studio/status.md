@@ -160,3 +160,4 @@ Merged from roadmap §9.2 and the 2026-11-17 list (desk review Part D). Website-
 - Lead's verdict: the work is a bit out of context. On hold until the lead sends a clean brief based on the specs and user stories.
 - Nothing more to change in Figma, the screen list or the whys doc until then. Coded prototype not started.
 - 30/11: user stories board created in Notion (23 stories + 5 "À découvrir"). Waiting for the lead's review, ideas and sketches. Wireframes and the coded prototype wait for validated stories.
+- 30/11: high-priority stories reviewed by the lead. 13 validated (US-1, 3, 4, 6, 8, 9, 11, 12, 13, 14, 15, 19, 20); US-2 back to review with its justification; US-5 (death) and US-7 (chat entry points) "À corriger" pending the lead's answer; US-24 and US-25 keep "À découvrir" with provisional answers (AI chat; estimated delay, no map).
