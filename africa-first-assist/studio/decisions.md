@@ -112,3 +112,9 @@
 ## 2026-11-30 · Death: adapted path, close to the chatbot
 - Decided by: studio lead ("parcours adapté mais pas loin de l'existant").
 - Death keeps the Al Amana chatbot steps (one event among four, same questions). Only the tone (sober texts), pace (no timer), human help (call and callback visible at each step) and aftermath (no commercial or personal notifications) are adapted. No separate flow. Notion card US-5 updated and validated.
+
+## 2026-11-30 · Lead's comments on wireframes v2 (Figma page 10)
+- Decided by: studio lead (Figma comments).
+- Only one request in progress at a time: the "several requests" state (A04) and its proposal are removed.
+- Add the entry screens before the tracking screen: the SMS from AFA with the two links, and the location-sharing page.
+- The SOS contract-number reminder shows both contracts (Auto and Voyage).
