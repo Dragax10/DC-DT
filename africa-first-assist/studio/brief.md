@@ -59,6 +59,9 @@ On classe par **événement**, pas par contrat : un contrat voyage peut couvrir 
 - Quand plusieurs contrats couvrent le même événement, lequel s'applique et qui décide ? (métier)
 - Qui répond dans le chat : un bot, une personne, ou un bot puis une personne ? (métier, opérations)
 - Quelles notifications sont autorisées, et avec quel consentement ? (juridique)
+- L'appel SOS ne transmet rien : comment une demande se rattache-t-elle au compte de la personne dans l'app ? (informatique, juridique)
+- Que transmettent la demande de rappel et le chat au plateau (numéro, identité) ? (informatique, juridique)
+- Numéros au format international et coût de l'appel depuis l'étranger : qui le paie ? (opérations)
 
 ## Plan de travail
 1. Standards de travail (studio/standards.md)

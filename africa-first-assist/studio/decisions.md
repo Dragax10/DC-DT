@@ -124,3 +124,9 @@
 - Figma "AFA · Wireframes", page 10 (36:2): A01, L02, L02 state 2, L01, A02, A03, S01–S04 validated as drawn, including: no bottom bar inside the SOS flow (S03, S04); label "Urgence" under the SOS button; the contract card stays under the "En cours" block; the 4 "Autres actions" (Déclarer un sinistre, Retrouver un dossier, Mes bénéficiaires, Mon attestation).
 - Items that depend on AFA stay tagged: position page as web or app, SMS wording, assistance and emergency numbers, callback routing.
 - Next: critic review of page 10, then the Sinistres tab (chat declaration, history).
+
+## 2026-11-30 · Critic fixes on wireframes v2 approved
+- Decided by: studio lead ("oky").
+- Apply now on page 10: callback confirmation and failure screens (blocking), S02 in conditional wording with "Je n'ai pas pu joindre l'assistance", "En danger ?" emergency line at the top of the SOS sheet, one name "SOS" (no "Urgence" label), no "panne" under "Déclarer un sinistre", chat option says it is an automatic assistant, SOS circle no longer hides content.
+- To AFA's question list: how a request is linked to the user's account when the call carries no data; what the callback and the chat transmit; international number format and roaming cost.
+- Missing states (first launch, no/expired contract, location refused, expired link, no network, unanswered callback, request finished) drawn after the Sinistres tab.
