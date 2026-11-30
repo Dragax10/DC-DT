@@ -108,3 +108,7 @@
 - Decided by: studio lead.
 - Declaring a claim is its own entry on the home screen, not part of the SOS. The SOS (call, callback, chat) is for urgent help; its chat is not the claim declaration.
 - Chat entry points: "Déclarer un sinistre" (home), an ongoing case, and the SOS chat for urgent help. Notion card US-7 updated and validated.
+
+## 2026-11-30 · Death: adapted path, close to the chatbot
+- Decided by: studio lead ("parcours adapté mais pas loin de l'existant").
+- Death keeps the Al Amana chatbot steps (one event among four, same questions). Only the tone (sober texts), pace (no timer), human help (call and callback visible at each step) and aftermath (no commercial or personal notifications) are adapted. No separate flow. Notion card US-5 updated and validated.
