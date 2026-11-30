@@ -103,3 +103,8 @@
 - Decided by: studio lead.
 - The SOS button (on every screen) opens three options: Appeler (phone call to the desk), Être rappelé (callback), Chat (AI, like the Al Amana chatbot). The chat is therefore also reachable from the SOS.
 - Open for AFA IT: a callback request and the chat both need to reach the desk with at least a phone number, while a plain call carries no data. How does a callback request reach the desk?
+
+## 2026-11-30 · "Déclarer un sinistre" is separate from the SOS
+- Decided by: studio lead.
+- Declaring a claim is its own entry on the home screen, not part of the SOS. The SOS (call, callback, chat) is for urgent help; its chat is not the claim declaration.
+- Chat entry points: "Déclarer un sinistre" (home), an ongoing case, and the SOS chat for urgent help. Notion card US-7 updated and validated.
