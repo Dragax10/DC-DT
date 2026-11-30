@@ -47,7 +47,7 @@ Un pattern nouveau doit être signalé comme tel et testé en priorité.
 
 ### 3.3 SOS et timeline de la prestation
 - Le SOS est accessible partout, en un geste, même sans compte.
-- Le SOS envoie automatiquement au plateau : identité, contrat, position. Le client n'a pas à tout raconter.
+- Le SOS est un appel au plateau. L'app n'envoie aucune donnée ; le plateau envoie un lien de partage de position et un lien de suivi (correction du 30/11).
 - Après le SOS, une **timeline de la prestation** montre chaque étape : demande reçue, prise en charge, prestataire en route, arrivée, clôture. Chaque étape a une heure.
 - Le rouge #981222 est réservé au SOS.
 - Aucun délai, réseau faible ou GPS absent ne bloque la demande d'aide.

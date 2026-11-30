@@ -16,7 +16,7 @@ Déclarer un sinistre demande un appel et un long récit d'informations que l'AF
 Le studio conçoit **l'application complète**. AFA choisira ensuite son MVP dans ce périmètre. Le minimum attendu : tout ce que couvre le chatbot Al Amana (nouvelle demande et suivi, pour soi ou un proche, maladie, accident ou blessure, hospitalisation, décès, contrôle des doublons, récapitulatif avec référence).
 
 ## Ce que fait l'application
-1. **Bouton SOS** (insistance forte du métier) : un geste lance la demande. L'application envoie directement au plateau l'identité, le contrat et la position. Le client n'a pas à tout raconter.
+1. **Bouton SOS** (insistance forte du métier) : un geste lance l'appel au plateau. L'application n'envoie aucune donnée et le plateau ne sait pas qui appelle, même depuis l'app. Pendant l'appel, le plateau envoie à la personne un lien de partage de position et un lien de suivi (correction du responsable, 30/11).
 2. **Déclarer un sinistre en chat** (style Lemonade), ouvert à la demande. Modifier une réponse et recommencer sont toujours possibles ; rien n'est envoyé avant confirmation. La conversation doit être fiable et rassurante.
 3. **Timeline de la prestation, comme une livraison** : après le SOS, la déclaration ou un lien envoyé par la plateforme sinistres, le client suit chaque étape avec son heure et le temps restant. La carte du prestataire est une option, seulement si AFA reçoit sa position (décision du 27/11).
 4. **Appeler l'assistance, toujours** : sur chaque écran, avec la possibilité d'être rappelé.
@@ -49,7 +49,7 @@ On classe par **événement**, pas par contrat : un contrat voyage peut couvrir 
 ## Contraintes
 - WCAG 2.2 AA ; français et arabe (droite à gauche).
 - Couleurs AFA : bleu #006FB1, marine #1F4E80 ; rouge #981222 réservé au SOS.
-- Envoi automatique des données au plateau : faisabilité technique à étudier avec l'informatique d'AFA.
+- Aucun envoi de données au plateau par l'application : le SOS est un appel ; position et suivi passent par les liens envoyés par le plateau (30/11).
 
 ## Questions ouvertes pour AFA
 - Comment la plateforme sinistres et le plateau reçoivent-ils les données aujourd'hui ? (informatique)

@@ -91,3 +91,10 @@
 - User stories written in French in a Notion Kanban board under the project page: "User stories · Application bénéficiaires" (https://app.notion.com/p/428a51fe189881b38c02c282050bb9ea).
 - 23 stories (E1 SOS to E8 Sans application) and 5 "À découvrir" cards, sourced only from the brief (27/11), the kickoff (26/11), the chatbot analysis and decisions up to 27/11. Wireframe choices from 30/11 are not carried over.
 - The lead reviews, corrects, adds ideas and sketches in the cards. Wireframes resume from the validated stories.
+
+## 2026-11-30 · SOS = an ordinary call to the assistance desk
+- Decided by: studio lead (correction).
+- The SOS button calls the desk. The app sends no data, and the desk cannot identify who calls, even from the app. During the call, the desk sends the person a location-sharing link and a tracking link.
+- Consequences: no claim file is created by the app; tracking opens from the desk's link (in the app if installed, else a web page: proposal to check with AFA IT); arrival is an estimated delay, not a live map. Replaces the 27/11 brief line "the app sends identity, contract and location automatically" and the 30/11 "alert on first tap" choice.
+- Lead's notes also recorded: SOS available on every screen (bottom bar); chat answered by AI like the Al Amana chatbot; "for a relative" limited to the contract's beneficiaries; delay estimated from average service times or distance.
+- Notion cards updated: US-1, US-11, US-20.
