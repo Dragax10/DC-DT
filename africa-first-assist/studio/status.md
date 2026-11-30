@@ -148,3 +148,9 @@ Merged from roadmap §9.2 and the 2026-11-17 list (desk review Part D). Website-
 - Personas are hypothetical; feelings and pain points to check in user tests.
 - Next: critic review of flows and journeys, then wireframes for the first AFA meeting (step 4).
 - Storyboards J1–J5 (6 frames each, black-and-white AI illustrations from Figma) on Miro under the journeys. Style approved by the lead. Tracking aligned: steps + time left, map optional (decisions.md). Notes: research/storyboards/README.md.
+
+## 2026-11-30 · Critic review of flows, journeys, storyboards
+- Report: reviews/2026-11-30-flows-journeys-storyboards.md. Verdict: not ready for AFA; 15 findings (3 blocking, 11 important, 1 minor).
+- Blocking: SOS sends nothing until all steps are done (and no cancel); no voice-free human channel (deaf users); F01 "danger immédiat" branch keeps going without a safety check.
+- Storyboard images not checked by the critic (proxy blocks image hosts): manual check needed before any sharing.
+- Next: lead decides which fixes to apply, then screen lists and wireframes F01–F03 in Figma.
