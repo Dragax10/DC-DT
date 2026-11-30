@@ -16,7 +16,7 @@ Déclarer un sinistre demande un appel et un long récit d'informations que l'AF
 Le studio conçoit **l'application complète**. AFA choisira ensuite son MVP dans ce périmètre. Le minimum attendu : tout ce que couvre le chatbot Al Amana (nouvelle demande et suivi, pour soi ou un proche, maladie, accident ou blessure, hospitalisation, décès, contrôle des doublons, récapitulatif avec référence).
 
 ## Ce que fait l'application
-1. **Bouton SOS** (insistance forte du métier) : un geste lance l'appel au plateau. L'application n'envoie aucune donnée et le plateau ne sait pas qui appelle, même depuis l'app. Pendant l'appel, le plateau envoie à la personne un lien de partage de position et un lien de suivi (correction du responsable, 30/11).
+1. **Bouton SOS** (insistance forte du métier), sur tous les écrans : il ouvre trois choix, Appeler, Être rappelé, Chat. Appeler lance l'appel au plateau. L'application n'envoie aucune donnée et le plateau ne sait pas qui appelle, même depuis l'app. Pendant l'appel, le plateau envoie à la personne un lien de partage de position et un lien de suivi (correction du responsable, 30/11).
 2. **Déclarer un sinistre en chat** (style Lemonade), ouvert à la demande. Modifier une réponse et recommencer sont toujours possibles ; rien n'est envoyé avant confirmation. La conversation doit être fiable et rassurante.
 3. **Timeline de la prestation, comme une livraison** : après le SOS, la déclaration ou un lien envoyé par la plateforme sinistres, le client suit chaque étape avec son heure et le temps restant. La carte du prestataire est une option, seulement si AFA reçoit sa position (décision du 27/11).
 4. **Appeler l'assistance, toujours** : sur chaque écran, avec la possibilité d'être rappelé.

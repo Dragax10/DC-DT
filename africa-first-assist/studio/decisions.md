@@ -98,3 +98,8 @@
 - Consequences: no claim file is created by the app; tracking opens from the desk's link (in the app if installed, else a web page: proposal to check with AFA IT); arrival is an estimated delay, not a live map. Replaces the 27/11 brief line "the app sends identity, contract and location automatically" and the 30/11 "alert on first tap" choice.
 - Lead's notes also recorded: SOS available on every screen (bottom bar); chat answered by AI like the Al Amana chatbot; "for a relative" limited to the contract's beneficiaries; delay estimated from average service times or distance.
 - Notion cards updated: US-1, US-11, US-20.
+
+## 2026-11-30 · SOS opens three options
+- Decided by: studio lead.
+- The SOS button (on every screen) opens three options: Appeler (phone call to the desk), Être rappelé (callback), Chat (AI, like the Al Amana chatbot). The chat is therefore also reachable from the SOS.
+- Open for AFA IT: a callback request and the chat both need to reach the desk with at least a phone number, while a plain call carries no data. How does a callback request reach the desk?
