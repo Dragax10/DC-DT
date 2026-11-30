@@ -154,3 +154,8 @@ Merged from roadmap §9.2 and the 2026-11-17 list (desk review Part D). Website-
 - Blocking: SOS sends nothing until all steps are done (and no cancel); no voice-free human channel (deaf users); F01 "danger immédiat" branch keeps going without a safety check.
 - Storyboard images not checked by the critic (proxy blocks image hosts): manual check needed before any sharing.
 - Next: lead decides which fixes to apply, then screen lists and wireframes F01–F03 in Figma.
+
+## 2026-11-30 · Wireframes on hold
+- Figma "AFA · Wireframes" (zu5soLrhCl2QgFV1IIRdXM): F01–F03 drawn, then revised after the lead's notes (S02 hub, help bar removed, F02 in chatbot order). Revision agent stopped just before exporting review screenshots.
+- Lead's verdict: the work is a bit out of context. On hold until the lead sends a clean brief based on the specs and user stories.
+- Nothing more to change in Figma, the screen list or the whys doc until then. Coded prototype not started.
