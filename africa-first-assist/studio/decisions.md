@@ -118,3 +118,9 @@
 - Only one request in progress at a time: the "several requests" state (A04) and its proposal are removed.
 - Add the entry screens before the tracking screen: the SMS from AFA with the two links, and the location-sharing page.
 - The SOS contract-number reminder shows both contracts (Auto and Voyage).
+
+## 2026-11-30 · Wireframes v2 (home and SOS) validated
+- Decided by: studio lead ("c'est ok pour moi").
+- Figma "AFA · Wireframes", page 10 (36:2): A01, L02, L02 state 2, L01, A02, A03, S01–S04 validated as drawn, including: no bottom bar inside the SOS flow (S03, S04); label "Urgence" under the SOS button; the contract card stays under the "En cours" block; the 4 "Autres actions" (Déclarer un sinistre, Retrouver un dossier, Mes bénéficiaires, Mon attestation).
+- Items that depend on AFA stay tagged: position page as web or app, SMS wording, assistance and emergency numbers, callback routing.
+- Next: critic review of page 10, then the Sinistres tab (chat declaration, history).
