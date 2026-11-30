@@ -69,3 +69,12 @@
 - Decided by: studio lead (storyboard J1 review).
 - Following a provider is shown as ticked steps plus a time-left countdown, like a delivery tracker. The provider's map is optional, only if AFA receives the provider's position (open question for AFA ops and partners).
 - Aligned: brief.md (point 3), F03 flow, journey J1, storyboard J1 frame 4.
+
+## 2026-11-30 · Fixes from the critic review and wireframe set-up
+- Decided by: studio, delegated by the studio lead ("make whatever fits the studio logic and write down your whys"). To be checked by the lead with the wireframes.
+- SOS: one tap sends a minimal alert at once; questions after, all optional; lock-screen widget needs a 2 s hold; "Annuler ma demande" available.
+- A voice-free human channel ("Je ne peux pas téléphoner") drawn everywhere, marked as a proposal for AFA.
+- Danger: first question after the alert is a safety check; yes → call emergency services, end of flow.
+- Other review fixes applied in the wireframes: exits on every end, missing states, proposals marked, fixed arrival time instead of a ticking countdown, one noun "dossier".
+- Wireframes in a new Figma file in the IRIS team, with a kit page copying Figkit's styling (Figkit components are local, not published).
+- Whys: wireframes/2026-11-30-choix-et-pourquoi.md. Screen list: wireframes/2026-11-30-ecrans-F01-F03.md.
