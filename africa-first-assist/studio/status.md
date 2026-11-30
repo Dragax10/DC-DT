@@ -159,3 +159,4 @@ Merged from roadmap §9.2 and the 2026-11-17 list (desk review Part D). Website-
 - Figma "AFA · Wireframes" (zu5soLrhCl2QgFV1IIRdXM): F01–F03 drawn, then revised after the lead's notes (S02 hub, help bar removed, F02 in chatbot order). Revision agent stopped just before exporting review screenshots.
 - Lead's verdict: the work is a bit out of context. On hold until the lead sends a clean brief based on the specs and user stories.
 - Nothing more to change in Figma, the screen list or the whys doc until then. Coded prototype not started.
+- 30/11: user stories board created in Notion (23 stories + 5 "À découvrir"). Waiting for the lead's review, ideas and sketches. Wireframes and the coded prototype wait for validated stories.

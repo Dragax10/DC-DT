@@ -85,3 +85,9 @@
 - The Al Amana chatbot is the source of truth for the declaration: F02 follows its order (location, ID, who, event, date, phone, duplicate, summary, reference, agent takes over). Anything not in the chatbot is marked as a proposal.
 - One generic, optional document step ("Ajouter un document (facultatif)"), marked as a proposal; the chatbot asks for no documents.
 - Whys: wireframes/2026-11-30-choix-et-pourquoi.md §5.
+
+## 2026-11-30 · Back to the method: user stories before wireframes
+- Decided by: studio lead ("roll back to the methodology").
+- User stories written in French in a Notion Kanban board under the project page: "User stories · Application bénéficiaires" (https://app.notion.com/p/428a51fe189881b38c02c282050bb9ea).
+- 23 stories (E1 SOS to E8 Sans application) and 5 "À découvrir" cards, sourced only from the brief (27/11), the kickoff (26/11), the chatbot analysis and decisions up to 27/11. Wireframe choices from 30/11 are not carried over.
+- The lead reviews, corrects, adds ideas and sketches in the cards. Wireframes resume from the validated stories.
