@@ -165,3 +165,8 @@ Merged from roadmap §9.2 and the 2026-11-17 list (desk review Part D). Website-
 - 30/11: wireframes v2 from the lead's sketch: Figma "AFA · Wireframes", page « 10 · Structure v2 · Accueil et SOS » (36:2), frames A01–A04 (home) and S01–S04 (SOS). Proposals dashed. Waiting for the lead's review. Old pages 02–05 are outdated.
 - 30/11: critic review of wireframes v2 (page 10): "prêt après corrections", 15 findings (1 blocking: no confirmation after "Être rappelé"). Report: reviews/2026-11-30-wireframes-v2-accueil-sos.md. Waiting for the lead to choose which fixes to apply.
 - 30/11: critic fixes applied on page 10 (S03b callback sent, S03c send failed, S02 conditional, "En danger ?" in S01 and S04, one name "SOS", no "panne" under "Déclarer", chat = automatic assistant, SOS circle no longer hides content). Next: Sinistres tab (chat declaration, history), then missing states.
+
+## 2026-12-01 · Wireframes completed (pages 11 and 12)
+- Figma "AFA · Wireframes": page 11 Sinistres (61:2, D01–D19b: tab, chat declaration in chatbot order, edits, special cases, find by reference, closed claims) and page 12 Contrats et états (69:2, C01–C03 contracts, E01–E08 missing states).
+- Not drawn on purpose: document step (US-26, waiting for AFA), Aide tab and Profil (not defined), first launch only a placeholder (activation parked).
+- Critic review of pages 11–12 running. Open doubts for the lead: A03 expiry date inconsistency (Auto vs Voyage), claim reference format, web fallback page E04, step count "x sur 7", no bottom bar inside the chat, "Terminé" block kept 24 h.
