@@ -172,3 +172,8 @@ Merged from roadmap §9.2 and the 2026-11-17 list (desk review Part D). Website-
 - Critic review of pages 11–12 running. Open doubts for the lead: A03 expiry date inconsistency (Auto vs Voyage), claim reference format, web fallback page E04, step count "x sur 7", no bottom bar inside the chat, "Terminé" block kept 24 h.
 - 01/12: critic review of pages 11–12: "prêt après corrections", 15 findings (2 blocking: no "dossier en cours" screen; D14 refuses coverage before sending). Report: reviews/2026-12-01-wireframes-sinistres-contrats.md. Waiting for the lead's choices.
 - 01/12: review fixes applied on pages 11–12 and A03 (now Voyage contract expiring). New frames: D15b, D20, D20b, D21–D24 (page 11); E09, C01b, C01c, E10, E11 (page 12). Happy-path location moved to Paris (Voyage contract) so the example claim is covered. Open: empty history, loading states, "Autre date" calendar, "À l'étranger" on a Morocco-only contract.
+
+## 01/12 · Stylescapes v2 (style seulement)
+- Figma zu5soLrhCl2QgFV1IIRdXM, page « 20 · Stylescapes (01/12) » : « B · Halo » (96:17) et « C · Aube » (98:78), verre sur dégradés granuleux, clair et sombre, variables Clair/Sombre. « A · Précision · écarté » (81:1095) à gauche.
+- À relire par le responsable dans Figma. Ensuite : revue critic (proposée), puis gate 2 (choix de direction).
+- Points ouverts : couleurs ajoutées (Ivoire #F3EEE9, anneaux SOS #F3D6DA / #F6DCDD, lilas #C9C2F2 / #6A5BC4) à valider ; arabe en Noto Sans Arabic (Plex/Kufi absents du fichier) ; libellés de la barre d'onglets à 12 px trop petits pour Hassan ; logo et icône en attente du fichier AFA.
