@@ -170,3 +170,4 @@ Merged from roadmap §9.2 and the 2026-11-17 list (desk review Part D). Website-
 - Figma "AFA · Wireframes": page 11 Sinistres (61:2, D01–D19b: tab, chat declaration in chatbot order, edits, special cases, find by reference, closed claims) and page 12 Contrats et états (69:2, C01–C03 contracts, E01–E08 missing states).
 - Not drawn on purpose: document step (US-26, waiting for AFA), Aide tab and Profil (not defined), first launch only a placeholder (activation parked).
 - Critic review of pages 11–12 running. Open doubts for the lead: A03 expiry date inconsistency (Auto vs Voyage), claim reference format, web fallback page E04, step count "x sur 7", no bottom bar inside the chat, "Terminé" block kept 24 h.
+- 01/12: critic review of pages 11–12: "prêt après corrections", 15 findings (2 blocking: no "dossier en cours" screen; D14 refuses coverage before sending). Report: reviews/2026-12-01-wireframes-sinistres-contrats.md. Waiting for the lead's choices.
