@@ -151,3 +151,9 @@
 - The app has a light and a dark theme; each stylescape shows both. Directions differ by visual language, not by theme: A « Précision » (flat, structured: Clerio, GeoTab) and B « Halo » (glass, halos, blur: Meznt, Soma, Hers).
 - Dark theme: links and accents in Lumière #4DB3E6; buttons stay Bleu AFA with white text; SOS keeps #981222 with a light ring (option a, studio's recommendation, read as accepted with "option 1": to confirm).
 - Built in Figma « AFA · Wireframes », new page « 20 · Stylescapes ». Logo is a placeholder until the lead sends the file. Images generated with Figma AI.
+
+## 01/12 · Stylescapes recadrés : du style seulement, verre sur dégradés granuleux
+- **Décidé par :** le responsable (message vocal, en route).
+- **Quoi :** la planche A « Précision » est écartée. Les stylescapes ne montrent plus d'écrans d'app ni de site : seulement le style. Polices, couleurs, personas, matière (verre dépoli sur dégradés granuleux, esprit Apple), quelques composants isolés. Clair, beau, futuriste, simple, qui donne envie. Thèmes clair et sombre toujours requis.
+- **Comment :** deux variantes dans cette même famille, pour garder un choix : « Halo » (bleus froids, lumière) et « Aube » (bleu nuit vers une lueur chaude). Construites directement dans Figma (même fichier). Pas de captures envoyées : le responsable vérifie dans Figma. Travail à l'économie.
+- **Pourquoi :** une planche de style sert à s'accorder sur l'apparence, pas sur les écrans (skill stylescape). Les écrans ont déjà été validés en wireframes.
