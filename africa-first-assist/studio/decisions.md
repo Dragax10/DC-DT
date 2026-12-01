@@ -164,3 +164,10 @@
 - Trame : intro, pourquoi, but ; pour qui (communauté Maroc et MRE, 3 personas, Android/iPhone) ; benchmark (une slide par app avec captures, points forts, limites, pour AFA) ; fonctionnalités et wireframes ; annonce de l'atelier matrice d'impact (Miro, 30 min) ; stylescapes ; prochaines étapes (data existante → authentification ; UI : composants puis tests).
 - Benchmark : seulement des apps d'**assistance**. Pas d'apps d'assureurs marocains : le sponsor veut voir la différence avec l'assurance. Aucune app d'assistance marocaine sur l'App Store.
 - Contenu écrit avant toute mise en forme : pitch/2026-12-02-contenu-slides.md.
+
+## 01/12 · Présentation du 02/12 : corrections après revue critique
+- **Décidé par :** le responsable (« applique les corrections »).
+- Benchmark : chaque slide ne garde que ce que ses captures montrent (captures re-choisies : ADAC 02-04, Green Flag 05-07, International SOS 02-03-07, Allyz 01-03, AXA 02-04, Assist America 01-03). Ligne « Limites » ajoutée (captures marketing iOS, aucune app marocaine ou africaine). Colonne « Modèle » remplacée par le nombre d'avis.
+- « Ce qui nous différencie : l'arabe et le français » retiré (Assist America le fait déjà).
+- Hypothèses marquées comme telles (canaux, personas). Tests utilisateurs ajoutés aux prochaines étapes.
+- Arbitrages du studio contre la revue : l'atelier reste avant les stylescapes (ordre du responsable) ; « Chat » sans préciser bot ou humain (question ouverte) ; l'authentification reste en prochaine étape, formulée côté UX.
