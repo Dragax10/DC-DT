@@ -157,3 +157,10 @@
 - **Quoi :** la planche A « Précision » est écartée. Les stylescapes ne montrent plus d'écrans d'app ni de site : seulement le style. Polices, couleurs, personas, matière (verre dépoli sur dégradés granuleux, esprit Apple), quelques composants isolés. Clair, beau, futuriste, simple, qui donne envie. Thèmes clair et sombre toujours requis.
 - **Comment :** deux variantes dans cette même famille, pour garder un choix : « Halo » (bleus froids, lumière) et « Aube » (bleu nuit vers une lueur chaude). Construites directement dans Figma (même fichier). Pas de captures envoyées : le responsable vérifie dans Figma. Travail à l'économie.
 - **Pourquoi :** une planche de style sert à s'accorder sur l'apparence, pas sur les écrans (skill stylescape). Les écrans ont déjà été validés en wireframes.
+
+## 01/12 · Présentation parties prenantes du 02/12 : cadrage
+- **Décidé par :** le responsable.
+- Public : sponsor, PO, cheffe technique. Ton net, style présentation de conseil (titres-messages), sans reprendre l'identité d'un cabinet.
+- Trame : intro, pourquoi, but ; pour qui (communauté Maroc et MRE, 3 personas, Android/iPhone) ; benchmark (une slide par app avec captures, points forts, limites, pour AFA) ; fonctionnalités et wireframes ; annonce de l'atelier matrice d'impact (Miro, 30 min) ; stylescapes ; prochaines étapes (data existante → authentification ; UI : composants puis tests).
+- Benchmark : seulement des apps d'**assistance**. Pas d'apps d'assureurs marocains : le sponsor veut voir la différence avec l'assurance. Aucune app d'assistance marocaine sur l'App Store.
+- Contenu écrit avant toute mise en forme : pitch/2026-12-02-contenu-slides.md.
