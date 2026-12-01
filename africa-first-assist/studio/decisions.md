@@ -137,3 +137,11 @@
 - One search field accepts both references (SOS request and claim).
 - SOS added to the top bar of the declaration chat (SOS on every screen).
 - All other review fixes applied (D20 claim in progress, D14 never blocks sending, duplicate re-check after an edit, identity not editable in the chat, death cases, "Voyage" removed from events, chat states, SOS circle, times, labels).
+
+## 2026-12-01 · Stylescape foundations: keywords, colour, personas
+- Decided by: studio lead.
+- Brand keywords: Rassurant, Clair, Futuristique, Proche. No zellige or mosaic motif.
+- Colour: Bleu AFA #006FB1 (primary, actions), Marine #1F4E80 (titles), Nuit #0B2A45 (text, dark surfaces), Ciel #EAF3FA (backgrounds), Lumière #4DB3E6 (glows only, never text on light), Rouge SOS #981222 (SOS only). Proportions ~60 / 20 / 12 / 5 / 3.
+- Personas: Imane 24 (Rabat, voyage, chat), Youssef 38 (Casablanca, auto + voyage, stress), Hassan 62 (Marrakech, Arabic, low vision, calls/SMS). See personas.md.
+- Images: AI-generated with transparent background. AFA logo supplied by the lead.
+- Next: study 4–5 of the lead's 15 Behance references and produce 2 stylescapes to share with the team (gate 2 follows).
