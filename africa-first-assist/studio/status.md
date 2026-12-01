@@ -177,3 +177,7 @@ Merged from roadmap §9.2 and the 2026-11-17 list (desk review Part D). Website-
 - Figma zu5soLrhCl2QgFV1IIRdXM, page « 20 · Stylescapes (01/12) » : « B · Halo » (96:17) et « C · Aube » (98:78), verre sur dégradés granuleux, clair et sombre, variables Clair/Sombre. « A · Précision · écarté » (81:1095) à gauche.
 - À relire par le responsable dans Figma. Ensuite : revue critic (proposée), puis gate 2 (choix de direction).
 - Points ouverts : couleurs ajoutées (Ivoire #F3EEE9, anneaux SOS #F3D6DA / #F6DCDD, lilas #C9C2F2 / #6A5BC4) à valider ; arabe en Noto Sans Arabic (Plex/Kufi absents du fichier) ; libellés de la barre d'onglets à 12 px trop petits pour Hassan ; logo et icône en attente du fichier AFA.
+
+## 01/12 · Présentation parties prenantes (02/12)
+- Deck Slides (privé) : https://claude.ai/artifact/PAx7pXoCXFBEaEogjMV6oP · 23 slides, style conseil, police Inter (SF Pro non intégrable), design system AFA App.
+- À compléter : captures Figma (wireframes p.10–12, Halo, Aube) sur 4 slides ; lien Miro de l'atelier. À partager depuis le menu Share avant la séance.

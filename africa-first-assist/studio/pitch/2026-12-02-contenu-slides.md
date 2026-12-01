@@ -1,6 +1,6 @@
 # Présentation parties prenantes · 02/12 · contenu des slides
 
-**Statut :** brouillon. Seul le texte est rédigé, la mise en forme n'est pas commencée. À valider par le responsable.
+**Statut :** validé par le responsable le 01/12 (« on peut considérer que c'est validé »).
 
 **Public :** sponsor, PO, cheffe technique.
 
@@ -8,6 +8,8 @@
 - Chaque titre est une phrase qui dit la conclusion. Lus à la suite, les titres racontent toute l'histoire.
 - En haut de chaque slide, un repère de partie indique où on en est. En bas, la source.
 - Le visuel prouve le titre. Pas plus de 3 points par slide.
+
+**Périmètre :** UX seulement. On ne présente pas AFA (le public connaît son métier) et on n'entre pas dans le technique. Les questions hors UX sont notées et confiées aux bonnes personnes.
 
 **Durée visée :** environ 30 minutes de présentation, plus 30 minutes d'atelier.
 
@@ -30,7 +32,7 @@
 - **Bas de slide :** équipe, PO, cheffe technique, sponsor.
 
 ### S2 · Pourquoi on est là
-- **Titre :** Aujourd'hui, être aidé par AFA passe par un appel, un long récit et une attente sans visibilité.
+- **Titre :** Aujourd'hui, être aidé passe par un appel, un long récit et une attente sans visibilité.
 - **Visuel :** le parcours actuel en 4 étapes :
   1. Appeler le plateau.
   2. Dire qui on est, où on est et ce qui se passe.
@@ -67,9 +69,9 @@
 - **Source :** personas.md.
 
 ### S6 · Android ou iPhone
-- **Titre :** Proposition de titre, à reformuler selon les données : la majorité de nos utilisateurs sera sur Android, il faut concevoir pour les deux.
-- **Visuel :** barre de répartition Android / iOS au Maroc.
-- **À sourcer avant la séance :** données AFA si elles existent, sinon StatCounter Maroc (dernière période). **Aucun chiffre ne sera écrit sans source.**
+- **Titre :** On conçoit pour Android et iPhone dès le départ, avec les mêmes parcours.
+- **Visuel :** deux colonnes, ce qui reste identique (parcours, contenus) et ce qui s'adapte (navigation, gestes, tailles de texte système).
+- **Sans chiffre :** la répartition Android / iOS de nos utilisateurs est une question à poser à l'équipe data. Aucun chiffre n'est affiché sans source.
 
 ---
 
@@ -101,7 +103,7 @@ Même gabarit pour les 6 slides :
 | S9 | Green Flag | La sécurité d'abord, puis un statut avec une heure | Questions guidées avec progression ; consignes de sécurité sur autoroute avant tout ; heure estimée puis confirmée, nom du technicien | Identité visuelle très marquée, à ne pas copier | Notre suivi en étapes avec temps restant |
 | S10 | International SOS | Un gros bouton Appeler, rien d'autre | Écran d'appel épuré ; partage de position en un geste ; alertes par pays | L'urgence se perd dans les contenus | Notre SOS : un seul point d'entrée |
 | S11 | Allyz | Contrats, puis sinistres, puis aide : une structure qu'on comprend tout de suite | Accueil clair ; fiche contrat lisible ; numéros d'urgence par pays ; attestation immédiate | L'assistance n'est pas toujours visible | Notre structure Accueil, Contrats, Sinistres |
-| S12 | AXA Cardmember | Le partenaire en avant, l'assisteur en retrait | Entrée par la carte bancaire ; liste des garanties ; sinistres filtrés par statut avec un badge « documents incomplets » | Réservée à certaines banques | Les clients de nos partenaires ne connaissent pas toujours le nom AFA |
+| S12 | AXA Cardmember | Le partenaire en avant, l'assisteur en retrait | Entrée par la carte bancaire ; liste des garanties ; sinistres filtrés par statut avec un badge « documents incomplets » | Réservée à certaines banques | Montrer la marque que la personne connaît |
 | S13 | Assist America | Un numéro de référence suffit pour accéder à l'app | Pas de compte à créer ; indicateur « couvert » ; 7 langues dont l'arabe et le français | Interface datée ; note faible | Une piste pour l'authentification (prochaine étape) |
 
 ### S14 · Synthèse : à garder, à laisser
@@ -139,16 +141,6 @@ Même gabarit pour les 6 slides :
 ### S17 · Déclarer et suivre
 - **Titre :** On déclare en chat, en suivant l'ordre du chatbot actuel, puis on suit son dossier comme une livraison.
 - **Visuel :** 4 wireframes de la page 11 : chat, récapitulatif, dossier en cours, pièce demandée.
-
-### S18 · Ce qui reste à confirmer
-- **Titre :** Six questions conditionnent la suite. Elles sont surtout techniques et opérationnelles.
-- **Visuel :** liste courte tirée de brief.md (« Questions ouvertes pour AFA »), avec pour chacune la personne qui peut répondre. Exemples :
-  - lier le compte au contrat ;
-  - les données disponibles pour le rappel et le chat ;
-  - les numéros internationaux ;
-  - l'envoi de documents ;
-  - les formats de référence.
-- **Pour qui :** surtout la cheffe technique.
 
 ---
 
@@ -198,7 +190,6 @@ Même gabarit pour les 6 slides :
 ---
 
 ## Points à régler avant la mise en forme
-1. Les chiffres Android / iOS, avec leur source.
 2. Le nom de l'atelier, et le lien Miro.
 3. Les captures des stylescapes. Le proxy bloque le téléchargement des captures Figma : exporter de votre côté, ou ouvrir l'accès à figma.com.
 4. Le format de la présentation : présentation sur claude.ai, PowerPoint ou Figma Slides.
