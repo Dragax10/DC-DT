@@ -62,6 +62,13 @@ On classe par **événement**, pas par contrat : un contrat voyage peut couvrir 
 - L'appel SOS ne transmet rien : comment une demande se rattache-t-elle au compte de la personne dans l'app ? (informatique, juridique)
 - Que transmettent la demande de rappel et le chat au plateau (numéro, identité) ? (informatique, juridique)
 - Numéros au format international et coût de l'appel depuis l'étranger : qui le paie ? (opérations)
+- L'app peut-elle dire qu'un cas n'est pas couvert avant l'envoi, ou toute déclaration part-elle vers un gestionnaire ? Un refus peut-il être annoncé par un assistant automatique ? (métier, juridique)
+- Si le titulaire est décédé ou hospitalisé, qui déclare ? Un bénéficiaire peut-il avoir son propre compte ? (métier)
+- Quelle liste d'événements pour les contrats Auto et Voyage ? Le doublon : même personne dans les 24 h, ou même personne et même événement ? (métier)
+- Renouvellement : conseiller AFA, agence du partenaire, ou app ? Un dossier ouvert continue-t-il après l'expiration du contrat ? Quel recours après un refus ? (métier)
+- Délai et canal de reprise par un chargé après la déclaration ; comment envoyer une pièce demandée ? (opérations)
+- Formats des références (demande SOS, dossier sinistre) et recherche unique ; heure d'appel manqué et d'intervention ; montant remboursé et documents disponibles pour l'app ? (informatique)
+- Peut-on laisser modifier l'identité (CIN, n° client) dans une app connectée ? (juridique)
 
 ## Plan de travail
 1. Standards de travail (studio/standards.md)

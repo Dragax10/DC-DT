@@ -130,3 +130,10 @@
 - Apply now on page 10: callback confirmation and failure screens (blocking), S02 in conditional wording with "Je n'ai pas pu joindre l'assistance", "En danger ?" emergency line at the top of the SOS sheet, one name "SOS" (no "Urgence" label), no "panne" under "Déclarer un sinistre", chat option says it is an automatic assistant, SOS circle no longer hides content.
 - To AFA's question list: how a request is linked to the user's account when the call carries no data; what the callback and the chat transmit; international number format and roaming cost.
 - Missing states (first launch, no/expired contract, location refused, expired link, no network, unanswered callback, request finished) drawn after the Sinistres tab.
+
+## 2026-12-01 · Lead's choices after the review of pages 11–12
+- Decided by: studio lead.
+- One declaration at a time: a person cannot open a second claim while one is in progress; "Déclarer un sinistre" then leads to the claim in progress (D09 "C'est un autre sinistre" removed).
+- One search field accepts both references (SOS request and claim).
+- SOS added to the top bar of the declaration chat (SOS on every screen).
+- All other review fixes applied (D20 claim in progress, D14 never blocks sending, duplicate re-check after an edit, identity not editable in the chat, death cases, "Voyage" removed from events, chat states, SOS circle, times, labels).
