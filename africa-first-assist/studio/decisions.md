@@ -145,3 +145,9 @@
 - Personas: Imane 24 (Rabat, voyage, chat), Youssef 38 (Casablanca, auto + voyage, stress), Hassan 62 (Marrakech, Arabic, low vision, calls/SMS). See personas.md.
 - Images: AI-generated with transparent background. AFA logo supplied by the lead.
 - Next: study 4–5 of the lead's 15 Behance references and produce 2 stylescapes to share with the team (gate 2 follows).
+
+## 2026-12-01 · Two stylescape directions, both themes
+- Decided by: studio lead.
+- The app has a light and a dark theme; each stylescape shows both. Directions differ by visual language, not by theme: A « Précision » (flat, structured: Clerio, GeoTab) and B « Halo » (glass, halos, blur: Meznt, Soma, Hers).
+- Dark theme: links and accents in Lumière #4DB3E6; buttons stay Bleu AFA with white text; SOS keeps #981222 with a light ring (option a, studio's recommendation, read as accepted with "option 1": to confirm).
+- Built in Figma « AFA · Wireframes », new page « 20 · Stylescapes ». Logo is a placeholder until the lead sends the file. Images generated with Figma AI.
