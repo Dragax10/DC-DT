@@ -207,3 +207,7 @@
 
 ## 02/12 · Sketch abandonné, on reste sur Figma
 - Décision (lead) : on oublie Sketch. L'exploration et l'UI se font dans Figma, où sont déjà les wireframes, les variables et le prototype.
+
+## 02/12 · Exploration UI : on commence par le verre (style Apple)
+- Décision (lead) : l'exploration démarre par l'effet verre façon Apple (dans l'esprit de Clarté). Première étape : une bibliothèque de composants en verre, à vérifier par le lead avant les écrans.
+- Ce n'est pas encore le choix formel de direction (gate 2).
