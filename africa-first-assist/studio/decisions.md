@@ -177,3 +177,8 @@
 - User flows refaits à partir des wireframes validés : flows/2026-12-02-user-flows-a-jour.md (UF1 SOS, UF2 Déclarer, UF3 Suivre, UF4 Contrats) et comparaison flows/2026-12-02-flows-vs-wireframes.md. Miro : cadre « User flows à jour · 02/12 », anciens flows conservés et marqués.
 - Présentation : ajout des journeys (tableau J1-J5 et courbe J1), des trois principes (guidée, data au service du client, pour tous), des flows UF1-UF3 et de leur évolution, et de l'onglet Aide « compagnon » (proposition).
 - Écrans à dessiner en priorité : suivi détaillé, fin du chat SOS, page web de suivi, envoi d'une pièce.
+
+## 02/12 · Prototype cliquable par scénarios
+- **Décidé par :** le responsable (option A : prototype Figma sur les wireframes, pour la séance du jour).
+- Figma page « 30 · Prototype · scénarios (02/12) » (116:2), menu Démo 118:3526, 5 scénarios (Youssef SOS, Imane déclare, Fatima suit, Hassan contrats, cas d'erreur). Pages 10-12 intactes. Script : prototype/2026-12-02-scenarios-demo.md. Slide « Démo » ajoutée au deck.
+- Prototype codé (option B) reporté après le choix du style, pour les tests utilisateurs.
