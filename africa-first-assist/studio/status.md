@@ -181,3 +181,7 @@ Merged from roadmap §9.2 and the 2026-11-17 list (desk review Part D). Website-
 ## 01/12 · Présentation parties prenantes (02/12)
 - Deck Slides (privé) : https://claude.ai/artifact/PAx7pXoCXFBEaEogjMV6oP · 23 slides, style conseil, police Inter (SF Pro non intégrable), design system AFA App.
 - À compléter : captures Figma (wireframes p.10–12, Halo, Aube) sur 4 slides ; lien Miro de l'atelier. À partager depuis le menu Share avant la séance.
+
+## 02/12 · Présentation : relecture finale appliquée
+- 31 slides (dont 1 annexe). Corrections du critique appliquées (faits, termes, flows, titres).
+- Reste au responsable : captures Figma (sos, declarer, halo, aube), lien Miro (atelier), partage du deck.
