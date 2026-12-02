@@ -188,3 +188,9 @@
 - Proposition 1 : verre dépoli, grain, clair, fonds en dégradés de bleu (reprise et montée en gamme de Halo).
 - Proposition 2 : contraste fort, bleu AFA et d'autres couleurs en aplats, centrée sur l'essentiel.
 - Toujours : style seulement (pas d'écrans d'app complets), clair et sombre, rouge SOS réservé au SOS, AA. Aube passe en archive.
+
+## 02/12 · Bloc « En cours » : seulement le temps estimé
+- Décision (lead, commentaire Figma sur A02) : retirer « Dépanneur en route · Étape 2 sur 4 ». On garde « Arrivée estimée vers… · Délai moyen, peut varier ».
+- Pourquoi : on n'a pas les données d'étape du dépannage.
+- Mise en œuvre : propriété « Étape détaillée » (off par défaut) sur Bloc En cours 36:92 ; gardée « on » pour le statut sinistre (D01, « Étape 2 sur 3 »).
+- À trancher : les stylescapes Clarté et Repère montrent encore le stepper « Reçue / En route / Sur place / Terminé ».
