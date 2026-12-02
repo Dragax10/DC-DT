@@ -204,3 +204,6 @@
 - Décision (lead) : avant la note de stratégie UI, explorer les écrans clés en plusieurs pistes (accueil, SOS, suivi d'une demande).
 - Outil : Figma pour l'exploration ; le lead connectera Sketch ensuite (outil de l'UI à confirmer).
 - Direction visuelle (gate 2) : pas encore communiquée. L'exploration est montrée dans les deux styles ; ce n'est pas de la haute fidélité validée.
+
+## 02/12 · Sketch abandonné, on reste sur Figma
+- Décision (lead) : on oublie Sketch. L'exploration et l'UI se font dans Figma, où sont déjà les wireframes, les variables et le prototype.
