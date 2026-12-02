@@ -171,3 +171,9 @@
 - « Ce qui nous différencie : l'arabe et le français » retiré (Assist America le fait déjà).
 - Hypothèses marquées comme telles (canaux, personas). Tests utilisateurs ajoutés aux prochaines étapes.
 - Arbitrages du studio contre la revue : l'atelier reste avant les stylescapes (ordre du responsable) ; « Chat » sans préciser bot ou humain (question ouverte) ; l'authentification reste en prochaine étape, formulée côté UX.
+
+## 02/12 · User flows à jour et enrichissement de la présentation
+- **Décidé par :** le responsable (« mettre en valeur notre job », parcours, application guidée, data au service du client, onglet conseils/actualités).
+- User flows refaits à partir des wireframes validés : flows/2026-12-02-user-flows-a-jour.md (UF1 SOS, UF2 Déclarer, UF3 Suivre, UF4 Contrats) et comparaison flows/2026-12-02-flows-vs-wireframes.md. Miro : cadre « User flows à jour · 02/12 », anciens flows conservés et marqués.
+- Présentation : ajout des journeys (tableau J1-J5 et courbe J1), des trois principes (guidée, data au service du client, pour tous), des flows UF1-UF3 et de leur évolution, et de l'onglet Aide « compagnon » (proposition).
+- Écrans à dessiner en priorité : suivi détaillé, fin du chat SOS, page web de suivi, envoi d'une pièce.
