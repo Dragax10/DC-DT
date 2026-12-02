@@ -196,4 +196,4 @@ Merged from roadmap §9.2 and the 2026-11-17 list (desk review Part D). Website-
 - Anciennes planches A, B, C dans la section « Archives » (150:124). Variables Clair/Sombre par proposition.
 - Ouvert : logo en attente, nouveaux composants locaux, Soleil sur Bleu AFA réservé aux grands textes (3,9:1), Archivo Black à tester avec Hassan, anneau SOS en sombre à confirmer.
 - À faire : revue critic, puis gate 2 (choix de la direction par le lead). Diapos halo/aube du deck à mettre à jour.
-- En cours : tag « Proposition · à valider » remplacé par une icône (commentaire Figma sur A02, page 30).
+- Fait : tag « Proposition · à valider » remplacé par l’icône « Icône/suggestion » (163:165) dans Bloc En cours (36:92), Autres actions (36:128) et 6 tags du prototype. Pages 10, 11, 12, 30. Étiquettes au texte différent (« à confirmer par AFA »…) gardées.
