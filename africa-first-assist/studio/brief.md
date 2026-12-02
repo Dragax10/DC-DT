@@ -13,7 +13,7 @@ Les personnes qui bénéficient d'une assistance voyage, santé ou automobile : 
 Déclarer un sinistre demande un appel et un long récit d'informations que l'AFA a déjà. Ensuite, le client ne sait pas où en est son dossier ni quand l'aide arrive.
 
 ## Périmètre
-Le studio conçoit **l'application complète**. AFA choisira ensuite son MVP dans ce périmètre. Le minimum attendu : tout ce que couvre le chatbot Al Amana (nouvelle demande et suivi, pour soi ou un proche, maladie, accident ou blessure, hospitalisation, décès, contrôle des doublons, récapitulatif avec référence).
+Le studio conçoit **l'application complète**. AFA choisira ensuite son MVP dans ce périmètre. Le minimum attendu : tout ce que couvre le chatbot Al Amana (nouvelle demande et suivi, pour soi ou un autre bénéficiaire, maladie, accident ou blessure, hospitalisation, décès, contrôle des doublons, récapitulatif avec référence).
 
 ## Ce que fait l'application
 1. **Bouton SOS** (insistance forte du métier), sur tous les écrans : il ouvre trois choix, Appeler, Être rappelé, Chat. Appeler lance l'appel au plateau. L'application n'envoie aucune donnée et le plateau ne sait pas qui appelle, même depuis l'app. Pendant l'appel, le plateau envoie à la personne un lien de partage de position et un lien de suivi (correction du responsable, 30/11).

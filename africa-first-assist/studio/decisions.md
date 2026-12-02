@@ -194,3 +194,8 @@
 - Pourquoi : on n'a pas les données d'étape du dépannage.
 - Mise en œuvre : propriété « Étape détaillée » (off par défaut) sur Bloc En cours 36:92 ; gardée « on » pour le statut sinistre (D01, « Étape 2 sur 3 »).
 - À trancher : les stylescapes Clarté et Repère montrent encore le stepper « Reçue / En route / Sur place / Terminé ».
+
+## 02/12 · Pas de notion de « proche »
+- Décision (lead) : la notion de « proche » n'existe pas chez AFA. On parle de « bénéficiaire » (« un autre bénéficiaire » à côté de « Moi »).
+- Le mot-clé de marque « Proche » devient « Humain » (stylescapes, deck).
+- Appliqué : deck, brief, flows, wireframes (specs), script de démo, étude des références, Figma. Les revues et analyses datées gardent leur texte d'origine (archives). L'entrée du 01/12 ci-dessus (« Proche ») est remplacée par celle-ci.

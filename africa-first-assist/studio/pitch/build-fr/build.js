@@ -219,7 +219,7 @@ pres.addSection({ title: 'Expérience proposée' });
   s.addText('L’appel passe toujours en premier', { placeholder: 'title', align: 'left' });
   const steps = [
     ['Appui sur SOS', 'Sur tous les écrans, même verrouillé ou sans compte.'],
-    ['Une confirmation', 'Pas de compte à rebours avec un lecteur d’écran. Options : « pour quelqu’un d’autre », « un proche est décédé ».'],
+    ['Une confirmation', 'Pas de compte à rebours avec un lecteur d’écran. Options : « pour quelqu’un d’autre », « un bénéficiaire est décédé ».'],
     ['L’appel démarre', 'Une personne répond d’abord : ni message enregistré, ni menu.'],
     ['En arrière-plan', 'Position, contrat et dossier envoyés ; rien ne retarde l’appel.'],
     ['Suivi et SMS', 'Le client suit son dossier, même sans l’appli, via un lien SMS.'],
@@ -260,7 +260,7 @@ pres.addSection({ title: 'Expérience proposée' });
     ['P2', 'Famille à l’étranger', 'De l’aide dans une ville inconnue, sans données mobiles.'],
     ['P3', 'Conducteur d’un partenaire', 'En panne la nuit ; ne connaît pas forcément AFA, souvent sans l’appli.'],
     ['P4', 'Adhérent santé', 'Une aide médicale la nuit pour un enfant ou un parent.'],
-    ['P5', 'Proche d’un défunt', 'Une personne répond d’abord, un seul interlocuteur, aucune sollicitation.'],
+    ['P5', 'Bénéficiaire en deuil', 'Une personne répond d’abord, un seul interlocuteur, aucune sollicitation.'],
   ];
   p.forEach(([k, h, b], i) => {
     const c = i % 3, r = Math.floor(i / 3);

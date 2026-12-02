@@ -47,7 +47,7 @@ Pages 10, 11 et 12 : intactes (cadres dupliqués).
 
 **À dire**
 - *Guidée* : une question à la fois, « Étape 4 sur 7 », réponses en un toucher.
-- *Les données du client à son service* : identité, proches couverts et téléphone déjà connus ; elle confirme, elle ne tape pas.
+- *Les données du client à son service* : identité, bénéficiaires couverts et téléphone déjà connus ; elle confirme, elle ne tape pas.
 - *Rien n'est perdu, rien ne part sans elle* : récapitulatif modifiable, brouillon gardé, SOS compact en haut à tout moment.
 
 **Bientôt disponible** : calendrier « Autre date », modifier le numéro (D08). Choix : le contrôle de doublon se montre seulement s'il trouve un dossier, d'où son passage par « Modifier ».
@@ -55,7 +55,7 @@ Pages 10, 11 et 12 : intactes (cadres dupliqués).
 ---
 
 ## S3 · Fatima suit le dossier de son père
-**Besoin** : savoir où en est le dossier d'un proche hospitalisé, et quoi fournir (journey J2). À l'écran : le dossier de Salma, déclaré « pour un proche ».
+**Besoin** : savoir où en est le dossier d'un bénéficiaire hospitalisé, et quoi fournir (journey J2). À l'écran : le dossier de Salma, déclaré « pour un autre bénéficiaire ».
 
 **Touches**
 1. Menu → carte **S3** → Accueil → onglet **Sinistres**.

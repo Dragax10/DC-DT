@@ -167,7 +167,7 @@ Même gabarit pour les 6 slides :
 - **Visuel :** capture de la planche et lien Figma.
 
 ### S22 · Aube
-- **Titre :** Aube : du bleu nuit à une lueur chaude, plus proche et plus humain.
+- **Titre :** Aube : du bleu nuit à une lueur chaude, plus chaleureux et plus humain.
 - **Visuel :** capture de la planche et lien Figma.
 
 ---

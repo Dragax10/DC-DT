@@ -21,8 +21,8 @@ Note : le widget « journey » de Miro n'est pas inclus dans l'offre du tableau.
 
 | Étape | Ressenti | Ce qui coince | Opportunité |
 |---|---|---|---|
-| Son père fait un malaise | 1 | Ne sait pas si son père est couvert | Voir les proches couverts dans Mon contrat · F06 |
-| Déclare en chat « pour un proche » | 2 | Documents médicaux pas encore disponibles | Envoyer maintenant, compléter plus tard · F02 |
+| Son père fait un malaise | 1 | Ne sait pas si son père est couvert | Voir les bénéficiaires couverts dans Mon contrat · F06 |
+| Déclare en chat « pour un autre bénéficiaire » | 2 | Documents médicaux pas encore disponibles | Envoyer maintenant, compléter plus tard · F02 |
 | Récapitulatif et référence | 3 | Peur d'avoir fait un doublon | Contrôle des doublons, comme le chatbot |
 | Prise en charge validée | 3 | Ne comprend pas ce qui est pris en charge | Montants et plafonds en langage simple · F03, F07 |
 | Document manquant demandé | 2 | Demande floue | Dire quel document, pourquoi, avec un exemple |
