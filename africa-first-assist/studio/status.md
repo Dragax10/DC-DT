@@ -185,3 +185,7 @@ Merged from roadmap §9.2 and the 2026-11-17 list (desk review Part D). Website-
 ## 02/12 · Présentation : relecture finale appliquée
 - 31 slides (dont 1 annexe). Corrections du critique appliquées (faits, termes, flows, titres).
 - Reste au responsable : captures Figma (sos, declarer, halo, aube), lien Miro (atelier), partage du deck.
+
+## 02/12 · Prototype corrigé
+- Page 116:2 : « Bientôt disponible » refait, 3 écrans d'appel refaits, menu Démo défilant (S2/S3 mal reliés corrigés), 17 écrans à 812 px avec barres fixes, chevauchement D20b corrigé. 53 cadres vérifiés par capture. Contrôle studio : capture de la page OK.
+- Ouvert : onglet « Aide » actif absent (Bientôt disponible montre Accueil actif) ; même chevauchement dans la source D20b (page 11, non modifiée).
