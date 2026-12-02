@@ -182,3 +182,9 @@
 - **Décidé par :** le responsable (option A : prototype Figma sur les wireframes, pour la séance du jour).
 - Figma page « 30 · Prototype · scénarios (02/12) » (116:2), menu Démo 118:3526, 5 scénarios (Youssef SOS, Imane déclare, Fatima suit, Hassan contrats, cas d'erreur). Pages 10-12 intactes. Script : prototype/2026-12-02-scenarios-demo.md. Slide « Démo » ajoutée au deck.
 - Prototype codé (option B) reporté après le choix du style, pour les tests utilisateurs.
+
+## 02/12 · Stylescapes v3 : deux propositions « wow »
+- **Décidé par :** le responsable.
+- Proposition 1 : verre dépoli, grain, clair, fonds en dégradés de bleu (reprise et montée en gamme de Halo).
+- Proposition 2 : contraste fort, bleu AFA et d'autres couleurs en aplats, centrée sur l'essentiel.
+- Toujours : style seulement (pas d'écrans d'app complets), clair et sombre, rouge SOS réservé au SOS, AA. Aube passe en archive.
