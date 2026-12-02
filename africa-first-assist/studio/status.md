@@ -197,3 +197,7 @@ Merged from roadmap §9.2 and the 2026-11-17 list (desk review Part D). Website-
 - Ouvert : logo en attente, nouveaux composants locaux, Soleil sur Bleu AFA réservé aux grands textes (3,9:1), Archivo Black à tester avec Hassan, anneau SOS en sombre à confirmer.
 - À faire : revue critic, puis gate 2 (choix de la direction par le lead). Diapos halo/aube du deck à mettre à jour.
 - Fait : tag « Proposition · à valider » remplacé par l’icône « Icône/suggestion » (163:165) dans Bloc En cours (36:92), Autres actions (36:128) et 6 tags du prototype. Pages 10, 11, 12, 30. Étiquettes au texte différent (« à confirmer par AFA »…) gardées.
+
+## 02/12 · Présentation faite (matin)
+- Présentation au PO, cheffe technique et sponsor : bon retour du lead. Retours détaillés et direction visuelle choisie : à consigner.
+- Livrables regroupés dans Notion : « Livrables UX · présentation du 02/12 » (sous Projet · Application mobile AFA).
