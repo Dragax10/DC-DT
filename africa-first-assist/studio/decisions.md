@@ -199,3 +199,8 @@
 - Décision (lead) : la notion de « proche » n'existe pas chez AFA. On parle de « bénéficiaire » (« un autre bénéficiaire » à côté de « Moi »).
 - Le mot-clé de marque « Proche » devient « Humain » (stylescapes, deck).
 - Appliqué : deck, brief, flows, wireframes (specs), script de démo, étude des références, Figma. Les revues et analyses datées gardent leur texte d'origine (archives). L'entrée du 01/12 ci-dessus (« Proche ») est remplacée par celle-ci.
+
+## 02/12 · Exploration UI avant la stratégie UI
+- Décision (lead) : avant la note de stratégie UI, explorer les écrans clés en plusieurs pistes (accueil, SOS, suivi d'une demande).
+- Outil : Figma pour l'exploration ; le lead connectera Sketch ensuite (outil de l'UI à confirmer).
+- Direction visuelle (gate 2) : pas encore communiquée. L'exploration est montrée dans les deux styles ; ce n'est pas de la haute fidélité validée.
