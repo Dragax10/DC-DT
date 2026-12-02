@@ -189,3 +189,11 @@ Merged from roadmap §9.2 and the 2026-11-17 list (desk review Part D). Website-
 ## 02/12 · Prototype corrigé
 - Page 116:2 : « Bientôt disponible » refait, 3 écrans d'appel refaits, menu Démo défilant (S2/S3 mal reliés corrigés), 17 écrans à 812 px avec barres fixes, chevauchement D20b corrigé. 53 cadres vérifiés par capture. Contrôle studio : capture de la page OK.
 - Ouvert : onglet « Aide » actif absent (Bientôt disponible montre Accueil actif) ; même chevauchement dans la source D20b (page 11, non modifiée).
+
+## 02/12 · Stylescapes v3 livrés (page « 20 · Stylescapes (02/12) », 81:1092)
+- P1 · Clarté · verre et lumière : 153:124 (verre dépoli, grain 9 %, dégradés bleus jour → nuit, Inter Display).
+- P2 · Repère · aplats et contraste : 157:175 (aplats Bleu AFA / Papier / Encre / Soleil, Archivo, rouge SOS seul).
+- Anciennes planches A, B, C dans la section « Archives » (150:124). Variables Clair/Sombre par proposition.
+- Ouvert : logo en attente, nouveaux composants locaux, Soleil sur Bleu AFA réservé aux grands textes (3,9:1), Archivo Black à tester avec Hassan, anneau SOS en sombre à confirmer.
+- À faire : revue critic, puis gate 2 (choix de la direction par le lead). Diapos halo/aube du deck à mettre à jour.
+- En cours : tag « Proposition · à valider » remplacé par une icône (commentaire Figma sur A02, page 30).
