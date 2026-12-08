@@ -23,7 +23,7 @@ Design the SOS button: solid red #981222, white "SOS" label, circular, 64–72 p
 
 ## 3. Feuille SOS (choix d'aide)
 ```
-Design a bottom sheet opened by the SOS button, reachable in 2 taps. Title "Besoin d'aide ?". Three large choices, each with icon, label and one helper line: "Appeler" (primary, "Un conseiller répond 24/24"), "Être rappelé" ("On vous rappelle sous 10 min"), "Chat" ("Écrire à un conseiller"). Close button "Fermer". Rows ≥ 64 px tall. Variants: default; offline (only "Appeler" active, others disabled with a short reason "Pas de connexion"). Explore 3 layouts: stacked list, large tiles, one hero call button + two secondary.
+Design a bottom sheet opened by the SOS button, reachable in 2 taps. Title "Besoin d'aide ?". Three large choices, each with icon, label and one helper line: "Appeler" (primary, "Un conseiller répond 24/24"), "Être rappelé" ("Un conseiller vous rappelle"), "Chat" ("Écrire à un conseiller"). Close button "Fermer". Rows ≥ 64 px tall. Variants: default; offline (only "Appeler" active, others disabled with a short reason "Pas de connexion"). Explore 3 layouts: stacked list, large tiles, one hero call button + two secondary.
 ```
 
 ## 4. Boutons
