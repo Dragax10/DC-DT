@@ -205,3 +205,7 @@ Merged from roadmap §9.2 and the 2026-11-17 list (desk review Part D). Website-
 ## 08/12 · Composants : en attente des références du lead
 - Lot 1 verre livré (page 41, 207:2). Lots 2–3 en pause.
 - Prochaine étape : le lead dessine ses composants de référence dans Figma, puis le studio décline le reste.
+
+## 08/12 · Icônes 3D
+- Style validé par le lead. 3 icônes HD sans fond livrées (Figma page 44, `ui/icones-3d/`).
+- Prochaine étape : liste complète des icônes, puis génération par petits lots.

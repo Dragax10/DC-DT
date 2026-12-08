@@ -215,3 +215,10 @@
 ## 08/12 · Direction artistique : le lead dessine les composants de référence
 - Décision (lead) : la direction artistique demande plus de réflexion. Le lead dessine lui-même quelques composants de référence dans Figma ; le studio décline ensuite le reste à partir de ses composants.
 - Lot 1 verre (page 41, section 207:2) gardé comme exploration, pas comme référence. Lots 2 et 3 en pause.
+
+## 08/12 · Icônes 3D : style validé
+- **Décision :** le lead valide le style des icônes 3D (matière pâte à modeler, vue 3/4, lumière en haut à gauche, palette AFA bleus + blanc + gris, aucun rouge).
+- **Qui :** le lead.
+- **Pourquoi :** test de 3 icônes (dépannage, voyage, santé) cohérent et sans confusion avec le rouge du SOS.
+- **Règles :** icônes décoratives seulement, jamais dans la barre d'onglets. Fond transparent, 2048 px, sujet à 84 % du cadre.
+- **Où :** Figma, page « 44 · Icônes 3D (08/12) » ; fichiers dans `ui/icones-3d/`.
