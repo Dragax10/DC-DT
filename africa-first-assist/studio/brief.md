@@ -48,7 +48,7 @@ On classe par **événement**, pas par contrat : un contrat voyage peut couvrir 
 
 ## Contraintes
 - WCAG 2.2 AA ; français et arabe (droite à gauche).
-- Couleurs AFA : bleu #006FB1, marine #1F4E80 ; rouge #981222 réservé au SOS.
+- Couleurs AFA : bleu #0275C9, marine #1F4E80 ; rouge #981222 réservé au SOS.
 - Aucun envoi de données au plateau par l'application : le SOS est un appel ; position et suivi passent par les liens envoyés par le plateau (30/11).
 
 ## Questions ouvertes pour AFA

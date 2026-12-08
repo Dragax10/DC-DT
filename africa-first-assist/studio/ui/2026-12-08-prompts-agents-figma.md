@@ -6,7 +6,7 @@ Mode d'emploi : coller le **bloc Contexte** au début de chaque prompt, puis le 
 
 ```
 Context: mobile app (iOS + Android, 390×844) for beneficiaries of AFA, a Moroccan assistance company (car breakdown, travel, health), used in Morocco and abroad. Users: Imane (24, tech-savvy), Youssef (38, stressed driver at night), Hassan (62, larger text, low tech confidence). Many moments are stressful: the UI must be calm, obvious, readable at a glance.
-Brand: AFA blue #006FB1 (primary), navy #1F4E80, night #0B2A45, sky #EAF3FA, light blue #4DB3E6. Red #981222 is reserved for SOS only — never use red anywhere else. Font: Inter / Inter Display.
+Brand: AFA blue #0275C9 (primary), navy #1F4E80, night #0B2A45, sky #EAF3FA, light blue #4DB3E6. Red #981222 is reserved for SOS only — never use red anywhere else. Font: Inter / Inter Display.
 Rules: WCAG 2.2 AA (4.5:1 text, 3:1 icons and UI), touch targets ≥ 48 px (56 px for critical actions), no thin weights below 17 px, state never shown by colour alone. Light and dark themes. Must mirror cleanly for Arabic (RTL). UI copy in French, short and plain. Never use the word "proche": covered people are "bénéficiaires". We do not have step-by-step repair status: only an estimated arrival time.
 Deliver: a Figma component set with variants and auto layout, light + dark, plus 2–3 distinct visual explorations of the component.
 ```
