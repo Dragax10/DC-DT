@@ -240,3 +240,13 @@
 - **Décision :** le bleu Africa First Assist officiel est **#0275C9**. Il remplace #006FB1 partout (tokens, composants, prompts).
 - **Qui :** le lead.
 - **Contraste :** #0275C9 sur blanc = 4,8:1 (AA pour le texte) ; blanc sur #0275C9 = 4,8:1.
+
+## 08/12 · « Back to the roots » : Lemonade est la référence UI
+Source : page Notion « Back to the roots » (lead). Réponses du lead le 08/12 :
+- **Carte contrat :** style Lemonade (carte blanche, point de statut, n° de contrat) partout ; la carte holographique sert de vedette en haut du détail d'un contrat.
+- **Barre de navigation :** pilule flottante façon Lemonade ; Accueil, Contrats, SOS (centre, rouge #981222, très contrasté), Sinistres, Aide ; Material Symbols ; **icône + libellé** (lisibilité, Hassan).
+- **En-tête de l'accueil :** profil, aide (?), bouton Nouveautés.
+- **Accueil :** toaster d'alerte, carte(s) contrat, « Plus d'actions » (Ajouter un contrat, Historique des sinistres, Déclarer un sinistre), section Nouveautés AFA.
+- **Ajouter un contrat :** rattacher un contrat existant (saisie du n°), pas de vente.
+- **Détail d'un contrat :** onglets Aperçu · Garanties · Bénéficiaires · Documents.
+- **Alertes :** toaster type Lemonade (carte blanche en haut, icône, fermer).
