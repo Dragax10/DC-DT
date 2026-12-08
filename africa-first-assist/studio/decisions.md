@@ -211,3 +211,7 @@
 ## 02/12 · Exploration UI : on commence par le verre (style Apple)
 - Décision (lead) : l'exploration démarre par l'effet verre façon Apple (dans l'esprit de Clarté). Première étape : une bibliothèque de composants en verre, à vérifier par le lead avant les écrans.
 - Ce n'est pas encore le choix formel de direction (gate 2).
+
+## 08/12 · Direction artistique : le lead dessine les composants de référence
+- Décision (lead) : la direction artistique demande plus de réflexion. Le lead dessine lui-même quelques composants de référence dans Figma ; le studio décline ensuite le reste à partir de ses composants.
+- Lot 1 verre (page 41, section 207:2) gardé comme exploration, pas comme référence. Lots 2 et 3 en pause.

@@ -201,3 +201,7 @@ Merged from roadmap §9.2 and the 2026-11-17 list (desk review Part D). Website-
 ## 02/12 · Présentation faite (matin)
 - Présentation au PO, cheffe technique et sponsor : bon retour du lead. Retours détaillés et direction visuelle choisie : à consigner.
 - Livrables regroupés dans Notion : « Livrables UX · présentation du 02/12 » (sous Projet · Application mobile AFA).
+
+## 08/12 · Composants : en attente des références du lead
+- Lot 1 verre livré (page 41, 207:2). Lots 2–3 en pause.
+- Prochaine étape : le lead dessine ses composants de référence dans Figma, puis le studio décline le reste.
