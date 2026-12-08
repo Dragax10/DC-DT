@@ -209,3 +209,4 @@ Merged from roadmap §9.2 and the 2026-11-17 list (desk review Part D). Website-
 ## 08/12 · Icônes 3D
 - Style validé par le lead. 3 icônes HD sans fond livrées (Figma page 44, `ui/icones-3d/`).
 - Prochaine étape : liste complète des icônes, puis génération par petits lots.
+- 08/12 : lot A livré (13 icônes, Figma page 44 sur fond clair et sombre). Prochaine étape : validation du lead, puis lot B (9 icônes écrans et états).

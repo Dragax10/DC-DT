@@ -222,3 +222,9 @@
 - **Pourquoi :** test de 3 icônes (dépannage, voyage, santé) cohérent et sans confusion avec le rouge du SOS.
 - **Règles :** icônes décoratives seulement, jamais dans la barre d'onglets. Fond transparent, 2048 px, sujet à 84 % du cadre.
 - **Où :** Figma, page « 44 · Icônes 3D (08/12) » ; fichiers dans `ui/icones-3d/`.
+
+## 08/12 · Icônes 3D : la dépanneuse est la référence de couleur
+- **Décision :** toutes les icônes suivent les bleus de la dépanneuse (bleu vif #0062B8, bleu clair #5FB2E6, blanc ; marine seulement en petits détails). La valise et la trousse ont été refaites.
+- **Qui :** le lead.
+- **Pourquoi :** la valise et la trousse étaient dans un bleu marine terne, pas de la même famille.
+- **Comment :** chaque icône est recalée automatiquement sur les couleurs de la dépanneuse (`ui/icones-3d/pipeline.py`).
