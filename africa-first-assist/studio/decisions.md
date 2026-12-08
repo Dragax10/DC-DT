@@ -235,3 +235,8 @@
 - **Pourquoi :** l'icône 3D et l'accumulation d'éléments rendaient la carte illisible et peu crédible ; l'objectif est une structure lisible et accessible, avec un effet « signature ».
 - **Où :** Figma page 41, composant « Carte contrat · Holographique · v2 » (313:1196), présentation 318:1196.
 - **Règle :** les bandes lumineuses restent hors de la colonne de texte ; contraste mesuré ≥ 6,4:1 au pire point.
+
+## 08/12 · Couleur de marque : bleu AFA = #0275C9
+- **Décision :** le bleu Africa First Assist officiel est **#0275C9**. Il remplace #006FB1 partout (tokens, composants, prompts).
+- **Qui :** le lead.
+- **Contraste :** #0275C9 sur blanc = 4,8:1 (AA pour le texte) ; blanc sur #0275C9 = 4,8:1.
