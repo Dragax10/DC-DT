@@ -228,3 +228,10 @@
 - **Qui :** le lead.
 - **Pourquoi :** la valise et la trousse étaient dans un bleu marine terne, pas de la même famille.
 - **Comment :** chaque icône est recalée automatiquement sur les couleurs de la dépanneuse (`ui/icones-3d/pipeline.py`).
+
+## 08/12 · Carte contrat : pas d'illustration, finition holographique
+- **Décision :** la carte contrat ne porte aucune illustration (ni icône 3D). Elle garde les mêmes informations (produit, validité, début, bénéficiaires, n° de contrat avec copie, logo AFA), lues dans cet ordre, avec une finition feuille holographique.
+- **Qui :** le lead.
+- **Pourquoi :** l'icône 3D et l'accumulation d'éléments rendaient la carte illisible et peu crédible ; l'objectif est une structure lisible et accessible, avec un effet « signature ».
+- **Où :** Figma page 41, composant « Carte contrat · Holographique · v2 » (313:1196), présentation 318:1196.
+- **Règle :** les bandes lumineuses restent hors de la colonne de texte ; contraste mesuré ≥ 6,4:1 au pire point.
