@@ -211,3 +211,10 @@ Merged from roadmap §9.2 and the 2026-11-17 list (desk review Part D). Website-
 - Prochaine étape : liste complète des icônes, puis génération par petits lots.
 - 08/12 : lot A livré (13 icônes, Figma page 44 sur fond clair et sombre). Prochaine étape : validation du lead, puis lot B (9 icônes écrans et états).
 - 08/12 : carte contrat holographique v2 faite (Figma 313:1196), en attente de l'avis du lead. La v1 (297:1013) est rejetée.
+
+## 09/12 · UI Lemonade — lot 1 (Figma page « 50 · UI Lemonade · lot 1 (09/12) », 325:2)
+- Built: nav bar 326:109 (4 variants, SOS centre), toaster 327:14 (Info / Urgent), Lemonade contract card 327:45 (Actif / Expire bientôt / Expiré), tokens « L · Lemonade · tokens ».
+- Home in 3 scroll states: 329:2, 332:106, 330:54. Contrast ≥ 4.5:1 text, targets ≥ 48 px.
+- Lead fix: card shadows were cut off by clipping frames; unclipped.
+- Waiting for lead: review of lot 1 + 6 open questions (« ? » vs Aide tab, compact header on scroll, « Expire bientôt » vs « Expire dans 30 jours », double « Déclarer un sinistre », Nouveautés button target, beneficiary count).
+- Next: lot 2 — contracts list, contract detail (holo hero 313:1196 to switch to #0275C9, tabs Aperçu · Garanties · Bénéficiaires · Documents).
