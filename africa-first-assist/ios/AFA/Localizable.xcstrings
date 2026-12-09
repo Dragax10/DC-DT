@@ -1,0 +1,7418 @@
+{
+  "sourceLanguage": "fr",
+  "strings": {
+    "%@ pour %@, déclaré le %@. On traite une déclaration à la fois : suivez ce dossier, ou appelez l'assistance pour autre chose.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ pour %@, déclaré le %@. On traite une déclaration à la fois : suivez ce dossier, ou appelez l'assistance pour autre chose."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ لـ %@، تم التصريح به يوم %@. نعالج تصريحًا واحدًا في كل مرة: تابِع هذا الملف، أو اتصل بالمساعدة لأمر آخر."
+          }
+        }
+      }
+    },
+    "%@ · c'est bien ce numéro": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · c'est bien ce numéro"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · هذا هو رقمي"
+          }
+        }
+      }
+    },
+    "%@ · marche sans internet": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · marche sans internet"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · يعمل بدون إنترنت"
+          }
+        }
+      }
+    },
+    "%lld bénéficiaires": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld bénéficiaires"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld مستفيدين"
+          }
+        }
+      }
+    },
+    "**Numéro copié.**": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**Numéro copié.**"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**تم نسخ الرقم.**"
+          }
+        }
+      }
+    },
+    "**Rien n'est envoyé avant votre confirmation.** Vous pouvez modifier une réponse ou recommencer à tout moment.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**Rien n'est envoyé avant votre confirmation.** Vous pouvez modifier une réponse ou recommencer à tout moment."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**لا يُرسَل أي شيء قبل تأكيدك.** يمكنك تعديل أي جواب أو البدء من جديد في أي وقت."
+          }
+        }
+      }
+    },
+    "24 h/24, 7 j/7": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "24 h/24, 7 j/7"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "24 ساعة على 24، 7 أيام على 7"
+          }
+        }
+      }
+    },
+    "[Exemple] Bagages et papiers": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[Exemple] Bagages et papiers"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[مثال] الأمتعة والوثائق"
+          }
+        }
+      }
+    },
+    "[Exemple] Combien de temps pour une réponse sur mon dossier ?": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[Exemple] Combien de temps pour une réponse sur mon dossier ?"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[مثال] كم من الوقت للحصول على رد بشأن ملفي؟"
+          }
+        }
+      }
+    },
+    "[Exemple] Du lundi au vendredi. Horaires à confirmer par AFA.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[Exemple] Du lundi au vendredi. Horaires à confirmer par AFA."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[مثال] من الاثنين إلى الجمعة. المواعيد تؤكدها AFA."
+          }
+        }
+      }
+    },
+    "[Exemple] Délai estimé : environ %lld minutes.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[Exemple] Délai estimé : environ %lld minutes."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[مثال] المدة المتوقعة: حوالي %lld دقيقة."
+          }
+        }
+      }
+    },
+    "[Exemple] Dépannage sur place": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[Exemple] Dépannage sur place"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[مثال] الإصلاح في عين المكان"
+          }
+        }
+      }
+    },
+    "[Exemple] Frais médicaux à l'étranger": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[Exemple] Frais médicaux à l'étranger"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[مثال] المصاريف الطبية في الخارج"
+          }
+        }
+      }
+    },
+    "[Exemple] Hospitalisation et rapatriement": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[Exemple] Hospitalisation et rapatriement"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[مثال] الاستشفاء والإعادة إلى الوطن"
+          }
+        }
+      }
+    },
+    "[Exemple] Hospitalisation à l'étranger et rapatriement": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[Exemple] Hospitalisation à l'étranger et rapatriement"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[مثال] الاستشفاء في الخارج والإعادة إلى الوطن"
+          }
+        }
+      }
+    },
+    "[Exemple] L'application AFA est disponible en arabe": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[Exemple] L'application AFA est disponible en arabe"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[مثال] تطبيق AFA متوفر بالعربية"
+          }
+        }
+      }
+    },
+    "[Exemple] Le délai s'affiche sur votre dossier. Il dépend de l'événement et des pièces reçues.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[Exemple] Le délai s'affiche sur votre dossier. Il dépend de l'événement et des pièces reçues."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[مثال] تظهر المدة في ملفك. وهي تتعلق بالحادث وبالوثائق المتوصَّل بها."
+          }
+        }
+      }
+    },
+    "[Exemple] Partir à l'étranger cet hiver : trois choses à vérifier": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[Exemple] Partir à l'étranger cet hiver : trois choses à vérifier"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[مثال] السفر إلى الخارج هذا الشتاء: ثلاثة أشياء يجب التحقق منها"
+          }
+        }
+      }
+    },
+    "[Exemple] Que faire en cas de panne sur l'autoroute ?": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[Exemple] Que faire en cas de panne sur l'autoroute ?"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[مثال] ماذا تفعل عند حدوث عطب في الطريق السيار؟"
+          }
+        }
+      }
+    },
+    "[Exemple] Remorquage": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[Exemple] Remorquage"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[مثال] القَطر"
+          }
+        }
+      }
+    },
+    "[Exemple] Retour anticipé": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[Exemple] Retour anticipé"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[مثال] العودة المبكرة"
+          }
+        }
+      }
+    },
+    "[Exemple] Retour des passagers": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[Exemple] Retour des passagers"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[مثال] عودة الركاب"
+          }
+        }
+      }
+    },
+    "A pris fin le": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A pris fin le"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "انتهى في"
+          }
+        }
+      }
+    },
+    "A pris fin le %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A pris fin le %@"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "انتهى في %@"
+          }
+        }
+      }
+    },
+    "a pris fin le %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "a pris fin le %@"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "انتهى في %@"
+          }
+        }
+      }
+    },
+    "Accident": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accident"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حادث سير"
+          }
+        }
+      }
+    },
+    "Accident corporel": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accident corporel"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إصابة جسدية"
+          }
+        }
+      }
+    },
+    "Accueil": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accueil"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الرئيسية"
+          }
+        }
+      }
+    },
+    "Actif": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actif"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ساري"
+          }
+        }
+      }
+    },
+    "Action de démonstration": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Action de démonstration"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إجراء للعرض التجريبي"
+          }
+        }
+      }
+    },
+    "Aide": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aide"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مساعدة"
+          }
+        }
+      }
+    },
+    "Aidez l'agent à vous trouver": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aidez l'agent à vous trouver"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ساعد الوكيل على إيجادك"
+          }
+        }
+      }
+    },
+    "Ajouter un contrat": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajouter un contrat"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إضافة عقد"
+          }
+        }
+      }
+    },
+    "Ambulance et pompiers": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ambulance et pompiers"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الإسعاف والوقاية المدنية"
+          }
+        }
+      }
+    },
+    "Annuler": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annuler"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إلغاء"
+          }
+        }
+      }
+    },
+    "Aperçu": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aperçu"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نظرة عامة"
+          }
+        }
+      }
+    },
+    "Apparence": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apparence"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المظهر"
+          }
+        }
+      }
+    },
+    "Appeler": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appeler"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اتصال"
+          }
+        }
+      }
+    },
+    "Appeler l'assistance": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appeler l'assistance"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الاتصال بالمساعدة"
+          }
+        }
+      }
+    },
+    "Appeler mon conseiller": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appeler mon conseiller"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الاتصال بمستشاري"
+          }
+        }
+      }
+    },
+    "Appelez l'assistance : l'agent voit votre demande et vous donne des nouvelles.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appelez l'assistance : l'agent voit votre demande et vous donne des nouvelles."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اتصل بالمساعدة: يرى الوكيل طلبك ويخبرك بالمستجدات."
+          }
+        }
+      }
+    },
+    "Appelez l'assistance maintenant avec le bouton en haut. Si quelqu'un est blessé, appelez aussi le 15.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appelez l'assistance maintenant avec le bouton en haut. Si quelqu'un est blessé, appelez aussi le 15."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اتصل بالمساعدة الآن عبر الزر في الأعلى. إذا كان هناك مصاب، اتصل أيضًا بالرقم 15."
+          }
+        }
+      }
+    },
+    "Appelle ce numéro": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appelle ce numéro"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يتصل بهذا الرقم"
+          }
+        }
+      }
+    },
+    "Après l'appel": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Après l'appel"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بعد المكالمة"
+          }
+        }
+      }
+    },
+    "Après trois essais, le plus sûr est d'appeler. Vos réponses restent gardées en brouillon.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Après trois essais, le plus sûr est d'appeler. Vos réponses restent gardées en brouillon."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بعد ثلاث محاولات، الأضمن هو الاتصال. تبقى أجوبتك محفوظة كمسودة."
+          }
+        }
+      }
+    },
+    "Arrivée estimée vers %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arrivée estimée vers %@"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الوصول المتوقع حوالي %@"
+          }
+        }
+      }
+    },
+    "Arrivée estimée vers **%@**": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arrivée estimée vers **%@**"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الوصول المتوقع حوالي **%@**"
+          }
+        }
+      }
+    },
+    "Assistance AFA, au Maroc": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Assistance AFA, au Maroc"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مساعدة AFA، داخل المغرب"
+          }
+        }
+      }
+    },
+    "Assistance AFA, depuis l'étranger": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Assistance AFA, depuis l'étranger"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مساعدة AFA، من الخارج"
+          }
+        }
+      }
+    },
+    "Assistance Auto": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Assistance Auto"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مساعدة السيارات"
+          }
+        }
+      }
+    },
+    "Assistance Santé Famille": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Assistance Santé Famille"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مساعدة صحة الأسرة"
+          }
+        }
+      }
+    },
+    "Assistance Voyage": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Assistance Voyage"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مساعدة السفر"
+          }
+        }
+      }
+    },
+    "Attestation d'assistance": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attestation d'assistance"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شهادة المساعدة"
+          }
+        }
+      }
+    },
+    "Attestation de voyage": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attestation de voyage"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شهادة السفر"
+          }
+        }
+      }
+    },
+    "Au Maroc": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Au Maroc"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "في المغرب"
+          }
+        }
+      }
+    },
+    "Au Maroc et à l'étranger": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Au Maroc et à l'étranger"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "في المغرب وفي الخارج"
+          }
+        }
+      }
+    },
+    "Aucun contrat actif": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun contrat actif"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يوجد عقد ساري"
+          }
+        }
+      }
+    },
+    "Aucun contrat actif : le SOS reste disponible.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun contrat actif : le SOS reste disponible."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يوجد عقد ساري: يبقى زر SOS متاحًا."
+          }
+        }
+      }
+    },
+    "Aucun dossier en cours": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun dossier en cours"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يوجد ملف قيد المعالجة"
+          }
+        }
+      }
+    },
+    "Aucun dossier ne correspond à « %@ »": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun dossier ne correspond à « %@ »"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يوجد ملف يطابق « %@ »"
+          }
+        }
+      }
+    },
+    "Aucun dossier pour l'instant": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun dossier pour l'instant"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد ملفات حاليًا"
+          }
+        }
+      }
+    },
+    "Aujourd'hui": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aujourd'hui"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اليوم"
+          }
+        }
+      }
+    },
+    "Autoriser lorsque l'app est active": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autoriser lorsque l'app est active"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "السماح أثناء استخدام التطبيق"
+          }
+        }
+      }
+    },
+    "Autoriser une fois": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autoriser une fois"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "السماح مرة واحدة"
+          }
+        }
+      }
+    },
+    "Autoriser « AFA » à utiliser votre position ?": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autoriser « AFA » à utiliser votre position ?"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هل تسمح لـ « AFA » باستخدام موقعك؟"
+          }
+        }
+      }
+    },
+    "Autre chose": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autre chose"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شيء آخر"
+          }
+        }
+      }
+    },
+    "Autre date": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autre date"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تاريخ آخر"
+          }
+        }
+      }
+    },
+    "Avis de remboursement": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avis de remboursement"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إشعار التعويض"
+          }
+        }
+      }
+    },
+    "Bagages": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bagages"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الأمتعة"
+          }
+        }
+      }
+    },
+    "Besoin d'aide ?": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Besoin d'aide ?"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هل تحتاج إلى مساعدة؟"
+          }
+        }
+      }
+    },
+    "Bonjour %@. Je vais vous aider à déclarer ce qui s'est passé.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bonjour %@. Je vais vous aider à déclarer ce qui s'est passé."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مرحبًا %@. سأساعدك على التصريح بما حدث."
+          }
+        }
+      }
+    },
+    "Bonjour, j'ai bien reçu votre dossier. Il me manque seulement le certificat d'hospitalisation.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bonjour, j'ai bien reçu votre dossier. Il me manque seulement le certificat d'hospitalisation."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مرحبًا، توصلت بملفك. تنقصني فقط شهادة الاستشفاء."
+          }
+        }
+      }
+    },
+    "Bonjour, je suis l'assistant AFA. Êtes-vous en sécurité ?": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bonjour, je suis l'assistant AFA. Êtes-vous en sécurité ?"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مرحبًا، أنا مساعد AFA. هل أنت في أمان؟"
+          }
+        }
+      }
+    },
+    "Bénéficiaires": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bénéficiaires"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المستفيدون"
+          }
+        }
+      }
+    },
+    "Ce cas ne semble pas couvert": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce cas ne semble pas couvert"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يبدو أن هذه الحالة غير مغطاة"
+          }
+        }
+      }
+    },
+    "Ce cas ne semble pas couvert par vos contrats. Un gestionnaire étudiera votre déclaration.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce cas ne semble pas couvert par vos contrats. Un gestionnaire étudiera votre déclaration."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يبدو أن هذه الحالة غير مغطاة بعقودك. سيدرس أحد المسيّرين تصريحك."
+          }
+        }
+      }
+    },
+    "Ce contrat a pris fin le %@. Il est en lecture seule. Les dossiers ouverts continuent.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce contrat a pris fin le %@. Il est en lecture seule. Les dossiers ouverts continuent."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "انتهى هذا العقد في %@. هو للاطلاع فقط. تستمر الملفات المفتوحة."
+          }
+        }
+      }
+    },
+    "Ce contrat couvre les voyages à l'étranger seulement.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce contrat couvre les voyages à l'étranger seulement."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يغطي هذا العقد الأسفار إلى الخارج فقط."
+          }
+        }
+      }
+    },
+    "Ce contrat est déjà dans votre espace.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce contrat est déjà dans votre espace."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هذا العقد موجود مسبقًا في فضائك."
+          }
+        }
+      }
+    },
+    "Ce contrat expire le **%@**. Votre conseiller peut le renouveler avec vous.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce contrat expire le **%@**. Votre conseiller peut le renouveler avec vous."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ينتهي هذا العقد في **%@**. يمكن لمستشارك تجديده معك."
+          }
+        }
+      }
+    },
+    "Ce contrat n'est plus dans votre espace.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce contrat n'est plus dans votre espace."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يعد هذا العقد في فضائك."
+          }
+        }
+      }
+    },
+    "Ce dossier n'est pas pris en charge": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce dossier n'est pas pris en charge"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هذا الملف غير مقبول للتكفل"
+          }
+        }
+      }
+    },
+    "Ce lien a expiré": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce lien a expiré"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "انتهت صلاحية هذا الرابط"
+          }
+        }
+      }
+    },
+    "Ce lien n'est plus valable. Si vous avez encore besoin d'aide, appelez l'assistance.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce lien n'est plus valable. Si vous avez encore besoin d'aide, appelez l'assistance."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يعد هذا الرابط صالحًا. إذا كنت لا تزال بحاجة إلى مساعدة، اتصل بالمساعدة."
+          }
+        }
+      }
+    },
+    "Ce n'est pas moi": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce n'est pas moi"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ليس أنا"
+          }
+        }
+      }
+    },
+    "Ce qui est couvert": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce qui est couvert"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ما هو مغطى"
+          }
+        }
+      }
+    },
+    "Ce qui s'est passé": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce qui s'est passé"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ما حدث"
+          }
+        }
+      }
+    },
+    "Ces numéros marchent sans internet.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ces numéros marchent sans internet."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هذه الأرقام تعمل بدون إنترنت."
+          }
+        }
+      }
+    },
+    "Changez la langue dans votre profil.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Changez la langue dans votre profil."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "غيّر اللغة من ملفك الشخصي."
+          }
+        }
+      }
+    },
+    "Chaque scénario recharge des données fictives. Le compte reste celui de Youssef Bennani.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chaque scénario recharge des données fictives. Le compte reste celui de Youssef Bennani."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "كل سيناريو يعيد تحميل بيانات وهمية. يبقى الحساب هو حساب يوسف بناني."
+          }
+        }
+      }
+    },
+    "Chargement": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chargement"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جارٍ التحميل"
+          }
+        }
+      }
+    },
+    "Chat d'assistance": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat d'assistance"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دردشة المساعدة"
+          }
+        }
+      }
+    },
+    "Choisir un autre fichier": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisir un autre fichier"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختيار ملف آخر"
+          }
+        }
+      }
+    },
+    "Choisir un PDF": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisir un PDF"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختيار ملف PDF"
+          }
+        }
+      }
+    },
+    "Choisir une photo": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisir une photo"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختيار صورة"
+          }
+        }
+      }
+    },
+    "Clair": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clair"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فاتح"
+          }
+        }
+      }
+    },
+    "Commencer": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Commencer"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ابدأ"
+          }
+        }
+      }
+    },
+    "Comment": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comment"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "كيف"
+          }
+        }
+      }
+    },
+    "Comment déclarer un sinistre pour un autre bénéficiaire ?": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comment déclarer un sinistre pour un autre bénéficiaire ?"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "كيف أصرّح بحادث لمستفيد آخر؟"
+          }
+        }
+      }
+    },
+    "Comprendre ce qui est couvert et ne pas laisser expirer un contrat.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comprendre ce qui est couvert et ne pas laisser expirer un contrat."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فهم ما هو مغطى وعدم ترك العقد ينتهي."
+          }
+        }
+      }
+    },
+    "Conditions générales": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conditions générales"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الشروط العامة"
+          }
+        }
+      }
+    },
+    "Confirmer et envoyer": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirmer et envoyer"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تأكيد وإرسال"
+          }
+        }
+      }
+    },
+    "Conseils avant un voyage, nouveautés AFA.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conseils avant un voyage, nouveautés AFA."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نصائح قبل السفر، مستجدات AFA."
+          }
+        }
+      }
+    },
+    "Conseils et nouveautés": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conseils et nouveautés"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نصائح ومستجدات"
+          }
+        }
+      }
+    },
+    "Continuer la déclaration": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuer la déclaration"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "متابعة التصريح"
+          }
+        }
+      }
+    },
+    "Contrat introuvable": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contrat introuvable"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "العقد غير موجود"
+          }
+        }
+      }
+    },
+    "Contrat rattaché": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contrat rattaché"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تمت إضافة العقد"
+          }
+        }
+      }
+    },
+    "Contrats": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contrats"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "العقود"
+          }
+        }
+      }
+    },
+    "Contrats expirés": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contrats expirés"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "العقود المنتهية"
+          }
+        }
+      }
+    },
+    "Copier": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copier"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نسخ"
+          }
+        }
+      }
+    },
+    "Copier la référence": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copier la référence"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نسخ المرجع"
+          }
+        }
+      }
+    },
+    "Copier le numéro de contrat": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copier le numéro de contrat"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نسخ رقم العقد"
+          }
+        }
+      }
+    },
+    "Courrier de décision": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Courrier de décision"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رسالة القرار"
+          }
+        }
+      }
+    },
+    "Couvert": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couvert"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مغطى"
+          }
+        }
+      }
+    },
+    "D'accord. La pièce reste demandée : vous pourrez l'envoyer plus tard depuis ce dossier.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "D'accord. La pièce reste demandée : vous pourrez l'envoyer plus tard depuis ce dossier."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حسنًا. تبقى الوثيقة مطلوبة: يمكنك إرسالها لاحقًا من هذا الملف."
+          }
+        }
+      }
+    },
+    "D'après vos contrats, « %@ » est couvert à l'étranger, pas au Maroc. Vous pouvez quand même envoyer votre déclaration : un gestionnaire l'étudiera.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "D'après vos contrats, « %@ » est couvert à l'étranger, pas au Maroc. Vous pouvez quand même envoyer votre déclaration : un gestionnaire l'étudiera."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حسب عقودك، « %@ » مغطى في الخارج وليس في المغرب. يمكنك مع ذلك إرسال تصريحك: سيدرسه أحد المسيّرين."
+          }
+        }
+      }
+    },
+    "D'après vos contrats, « %@ » n'est pas couvert à l'étranger. Vous pouvez quand même envoyer votre déclaration : un gestionnaire l'étudiera.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "D'après vos contrats, « %@ » n'est pas couvert à l'étranger. Vous pouvez quand même envoyer votre déclaration : un gestionnaire l'étudiera."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حسب عقودك، « %@ » غير مغطى في الخارج. يمكنك مع ذلك إرسال تصريحك: سيدرسه أحد المسيّرين."
+          }
+        }
+      }
+    },
+    "Dans la déclaration, à la question « Pour qui ? », choisissez la personne parmi les bénéficiaires de vos contrats.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dans la déclaration, à la question « Pour qui ? », choisissez la personne parmi les bénéficiaires de vos contrats."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "في التصريح، عند سؤال « لمن؟ »، اختر الشخص من بين المستفيدين من عقودك."
+          }
+        }
+      }
+    },
+    "Date de l'événement": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Date de l'événement"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تاريخ الحادث"
+          }
+        }
+      }
+    },
+    "Demande de rappel envoyée": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demande de rappel envoyée"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم إرسال طلب معاودة الاتصال"
+          }
+        }
+      }
+    },
+    "Demande introuvable": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demande introuvable"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الطلب غير موجود"
+          }
+        }
+      }
+    },
+    "Demande reçue": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demande reçue"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم استلام الطلب"
+          }
+        }
+      }
+    },
+    "Demander à être rappelé": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demander à être rappelé"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اطلب أن نعاود الاتصال بك"
+          }
+        }
+      }
+    },
+    "Depuis le": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Depuis le"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "منذ"
+          }
+        }
+      }
+    },
+    "Disponible avec le réseau": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disponible avec le réseau"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "متاح عند توفر الشبكة"
+          }
+        }
+      }
+    },
+    "Documents": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Documents"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الوثائق"
+          }
+        }
+      }
+    },
+    "Dossier créé": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dossier créé"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم إنشاء الملف"
+          }
+        }
+      }
+    },
+    "Dossier en cours": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dossier en cours"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ملف قيد المعالجة"
+          }
+        }
+      }
+    },
+    "Dossier en cours d'étude": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dossier en cours d'étude"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الملف قيد الدراسة"
+          }
+        }
+      }
+    },
+    "Dossier introuvable": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dossier introuvable"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الملف غير موجود"
+          }
+        }
+      }
+    },
+    "Dossier reçu": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dossier reçu"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم استلام الملف"
+          }
+        }
+      }
+    },
+    "Dossier reçu, pièce demandée, remboursement.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dossier reçu, pièce demandée, remboursement."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استلام الملف، وثيقة مطلوبة، التعويض."
+          }
+        }
+      }
+    },
+    "Du %@ au %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du %@ au %@"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "من %@ إلى %@"
+          }
+        }
+      }
+    },
+    "Décision": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Décision"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "القرار"
+          }
+        }
+      }
+    },
+    "Décision de prise en charge": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Décision de prise en charge"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قرار التكفل"
+          }
+        }
+      }
+    },
+    "Déclarer un sinistre": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Déclarer un sinistre"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التصريح بحادث"
+          }
+        }
+      }
+    },
+    "DÉCLARER UN SINISTRE": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DÉCLARER UN SINISTRE"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التصريح بحادث"
+          }
+        }
+      }
+    },
+    "Déclarer vite, en écrivant, sans formulaire.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Déclarer vite, en écrivant, sans formulaire."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التصريح بسرعة، بالكتابة، بدون استمارة."
+          }
+        }
+      }
+    },
+    "Décès": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Décès"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وفاة"
+          }
+        }
+      }
+    },
+    "Déjà déclaré ?": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Déjà déclaré ?"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هل سبق التصريح به؟"
+          }
+        }
+      }
+    },
+    "Délai": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Délai"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المدة"
+          }
+        }
+      }
+    },
+    "Délai moyen, peut varier": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Délai moyen, peut varier"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مدة متوسطة، قد تتغير"
+          }
+        }
+      }
+    },
+    "Délai moyen, peut varier. Vous recevez une notification à l'arrivée.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Délai moyen, peut varier. Vous recevez une notification à l'arrivée."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مدة متوسطة، قد تتغير. ستتوصل بإشعار عند الوصول."
+          }
+        }
+      }
+    },
+    "Démo : **pas de fichier joint** à ce document.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Démo : **pas de fichier joint** à ce document."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عرض تجريبي: **لا يوجد ملف مرفق** بهذه الوثيقة."
+          }
+        }
+      }
+    },
+    "Démo : essayez SAN-2026-0093, AUTO-2026-0481 ou un autre numéro.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Démo : essayez SAN-2026-0093, AUTO-2026-0481 ou un autre numéro."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عرض تجريبي: جرّب SAN-2026-0093 أو AUTO-2026-0481 أو رقمًا آخر."
+          }
+        }
+      }
+    },
+    "Démo : l'intervention est terminée": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Démo : l'intervention est terminée"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عرض تجريبي: انتهى التدخل"
+          }
+        }
+      }
+    },
+    "Démo : ouvrir le lien reçu par SMS": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Démo : ouvrir le lien reçu par SMS"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عرض تجريبي: فتح الرابط المتوصَّل به عبر SMS"
+          }
+        }
+      }
+    },
+    "Dépannage": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dépannage"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الإصلاح على الطريق"
+          }
+        }
+      }
+    },
+    "En cours": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En cours"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جارٍ"
+          }
+        }
+      }
+    },
+    "en cours": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "en cours"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جارية"
+          }
+        }
+      }
+    },
+    "En danger immédiat ? Appelez le 15 (ambulance) ou le 19 (police).": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En danger immédiat ? Appelez le 15 (ambulance) ou le 19 (police)."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "في خطر مباشر؟ اتصل بالرقم 15 (الإسعاف) أو 19 (الشرطة)."
+          }
+        }
+      }
+    },
+    "Envoi en cours…": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Envoi en cours…"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جارٍ الإرسال…"
+          }
+        }
+      }
+    },
+    "Envoyer la pièce": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Envoyer la pièce"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إرسال الوثيقة"
+          }
+        }
+      }
+    },
+    "Envoyer le repère": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Envoyer le repère"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إرسال المَعلَم"
+          }
+        }
+      }
+    },
+    "Envoyer quand même": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Envoyer quand même"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الإرسال رغم ذلك"
+          }
+        }
+      }
+    },
+    "Essayez de nouveau, ou demandez à être rappelé.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Essayez de nouveau, ou demandez à être rappelé."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حاول مرة أخرى، أو اطلب أن نعاود الاتصال بك."
+          }
+        }
+      }
+    },
+    "Ex. : A3, sens Rabat, km 42": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ex. : A3, sens Rabat, km 42"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مثال: A3، اتجاه الرباط، الكيلومتر 42"
+          }
+        }
+      }
+    },
+    "Expire bientôt": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expire bientôt"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ينتهي قريبًا"
+          }
+        }
+      }
+    },
+    "expire bientôt": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "expire bientôt"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ينتهي قريبًا"
+          }
+        }
+      }
+    },
+    "Expiré": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expiré"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "منتهي"
+          }
+        }
+      }
+    },
+    "expiré": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "expiré"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "منتهي"
+          }
+        }
+      }
+    },
+    "Fatima suit un dossier": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fatima suit un dossier"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فاطمة تتابع ملفًا"
+          }
+        }
+      }
+    },
+    "Fermer": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fermer"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إغلاق"
+          }
+        }
+      }
+    },
+    "Fermé": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fermé"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مغلق"
+          }
+        }
+      }
+    },
+    "Fils": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fils"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ابن"
+          }
+        }
+      }
+    },
+    "Format international": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Format international"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الصيغة الدولية"
+          }
+        }
+      }
+    },
+    "Garanties": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Garanties"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الضمانات"
+          }
+        }
+      }
+    },
+    "Gardez votre téléphone près de vous. Si personne ne vous rappelle, appelez l'assistance.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gardez votre téléphone près de vous. Si personne ne vous rappelle, appelez l'assistance."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أبقِ هاتفك بالقرب منك. إذا لم يتصل بك أحد، اتصل بالمساعدة."
+          }
+        }
+      }
+    },
+    "Gendarmerie royale": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gendarmerie royale"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الدرك الملكي"
+          }
+        }
+      }
+    },
+    "Hassan, ses contrats et une alerte": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hassan, ses contrats et une alerte"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حسن، عقوده وتنبيه"
+          }
+        }
+      }
+    },
+    "Hier": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hier"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أمس"
+          }
+        }
+      }
+    },
+    "Historique": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Historique"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "السجل"
+          }
+        }
+      }
+    },
+    "Historique des sinistres": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Historique des sinistres"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سجل الحوادث"
+          }
+        }
+      }
+    },
+    "Hors ligne": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hors ligne"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "غير متصل"
+          }
+        }
+      }
+    },
+    "Hors ligne · mis à jour à %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hors ligne · mis à jour à %@"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "غير متصل · آخر تحديث على %@"
+          }
+        }
+      }
+    },
+    "Hospitalisation": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hospitalisation"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الاستشفاء"
+          }
+        }
+      }
+    },
+    "Identité": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Identité"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الهوية"
+          }
+        }
+      }
+    },
+    "Il confirme les dates d'entrée et de sortie de l'hôpital.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il confirme les dates d'entrée et de sortie de l'hôpital."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تؤكد تاريخي الدخول إلى المستشفى والخروج منه."
+          }
+        }
+      }
+    },
+    "Imane déclare un sinistre": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Imane déclare un sinistre"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إيمان تصرّح بحادث"
+          }
+        }
+      }
+    },
+    "Indiquer un repère à la place": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indiquer un repère à la place"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الإشارة إلى مَعلَم بدلًا من ذلك"
+          }
+        }
+      }
+    },
+    "Indiquez un repère": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indiquez un repère"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أشِر إلى مَعلَم"
+          }
+        }
+      }
+    },
+    "J'ai compris": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "J'ai compris"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فهمت"
+          }
+        }
+      }
+    },
+    "Je n'ai pas pu joindre l'assistance": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je n'ai pas pu joindre l'assistance"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم أتمكن من الاتصال بالمساعدة"
+          }
+        }
+      }
+    },
+    "Je ne l'ai pas encore": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je ne l'ai pas encore"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ليست لدي بعد"
+          }
+        }
+      }
+    },
+    "Karima, chargée AFA": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Karima, chargée AFA"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "كريمة، مكلفة بالملف لدى AFA"
+          }
+        }
+      }
+    },
+    "L'agent a reçu : « %@ ». Il peut vous rappeler pour préciser.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'agent a reçu : « %@ ». Il peut vous rappeler pour préciser."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "توصل الوكيل بـ: « %@ ». قد يعاود الاتصال بك للتوضيح."
+          }
+        }
+      }
+    },
+    "L'agent sait où vous êtes. Restez en sécurité, l'aide est organisée.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'agent sait où vous êtes. Restez en sécurité, l'aide est organisée."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يعرف الوكيل مكانك. ابقَ في أمان، المساعدة في الطريق."
+          }
+        }
+      }
+    },
+    "L'appel marche-t-il sans internet ?": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'appel marche-t-il sans internet ?"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هل تعمل المكالمة بدون إنترنت؟"
+          }
+        }
+      }
+    },
+    "L'application n'a rien envoyé : c'est l'assistance qui vous écrit.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'application n'a rien envoyé : c'est l'assistance qui vous écrit."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يرسل التطبيق أي شيء: المساعدة هي التي تراسلك."
+          }
+        }
+      }
+    },
+    "L'assistance répond 24 h/24, 7 j/7.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'assistance répond 24 h/24, 7 j/7."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تجيب المساعدة 24 ساعة على 24، 7 أيام على 7."
+          }
+        }
+      }
+    },
+    "L'assistant écrit": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'assistant écrit"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المساعد يكتب"
+          }
+        }
+      }
+    },
+    "L'envoi n'a pas abouti": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'envoi n'a pas abouti"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يتم الإرسال"
+          }
+        }
+      }
+    },
+    "L'envoi reviendra avec le réseau.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'envoi reviendra avec le réseau."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سيكون الإرسال ممكنًا عند عودة الشبكة."
+          }
+        }
+      }
+    },
+    "L'intervention est terminée depuis %@.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'intervention est terminée depuis %@."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "انتهى التدخل منذ %@."
+          }
+        }
+      }
+    },
+    "La demande de rappel n'est pas partie": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La demande de rappel n'est pas partie"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يُرسَل طلب معاودة الاتصال"
+          }
+        }
+      }
+    },
+    "La demande est terminée ou le lien n'est plus valable. Si vous avez encore besoin d'aide, appelez l'assistance.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La demande est terminée ou le lien n'est plus valable. Si vous avez encore besoin d'aide, appelez l'assistance."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "انتهى الطلب أو لم يعد الرابط صالحًا. إذا كنت لا تزال بحاجة إلى مساعدة، اتصل بالمساعدة."
+          }
+        }
+      }
+    },
+    "La vérification n'a pas abouti": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La vérification n'a pas abouti"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يتم التحقق"
+          }
+        }
+      }
+    },
+    "Lance un appel au %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lance un appel au %@"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يتصل بالرقم %@"
+          }
+        }
+      }
+    },
+    "Lance un appel téléphonique au %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lance un appel téléphonique au %@"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يُجري مكالمة هاتفية بالرقم %@"
+          }
+        }
+      }
+    },
+    "Langue": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Langue"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اللغة"
+          }
+        }
+      }
+    },
+    "Le certificat d'hospitalisation": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le certificat d'hospitalisation"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شهادة الاستشفاء"
+          }
+        }
+      }
+    },
+    "Le chargement n'a pas abouti": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le chargement n'a pas abouti"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يتم التحميل"
+          }
+        }
+      }
+    },
+    "Le plus rapide : un agent répond 24 h/24.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le plus rapide : un agent répond 24 h/24."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الأسرع: وكيل يجيب 24 ساعة على 24."
+          }
+        }
+      }
+    },
+    "Le repère n'est pas parti. **Dites-le à l'agent par téléphone.**": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le repère n'est pas parti. **Dites-le à l'agent par téléphone.**"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يُرسَل المَعلَم. **أخبر به الوكيل عبر الهاتف.**"
+          }
+        }
+      }
+    },
+    "Les pièces et la main-d'œuvre du garage restent à votre charge.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les pièces et la main-d'œuvre du garage restent à votre charge."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قطع الغيار وأجرة المرأب تبقى على حسابك."
+          }
+        }
+      }
+    },
+    "Les soins ont eu lieu au Maroc. Votre contrat Voyage couvre seulement les voyages à l'étranger.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les soins ont eu lieu au Maroc. Votre contrat Voyage couvre seulement les voyages à l'étranger."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تمت العلاجات في المغرب. عقد السفر الخاص بك يغطي الأسفار إلى الخارج فقط."
+          }
+        }
+      }
+    },
+    "Lisible hors ligne · mis à jour le %@ à %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lisible hors ligne · mis à jour le %@ à %@"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "متاح بدون اتصال · آخر تحديث في %@ على %@"
+          }
+        }
+      }
+    },
+    "Logo AFA": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Logo AFA"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شعار AFA"
+          }
+        }
+      }
+    },
+    "Ma demande d'assistance": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ma demande d'assistance"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "طلب المساعدة الخاص بي"
+          }
+        }
+      }
+    },
+    "Maladie": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maladie"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مرض"
+          }
+        }
+      }
+    },
+    "Maroc": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maroc"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المغرب"
+          }
+        }
+      }
+    },
+    "Maroc, en ville": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maroc, en ville"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المغرب، داخل المدن"
+          }
+        }
+      }
+    },
+    "Maroc, sur la route": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maroc, sur la route"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المغرب، على الطرق"
+          }
+        }
+      }
+    },
+    "Menu de démo": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menu de démo"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قائمة العرض التجريبي"
+          }
+        }
+      }
+    },
+    "Merci de votre confiance. Si quelque chose ne va pas, appelez l'assistance.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Merci de votre confiance. Si quelque chose ne va pas, appelez l'assistance."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شكرًا على ثقتك. إذا كان هناك أي مشكل، اتصل بالمساعدة."
+          }
+        }
+      }
+    },
+    "Merci. Pour être aidé le plus vite, appelez l'assistance avec le bouton en haut. Vous pouvez aussi demander à être rappelé.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Merci. Pour être aidé le plus vite, appelez l'assistance avec le bouton en haut. Vous pouvez aussi demander à être rappelé."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شكرًا. لتحصل على المساعدة بأسرع وقت، اتصل بالمساعدة عبر الزر في الأعلى. يمكنك أيضًا طلب معاودة الاتصال بك."
+          }
+        }
+      }
+    },
+    "Mes contrats": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mes contrats"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عقودي"
+          }
+        }
+      }
+    },
+    "Mes dossiers": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mes dossiers"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ملفاتي"
+          }
+        }
+      }
+    },
+    "Mes réponses sont-elles envoyées pendant la déclaration ?": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mes réponses sont-elles envoyées pendant la déclaration ?"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هل تُرسَل أجوبتي أثناء التصريح؟"
+          }
+        }
+      }
+    },
+    "Mes sinistres": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mes sinistres"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حوادثي"
+          }
+        }
+      }
+    },
+    "Message de votre chargée": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Message de votre chargée"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رسالة من المكلفة بملفك"
+          }
+        }
+      }
+    },
+    "Messages personnels": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Messages personnels"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رسائل شخصية"
+          }
+        }
+      }
+    },
+    "Mettez-vous en sécurité derrière la glissière, puis appelez l'assistance.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mettez-vous en sécurité derrière la glissière, puis appelez l'assistance."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ابتعد إلى مكان آمن خلف الحاجز، ثم اتصل بالمساعدة."
+          }
+        }
+      }
+    },
+    "Modifier": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifier"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعديل"
+          }
+        }
+      }
+    },
+    "Modifier : %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifier : %@"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعديل: %@"
+          }
+        }
+      }
+    },
+    "Modifier cette réponse": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifier cette réponse"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعديل هذا الجواب"
+          }
+        }
+      }
+    },
+    "Modifier ma réponse": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifier ma réponse"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعديل جوابي"
+          }
+        }
+      }
+    },
+    "Moi": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Moi"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أنا"
+          }
+        }
+      }
+    },
+    "Mon contrat": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mon contrat"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عقدي"
+          }
+        }
+      }
+    },
+    "Mon dossier": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mon dossier"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ملفي"
+          }
+        }
+      }
+    },
+    "Mon profil": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mon profil"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ملفي الشخصي"
+          }
+        }
+      }
+    },
+    "Ne jamais rester bloqué : envoi impossible, rappel impossible, position refusée, lien expiré.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ne jamais rester bloqué : envoi impossible, rappel impossible, position refusée, lien expiré."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ألّا تبقى عالقًا أبدًا: تعذّر الإرسال، تعذّرت معاودة الاتصال، رُفض الموقع، انتهى الرابط."
+          }
+        }
+      }
+    },
+    "Ne pas autoriser": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ne pas autoriser"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عدم السماح"
+          }
+        }
+      }
+    },
+    "Nom": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nom"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الاسم"
+          }
+        }
+      }
+    },
+    "Non lu": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non lu"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "غير مقروء"
+          }
+        }
+      }
+    },
+    "Non pris en charge": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non pris en charge"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "غير مقبول للتكفل"
+          }
+        }
+      }
+    },
+    "Non, j'ai besoin d'aide tout de suite": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non, j'ai besoin d'aide tout de suite"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا، أحتاج إلى مساعدة فورًا"
+          }
+        }
+      }
+    },
+    "Non. Rien n'est envoyé avant que vous touchiez « Confirmer et envoyer ». Vous pouvez modifier une réponse ou recommencer.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non. Rien n'est envoyé avant que vous touchiez « Confirmer et envoyer ». Vous pouvez modifier une réponse ou recommencer."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا. لا يُرسَل أي شيء قبل أن تضغط على « تأكيد وإرسال ». يمكنك تعديل أي جواب أو البدء من جديد."
+          }
+        }
+      }
+    },
+    "Notifications": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notifications"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الإشعارات"
+          }
+        }
+      }
+    },
+    "Nous ne trouvons pas ce numéro": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nous ne trouvons pas ce numéro"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم نجد هذا الرقم"
+          }
+        }
+      }
+    },
+    "Nous sommes désolés pour votre perte. Prenez votre temps : rien ne presse. Un agent peut aussi vous aider par téléphone.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nous sommes désolés pour votre perte. Prenez votre temps : rien ne presse. Un agent peut aussi vous aider par téléphone."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نعزّيك في مصابك. خذ وقتك: لا شيء مستعجل. يمكن لأحد الوكلاء أيضًا مساعدتك عبر الهاتف."
+          }
+        }
+      }
+    },
+    "Nouveautés": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouveautés"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المستجدات"
+          }
+        }
+      }
+    },
+    "Numéros des secours": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Numéros des secours"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أرقام الطوارئ"
+          }
+        }
+      }
+    },
+    "N° %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "N° %@"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رقم %@"
+          }
+        }
+      }
+    },
+    "N° de contrat": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "N° de contrat"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رقم العقد"
+          }
+        }
+      }
+    },
+    "Obtenir de l'aide tout de suite, sous stress, de nuit.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obtenir de l'aide tout de suite, sous stress, de nuit."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الحصول على المساعدة فورًا، تحت الضغط، ليلًا."
+          }
+        }
+      }
+    },
+    "Oui, c'est moi": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oui, c'est moi"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نعم، هذا أنا"
+          }
+        }
+      }
+    },
+    "Oui, je suis en sécurité": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oui, je suis en sécurité"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نعم، أنا في أمان"
+          }
+        }
+      }
+    },
+    "Oui. Le bouton Appeler utilise le réseau téléphonique, pas internet. Les numéros de cette page marchent aussi hors ligne.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oui. Le bouton Appeler utilise le réseau téléphonique, pas internet. Les numéros de cette page marchent aussi hors ligne."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نعم. زر الاتصال يستعمل شبكة الهاتف وليس الإنترنت. الأرقام في هذه الصفحة تعمل أيضًا بدون اتصال."
+          }
+        }
+      }
+    },
+    "Ouvert": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvert"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مفتوح"
+          }
+        }
+      }
+    },
+    "Ouvre le détail du contrat": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvre le détail du contrat"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يفتح تفاصيل العقد"
+          }
+        }
+      }
+    },
+    "Ouvre le renouvellement": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvre le renouvellement"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يفتح التجديد"
+          }
+        }
+      }
+    },
+    "Ouvrir ce dossier": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir ce dossier"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فتح هذا الملف"
+          }
+        }
+      }
+    },
+    "Ouvrir l'application": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir l'application"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فتح التطبيق"
+          }
+        }
+      }
+    },
+    "Où": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Où"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أين"
+          }
+        }
+      }
+    },
+    "Où êtes-vous ?": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Où êtes-vous ?"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أين أنت؟"
+          }
+        }
+      }
+    },
+    "Panne": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Panne"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عطب"
+          }
+        }
+      }
+    },
+    "Papiers": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Papiers"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الوثائق الشخصية"
+          }
+        }
+      }
+    },
+    "Par exemple un message d'anniversaire. Jamais pendant un dossier en cours.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Par exemple un message d'anniversaire. Jamais pendant un dossier en cours."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مثلًا رسالة عيد ميلاد. أبدًا أثناء ملف قيد المعالجة."
+          }
+        }
+      }
+    },
+    "Partage de position": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Partage de position"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مشاركة الموقع"
+          }
+        }
+      }
+    },
+    "Partager ma position": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Partager ma position"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مشاركة موقعي"
+          }
+        }
+      }
+    },
+    "Partagez votre position": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Partagez votre position"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شارك موقعك"
+          }
+        }
+      }
+    },
+    "Pas couvert": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas couvert"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "غير مغطى"
+          }
+        }
+      }
+    },
+    "Pas couvert : les réparations du véhicule": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas couvert : les réparations du véhicule"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "غير مغطى: إصلاحات السيارة"
+          }
+        }
+      }
+    },
+    "Pas couvert : les soins au Maroc": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas couvert : les soins au Maroc"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "غير مغطى: العلاجات في المغرب"
+          }
+        }
+      }
+    },
+    "Pas de nouveauté pour l'instant": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas de nouveauté pour l'instant"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا مستجدات حاليًا"
+          }
+        }
+      }
+    },
+    "PDF": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF"
+          }
+        }
+      }
+    },
+    "Pièce envoyée": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pièce envoyée"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم إرسال الوثيقة"
+          }
+        }
+      }
+    },
+    "Pièce envoyée. Votre chargée la vérifie.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pièce envoyée. Votre chargée la vérifie."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم إرسال الوثيقة. المكلفة بملفك تتحقق منها."
+          }
+        }
+      }
+    },
+    "Plus d'actions": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plus d'actions"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إجراءات أخرى"
+          }
+        }
+      }
+    },
+    "Police": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Police"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الشرطة"
+          }
+        }
+      }
+    },
+    "Position envoyée": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Position envoyée"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم إرسال الموقع"
+          }
+        }
+      }
+    },
+    "Pour %@ · %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pour %@ · %@"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لـ %@ · %@"
+          }
+        }
+      }
+    },
+    "Pour %@ · déclaré le %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pour %@ · déclaré le %@"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لـ %@ · تم التصريح يوم %@"
+          }
+        }
+      }
+    },
+    "Pour l'aide la plus rapide, appelez directement.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pour l'aide la plus rapide, appelez directement."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "للحصول على أسرع مساعدة، اتصل مباشرة."
+          }
+        }
+      }
+    },
+    "Pour qui": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pour qui"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لمن"
+          }
+        }
+      }
+    },
+    "Pour qui faites-vous cette déclaration ?": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pour qui faites-vous cette déclaration ?"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لمن تقوم بهذا التصريح؟"
+          }
+        }
+      }
+    },
+    "Pour vos contrats, un renouvellement ou une question sur vos garanties.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pour vos contrats, un renouvellement ou une question sur vos garanties."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لعقودك، أو لتجديد، أو لسؤال حول ضماناتك."
+          }
+        }
+      }
+    },
+    "Pourquoi": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pourquoi"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لماذا"
+          }
+        }
+      }
+    },
+    "Prenez-le en photo ou envoyez le PDF remis par l'hôpital.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prenez-le en photo ou envoyez le PDF remis par l'hôpital."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التقط لها صورة أو أرسل ملف PDF الذي سلمه لك المستشفى."
+          }
+        }
+      }
+    },
+    "Prestataire en route, arrivé. Toujours envoyées, avec un SMS de secours.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prestataire en route, arrivé. Toujours envoyées, avec un SMS de secours."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مقدم الخدمة في الطريق، وصل. تُرسَل دائمًا، مع رسالة SMS احتياطية."
+          }
+        }
+      }
+    },
+    "Problème de santé": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Problème de santé"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مشكل صحي"
+          }
+        }
+      }
+    },
+    "Prochaine étape": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prochaine étape"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المرحلة التالية"
+          }
+        }
+      }
+    },
+    "Produit": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Produit"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المنتوج"
+          }
+        }
+      }
+    },
+    "Prérempli avec le numéro de votre contrat. Vous pouvez le modifier.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prérempli avec le numéro de votre contrat. Vous pouvez le modifier."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مملوء مسبقًا برقم عقدك. يمكنك تعديله."
+          }
+        }
+      }
+    },
+    "Période": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Période"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المدة"
+          }
+        }
+      }
+    },
+    "Quand": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quand"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "متى"
+          }
+        }
+      }
+    },
+    "Quand est-ce arrivé ?": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quand est-ce arrivé ?"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "متى حدث ذلك؟"
+          }
+        }
+      }
+    },
+    "Quand est-ce arrivé ? Prenez votre temps.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quand est-ce arrivé ? Prenez votre temps."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "متى حدث ذلك؟ خذ وقتك."
+          }
+        }
+      }
+    },
+    "Quand vous déclarez un sinistre ou appelez l'assistance, le suivi apparaît ici.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quand vous déclarez un sinistre ou appelez l'assistance, le suivi apparaît ici."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عندما تصرّح بحادث أو تتصل بالمساعدة، تظهر المتابعة هنا."
+          }
+        }
+      }
+    },
+    "Quand ça se passe mal": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quand ça se passe mal"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عندما تسوء الأمور"
+          }
+        }
+      }
+    },
+    "Que s'est-il passé ?": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Que s'est-il passé ?"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ماذا حدث؟"
+          }
+        }
+      }
+    },
+    "Que se passe-t-il ?": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Que se passe-t-il ?"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ماذا يحدث؟"
+          }
+        }
+      }
+    },
+    "Que se passe-t-il quand j'appuie sur SOS ?": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Que se passe-t-il quand j'appuie sur SOS ?"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ماذا يحدث عندما أضغط على SOS؟"
+          }
+        }
+      }
+    },
+    "Questions fréquentes": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Questions fréquentes"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أسئلة شائعة"
+          }
+        }
+      }
+    },
+    "Quitter et garder le brouillon": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitter et garder le brouillon"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الخروج والاحتفاظ بالمسودة"
+          }
+        }
+      }
+    },
+    "Quitter la déclaration": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitter la déclaration"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الخروج من التصريح"
+          }
+        }
+      }
+    },
+    "Quitter la déclaration ?": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitter la déclaration ?"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الخروج من التصريح؟"
+          }
+        }
+      }
+    },
+    "Quoi": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quoi"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ماذا"
+          }
+        }
+      }
+    },
+    "Rattacher ce contrat": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rattacher ce contrat"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إضافة هذا العقد"
+          }
+        }
+      }
+    },
+    "Rattachez un contrat avec son numéro. Le SOS reste disponible à tout moment.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rattachez un contrat avec son numéro. Le SOS reste disponible à tout moment."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أضف عقدًا برقمه. يبقى زر SOS متاحًا في أي وقت."
+          }
+        }
+      }
+    },
+    "Rattachez un contrat existant avec son numéro": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rattachez un contrat existant avec son numéro"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أضف عقدًا موجودًا برقمه"
+          }
+        }
+      }
+    },
+    "Rattachez un contrat que vous avez déjà": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rattachez un contrat que vous avez déjà"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أضف عقدًا لديك من قبل"
+          }
+        }
+      }
+    },
+    "Recommencer": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recommencer"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "البدء من جديد"
+          }
+        }
+      }
+    },
+    "Recommencer la déclaration ?": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recommencer la déclaration ?"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "البدء في التصريح من جديد؟"
+          }
+        }
+      }
+    },
+    "Remboursé": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remboursé"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم التعويض"
+          }
+        }
+      }
+    },
+    "Remorquage": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remorquage"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "القَطر"
+          }
+        }
+      }
+    },
+    "Renouveler mon contrat": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Renouveler mon contrat"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تجديد عقدي"
+          }
+        }
+      }
+    },
+    "Renouveler votre contrat": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Renouveler votre contrat"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تجديد عقدك"
+          }
+        }
+      }
+    },
+    "Renouvellement": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Renouvellement"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التجديد"
+          }
+        }
+      }
+    },
+    "Reprendre": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reprendre"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استئناف"
+          }
+        }
+      }
+    },
+    "Reprendre votre déclaration ?": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reprendre votre déclaration ?"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استئناف تصريحك؟"
+          }
+        }
+      }
+    },
+    "Repère envoyé": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repère envoyé"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم إرسال المَعلَم"
+          }
+        }
+      }
+    },
+    "Retour anticipé": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Retour anticipé"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "العودة المبكرة"
+          }
+        }
+      }
+    },
+    "Retour au dossier": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Retour au dossier"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "العودة إلى الملف"
+          }
+        }
+      }
+    },
+    "Retour à l'accueil": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Retour à l'accueil"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "العودة إلى الرئيسية"
+          }
+        }
+      }
+    },
+    "Retrouver un dossier": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Retrouver un dossier"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "البحث عن ملف"
+          }
+        }
+      }
+    },
+    "Revenir au récapitulatif": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revenir au récapitulatif"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "العودة إلى الملخص"
+          }
+        }
+      }
+    },
+    "Revenir à la question": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revenir à la question"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "العودة إلى السؤال"
+          }
+        }
+      }
+    },
+    "Rien n'a encore été envoyé.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rien n'a encore été envoyé."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يُرسَل أي شيء بعد."
+          }
+        }
+      }
+    },
+    "Rien n'a été envoyé. Vos réponses seront effacées.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rien n'a été envoyé. Vos réponses seront effacées."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يُرسَل أي شيء. ستُمحى أجوبتك."
+          }
+        }
+      }
+    },
+    "Rien n'a été envoyé. Vos réponses sont gardées : vous pourrez reprendre plus tard.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rien n'a été envoyé. Vos réponses sont gardées : vous pourrez reprendre plus tard."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يُرسَل أي شيء. أجوبتك محفوظة: يمكنك الاستئناف لاحقًا."
+          }
+        }
+      }
+    },
+    "Réessayer": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réessayer"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إعادة المحاولة"
+          }
+        }
+      }
+    },
+    "Référence": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Référence"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المرجع"
+          }
+        }
+      }
+    },
+    "Référence %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Référence %@"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المرجع %@"
+          }
+        }
+      }
+    },
+    "Référence, par exemple SIN-2026-12-0129": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Référence, par exemple SIN-2026-12-0129"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المرجع، مثلًا SIN-2026-12-0129"
+          }
+        }
+      }
+    },
+    "Réponse estimée sous 48 h": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réponse estimée sous 48 h"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رد متوقع خلال 48 ساعة"
+          }
+        }
+      }
+    },
+    "Saisissez le numéro inscrit sur votre attestation. Nous retrouvons le reste.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saisissez le numéro inscrit sur votre attestation. Nous retrouvons le reste."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أدخل الرقم المكتوب على شهادتك. سنجد الباقي."
+          }
+        }
+      }
+    },
+    "Sans réseau : l'appel marche toujours, le contrat reste lisible.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sans réseau : l'appel marche toujours, le contrat reste lisible."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بدون شبكة: المكالمة تعمل دائمًا، والعقد يبقى مقروءًا."
+          }
+        }
+      }
+    },
+    "Santé": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Santé"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الصحة"
+          }
+        }
+      }
+    },
+    "Savoir où en est un dossier et quoi fournir.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Savoir où en est un dossier et quoi fournir."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "معرفة مرحلة الملف وما يجب تقديمه."
+          }
+        }
+      }
+    },
+    "Seulement pendant une prestation en cours.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seulement pendant une prestation en cours."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فقط أثناء خدمة جارية."
+          }
+        }
+      }
+    },
+    "Seuls les événements couverts par vos contrats sont proposés. Autre chose ? Appelez l'assistance avec le bouton SOS.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seuls les événements couverts par vos contrats sont proposés. Autre chose ? Appelez l'assistance avec le bouton SOS."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تُقترح فقط الحوادث التي تغطيها عقودك. شيء آخر؟ اتصل بالمساعدة عبر زر SOS."
+          }
+        }
+      }
+    },
+    "Si la voiture ne peut pas repartir, elle est remorquée jusqu'au garage le plus près.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si la voiture ne peut pas repartir, elle est remorquée jusqu'au garage le plus près."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إذا لم تستطع السيارة مواصلة الطريق، تُقطر إلى أقرب مرأب."
+          }
+        }
+      }
+    },
+    "Si la voiture reste au garage, nous organisons votre retour et celui des passagers.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si la voiture reste au garage, nous organisons votre retour et celui des passagers."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إذا بقيت السيارة في المرأب، ننظم عودتك وعودة الركاب."
+          }
+        }
+      }
+    },
+    "Si un événement grave touche votre famille au Maroc, nous organisons votre retour.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si un événement grave touche votre famille au Maroc, nous organisons votre retour."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إذا وقع حدث خطير لعائلتك في المغرب، ننظم عودتك."
+          }
+        }
+      }
+    },
+    "Si vos bagages ou vos papiers sont perdus ou volés, nous vous aidons à les remplacer.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si vos bagages ou vos papiers sont perdus ou volés, nous vous aidons à les remplacer."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إذا ضاعت أمتعتك أو وثائقك أو سُرقت، نساعدك على تعويضها."
+          }
+        }
+      }
+    },
+    "Si votre appel a abouti, vous allez recevoir un SMS": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si votre appel a abouti, vous allez recevoir un SMS"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إذا تمت مكالمتك، ستتوصل برسالة SMS"
+          }
+        }
+      }
+    },
+    "Si votre voiture tombe en panne, un dépanneur vient vous aider, de jour comme de nuit.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si votre voiture tombe en panne, un dépanneur vient vous aider, de jour comme de nuit."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إذا تعطلت سيارتك، يأتي مُصلح لمساعدتك، ليلًا ونهارًا."
+          }
+        }
+      }
+    },
+    "Si vous tombez malade ou êtes blessé pendant le voyage, les soins sont pris en charge.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si vous tombez malade ou êtes blessé pendant le voyage, les soins sont pris en charge."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إذا مرضت أو أُصبت أثناء السفر، يتم التكفل بالعلاجات."
+          }
+        }
+      }
+    },
+    "Si vous êtes hospitalisé à l'étranger, nous organisons les soins et le retour.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si vous êtes hospitalisé à l'étranger, nous organisons les soins et le retour."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إذا دخلت المستشفى في الخارج، ننظم العلاجات والعودة."
+          }
+        }
+      }
+    },
+    "Si vous êtes hospitalisé, nous organisons votre retour au Maroc quand les médecins le permettent.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si vous êtes hospitalisé, nous organisons votre retour au Maroc quand les médecins le permettent."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إذا دخلت المستشفى، ننظم عودتك إلى المغرب عندما يسمح الأطباء بذلك."
+          }
+        }
+      }
+    },
+    "Sinistres": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sinistres"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الحوادث"
+          }
+        }
+      }
+    },
+    "Sombre": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sombre"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "داكن"
+          }
+        }
+      }
+    },
+    "SOS, appeler l'assistance": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SOS, appeler l'assistance"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SOS، الاتصال بالمساعدة"
+          }
+        }
+      }
+    },
+    "Suggestion": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suggestion"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اقتراح"
+          }
+        }
+      }
+    },
+    "Suggestion d'après votre position. Vous pouvez choisir l'autre réponse.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suggestion d'après votre position. Vous pouvez choisir l'autre réponse."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اقتراح حسب موقعك. يمكنك اختيار الجواب الآخر."
+          }
+        }
+      }
+    },
+    "Suivre": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suivre"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "متابعة"
+          }
+        }
+      }
+    },
+    "Suivre ma demande": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suivre ma demande"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "متابعة طلبي"
+          }
+        }
+      }
+    },
+    "Suivre mon dossier": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suivre mon dossier"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "متابعة ملفي"
+          }
+        }
+      }
+    },
+    "Sur quel numéro pouvons-nous vous joindre ?": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sur quel numéro pouvons-nous vous joindre ?"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "على أي رقم يمكننا الاتصال بك؟"
+          }
+        }
+      }
+    },
+    "Système": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Système"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "النظام"
+          }
+        }
+      }
+    },
+    "Terminé": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terminé"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "انتهى"
+          }
+        }
+      }
+    },
+    "Terminé à %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terminé à %@"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "انتهى على %@"
+          }
+        }
+      }
+    },
+    "terminée": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "terminée"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "منتهية"
+          }
+        }
+      }
+    },
+    "Titulaire": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Titulaire"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "صاحب العقد"
+          }
+        }
+      }
+    },
+    "Toujours activées : elles vous préviennent quand l'aide arrive.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toujours activées : elles vous préviennent quand l'aide arrive."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مفعّلة دائمًا: تخبرك عند وصول المساعدة."
+          }
+        }
+      }
+    },
+    "TOUT VOIR": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TOUT VOIR"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عرض الكل"
+          }
+        }
+      }
+    },
+    "Téléphone": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Téléphone"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الهاتف"
+          }
+        }
+      }
+    },
+    "Un agent de l'assistance vous rappelle sur ce numéro.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un agent de l'assistance vous rappelle sur ce numéro."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سيعاود وكيل المساعدة الاتصال بك على هذا الرقم."
+          }
+        }
+      }
+    },
+    "Un agent peut vous accompagner par téléphone, maintenant ou plus tard.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un agent peut vous accompagner par téléphone, maintenant ou plus tard."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يمكن لأحد الوكلاء مرافقتك عبر الهاتف، الآن أو لاحقًا."
+          }
+        }
+      }
+    },
+    "Un agent vous rappelle au **%@**.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un agent vous rappelle au **%@**."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سيعاود وكيل الاتصال بك على **%@**."
+          }
+        }
+      }
+    },
+    "Un chargé AFA étudie votre dossier": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un chargé AFA étudie votre dossier"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مكلف من AFA يدرس ملفك"
+          }
+        }
+      }
+    },
+    "Un contrat qui expire bientôt. Deux rappels au plus.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un contrat qui expire bientôt. Deux rappels au plus."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عقد ينتهي قريبًا. تذكيران على الأكثر."
+          }
+        }
+      }
+    },
+    "Un dossier est déjà en cours": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un dossier est déjà en cours"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يوجد ملف قيد المعالجة"
+          }
+        }
+      }
+    },
+    "Un dossier existe déjà pour **%@**, déclaré le %@ à %@ (%@).": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un dossier existe déjà pour **%@**, déclaré le %@ à %@ (%@)."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يوجد ملف مسبقًا لـ **%@**، تم التصريح به يوم %@ على %@ (%@)."
+          }
+        }
+      }
+    },
+    "Un lien pour partager votre position avec l'agent.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un lien pour partager votre position avec l'agent."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رابط لمشاركة موقعك مع الوكيل."
+          }
+        }
+      }
+    },
+    "Un lien pour suivre l'aide jusqu'à son arrivée.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un lien pour suivre l'aide jusqu'à son arrivée."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رابط لمتابعة المساعدة حتى وصولها."
+          }
+        }
+      }
+    },
+    "Un SMS de confirmation est envoyé au %@.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un SMS de confirmation est envoyé au %@."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم إرسال رسالة SMS للتأكيد إلى %@."
+          }
+        }
+      }
+    },
+    "Une photo nette, à plat, avec tout le document visible.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une photo nette, à plat, avec tout le document visible."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "صورة واضحة، مسطحة، تُظهر الوثيقة كاملة."
+          }
+        }
+      }
+    },
+    "Une pièce est demandée": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une pièce est demandée"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وثيقة مطلوبة"
+          }
+        }
+      }
+    },
+    "Une pièce est demandée : **le certificat d'hospitalisation.**": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une pièce est demandée : **le certificat d'hospitalisation.**"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وثيقة مطلوبة: **شهادة الاستشفاء.**"
+          }
+        }
+      }
+    },
+    "Une question ?": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une question ?"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سؤال؟"
+          }
+        }
+      }
+    },
+    "Une question sur ce contrat ? Votre conseiller répond au %@.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une question sur ce contrat ? Votre conseiller répond au %@."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سؤال حول هذا العقد؟ يجيبك مستشارك على %@."
+          }
+        }
+      }
+    },
+    "Une question sur cette décision ? Un agent vous explique par téléphone.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une question sur cette décision ? Un agent vous explique par téléphone."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سؤال حول هذا القرار؟ يشرح لك أحد الوكلاء عبر الهاتف."
+          }
+        }
+      }
+    },
+    "Union européenne et de nombreux pays": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Union européenne et de nombreux pays"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الاتحاد الأوروبي وعدد من الدول"
+          }
+        }
+      }
+    },
+    "Urgence et prestation": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Urgence et prestation"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الطوارئ والخدمة"
+          }
+        }
+      }
+    },
+    "Urgences": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Urgences"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الطوارئ"
+          }
+        }
+      }
+    },
+    "Utiliser un autre numéro": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utiliser un autre numéro"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استعمال رقم آخر"
+          }
+        }
+      }
+    },
+    "Valable jusqu'au": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valable jusqu'au"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "صالح إلى غاية"
+          }
+        }
+      }
+    },
+    "Valable jusqu'au %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valable jusqu'au %@"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "صالح إلى غاية %@"
+          }
+        }
+      }
+    },
+    "valable jusqu'au %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "valable jusqu'au %@"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "صالح إلى غاية %@"
+          }
+        }
+      }
+    },
+    "Valider ce numéro": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valider ce numéro"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تأكيد هذا الرقم"
+          }
+        }
+      }
+    },
+    "Valider cette date": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valider cette date"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تأكيد هذا التاريخ"
+          }
+        }
+      }
+    },
+    "Versé le %@ sur votre compte.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versé le %@ sur votre compte."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم تحويله في %@ إلى حسابك."
+          }
+        }
+      }
+    },
+    "Voici ce que nous savons de vous. C'est bien vous ?": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voici ce que nous savons de vous. C'est bien vous ?"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هذا ما نعرفه عنك. هل هذا أنت؟"
+          }
+        }
+      }
+    },
+    "Voici votre déclaration. Vérifiez-la avant de l'envoyer.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voici votre déclaration. Vérifiez-la avant de l'envoyer."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هذا تصريحك. تحقق منه قبل إرساله."
+          }
+        }
+      }
+    },
+    "Voir le détail": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voir le détail"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عرض التفاصيل"
+          }
+        }
+      }
+    },
+    "Voir mon contrat": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voir mon contrat"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عرض عقدي"
+          }
+        }
+      }
+    },
+    "Voir mon dossier en cours": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voir mon dossier en cours"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عرض ملفي الجاري"
+          }
+        }
+      }
+    },
+    "Voir mon historique": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voir mon historique"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عرض سجلي"
+          }
+        }
+      }
+    },
+    "Voir toutes les garanties": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voir toutes les garanties"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عرض كل الضمانات"
+          }
+        }
+      }
+    },
+    "Vos contrats expirés restent lisibles ci-dessous. Pour en rattacher un autre, saisissez son numéro.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vos contrats expirés restent lisibles ci-dessous. Pour en rattacher un autre, saisissez son numéro."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تبقى عقودك المنتهية مقروءة أدناه. لإضافة عقد آخر، أدخل رقمه."
+          }
+        }
+      }
+    },
+    "Vos données n'ont pas pu être chargées. Réessayez dans un instant.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vos données n'ont pas pu être chargées. Réessayez dans un instant."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذر تحميل بياناتك. أعد المحاولة بعد قليل."
+          }
+        }
+      }
+    },
+    "Vos dossiers terminés apparaîtront ici.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vos dossiers terminés apparaîtront ici."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ستظهر ملفاتك المنتهية هنا."
+          }
+        }
+      }
+    },
+    "Vos réponses sont gardées. Réessayez, ou appelez l'assistance.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vos réponses sont gardées. Réessayez, ou appelez l'assistance."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أجوبتك محفوظة. أعد المحاولة، أو اتصل بالمساعدة."
+          }
+        }
+      }
+    },
+    "Votre aide n'arrive pas ?": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre aide n'arrive pas ?"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المساعدة لم تصل؟"
+          }
+        }
+      }
+    },
+    "Votre chargée la vérifie. Vous recevrez une notification à la prochaine étape.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre chargée la vérifie. Vous recevrez une notification à la prochaine étape."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المكلفة بملفك تتحقق منها. ستتوصل بإشعار في المرحلة التالية."
+          }
+        }
+      }
+    },
+    "Votre conseiller": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre conseiller"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مستشارك"
+          }
+        }
+      }
+    },
+    "Votre contrat Auto **expire dans %lld jours.**": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre contrat Auto **expire dans %lld jours.**"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عقد السيارة الخاص بك **ينتهي بعد %lld يومًا.**"
+          }
+        }
+      }
+    },
+    "Votre contrat prend fin le **%@**. Votre conseiller vérifie avec vous ce qui doit être couvert, puis le renouvelle.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre contrat prend fin le **%@**. Votre conseiller vérifie avec vous ce qui doit être couvert, puis le renouvelle."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ينتهي عقدك في **%@**. يتحقق مستشارك معك مما يجب تغطيته، ثم يجدده."
+          }
+        }
+      }
+    },
+    "Votre contrat Santé **expire dans %lld jours.**": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre contrat Santé **expire dans %lld jours.**"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عقد الصحة الخاص بك **ينتهي بعد %lld يومًا.**"
+          }
+        }
+      }
+    },
+    "Votre contrat Voyage **expire dans %lld jours.**": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre contrat Voyage **expire dans %lld jours.**"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عقد السفر الخاص بك **ينتهي بعد %lld يومًا.**"
+          }
+        }
+      }
+    },
+    "Votre fichier est gardé. Réessayez, ou appelez l'assistance si le problème continue.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre fichier est gardé. Réessayez, ou appelez l'assistance si le problème continue."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ملفك محفوظ. أعد المحاولة، أو اتصل بالمساعدة إذا استمر المشكل."
+          }
+        }
+      }
+    },
+    "Votre identité ne peut pas être modifiée dans l'application. Appelez l'assistance : un agent vérifie avec vous.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre identité ne peut pas être modifiée dans l'application. Appelez l'assistance : un agent vérifie avec vous."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يمكن تعديل هويتك في التطبيق. اتصل بالمساعدة: يتحقق أحد الوكلاء معك."
+          }
+        }
+      }
+    },
+    "Votre numéro": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre numéro"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رقمك"
+          }
+        }
+      }
+    },
+    "Votre numéro est gardé. Appelez l'assistance maintenant : c'est le plus sûr.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre numéro est gardé. Appelez l'assistance maintenant : c'est le plus sûr."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رقمك محفوظ. اتصل بالمساعدة الآن: هذا هو الأضمن."
+          }
+        }
+      }
+    },
+    "Votre n° de contrat": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre n° de contrat"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رقم عقدك"
+          }
+        }
+      }
+    },
+    "Votre passeport, votre attestation de voyage et le numéro de l'assistance.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre passeport, votre attestation de voyage et le numéro de l'assistance."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جواز سفرك، شهادة السفر ورقم المساعدة."
+          }
+        }
+      }
+    },
+    "Votre position est envoyée à l'agent pour cette demande seulement.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre position est envoyée à l'agent pour cette demande seulement."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يُرسَل موقعك إلى الوكيل لهذا الطلب فقط."
+          }
+        }
+      }
+    },
+    "Votre position n'est pas partagée. Donnez une ville, une route ou une borne kilométrique : l'agent s'en sert pour vous trouver.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre position n'est pas partagée. Donnez une ville, une route ou une borne kilométrique : l'agent s'en sert pour vous trouver."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "موقعك غير مُشارك. أعطِ اسم مدينة أو طريق أو علامة كيلومترية: يستعملها الوكيل لإيجادك."
+          }
+        }
+      }
+    },
+    "Votre position sert à envoyer l'aide au bon endroit. Elle est partagée pour cette demande seulement.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre position sert à envoyer l'aide au bon endroit. Elle est partagée pour cette demande seulement."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يُستعمل موقعك لإرسال المساعدة إلى المكان الصحيح. ويُشارَك لهذا الطلب فقط."
+          }
+        }
+      }
+    },
+    "Votre saisie est gardée. Réessayez quand le réseau revient.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre saisie est gardée. Réessayez quand le réseau revient."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ما أدخلته محفوظ. أعد المحاولة عند عودة الشبكة."
+          }
+        }
+      }
+    },
+    "Vous choisissez : appeler l'assistance, être rappelé ou écrire dans le chat. L'application n'envoie rien au plateau : pendant l'appel, l'assistance vous envoie un SMS avec un lien pour partager votre position et suivre l'aide.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vous choisissez : appeler l'assistance, être rappelé ou écrire dans le chat. L'application n'envoie rien au plateau : pendant l'appel, l'assistance vous envoie un SMS avec un lien pour partager votre position et suivre l'aide."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تختار: الاتصال بالمساعدة، أو طلب معاودة الاتصال، أو الكتابة في الدردشة. لا يرسل التطبيق أي شيء إلى مركز المساعدة: أثناء المكالمة، ترسل لك المساعدة رسالة SMS برابط لمشاركة موقعك ومتابعة المساعدة."
+          }
+        }
+      }
+    },
+    "Vous l'aviez commencée le %@ à %@. Vos réponses sont gardées.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vous l'aviez commencée le %@ à %@. Vos réponses sont gardées."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بدأته يوم %@ على %@. أجوبتك محفوظة."
+          }
+        }
+      }
+    },
+    "Vous modifiez une réponse.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vous modifiez une réponse."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أنت تعدّل جوابًا."
+          }
+        }
+      }
+    },
+    "Vous pouvez aussi le dire à l'agent par téléphone.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vous pouvez aussi le dire à l'agent par téléphone."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يمكنك أيضًا إخبار الوكيل به عبر الهاتف."
+          }
+        }
+      }
+    },
+    "Vous êtes hors ligne": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vous êtes hors ligne"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أنت غير متصل"
+          }
+        }
+      }
+    },
+    "Vous êtes hors ligne. **Le document s'ouvrira avec le réseau.**": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vous êtes hors ligne. **Le document s'ouvrira avec le réseau.**"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أنت غير متصل. **ستُفتح الوثيقة عند عودة الشبكة.**"
+          }
+        }
+      }
+    },
+    "Vous êtes hors ligne. L'appel marche sans internet. Le rappel et le chat reviendront avec le réseau.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vous êtes hors ligne. L'appel marche sans internet. Le rappel et le chat reviendront avec le réseau."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أنت غير متصل. المكالمة تعمل بدون إنترنت. تعود معاودة الاتصال والدردشة مع الشبكة."
+          }
+        }
+      }
+    },
+    "Voyage": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voyage"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "السفر"
+          }
+        }
+      }
+    },
+    "Véhicule": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Véhicule"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "السيارة"
+          }
+        }
+      }
+    },
+    "Vérification…": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vérification…"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جارٍ التحقق…"
+          }
+        }
+      }
+    },
+    "Vérifiez la référence : elle commence par SIN- et figure dans le SMS de confirmation.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vérifiez la référence : elle commence par SIN- et figure dans le SMS de confirmation."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تحقق من المرجع: يبدأ بـ SIN- ويوجد في رسالة SMS للتأكيد."
+          }
+        }
+      }
+    },
+    "Vérifiez la référence ou appelez l'assistance.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vérifiez la référence ou appelez l'assistance."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تحقق من المرجع أو اتصل بالمساعدة."
+          }
+        }
+      }
+    },
+    "Vérifiez votre connexion. L'appel à l'assistance marche sans internet.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vérifiez votre connexion. L'appel à l'assistance marche sans internet."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تحقق من اتصالك. الاتصال بالمساعدة يعمل بدون إنترنت."
+          }
+        }
+      }
+    },
+    "Vérifiez-le sur votre attestation : il ressemble à AUTO-2026-0481. Votre conseiller peut aussi le retrouver pour vous.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vérifiez-le sur votre attestation : il ressemble à AUTO-2026-0481. Votre conseiller peut aussi le retrouver pour vous."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تحقق منه في شهادتك: يشبه AUTO-2026-0481. يمكن لمستشارك أيضًا إيجاده لك."
+          }
+        }
+      }
+    },
+    "Youssef · panne de nuit": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Youssef · panne de nuit"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يوسف · عطب ليلي"
+          }
+        }
+      }
+    },
+    "À l'étranger": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "À l'étranger"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "في الخارج"
+          }
+        }
+      }
+    },
+    "à venir": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "à venir"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قادمة"
+          }
+        }
+      }
+    },
+    "Écrire dans le chat": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Écrire dans le chat"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الكتابة في الدردشة"
+          }
+        }
+      }
+    },
+    "Épouse": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Épouse"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "زوجة"
+          }
+        }
+      }
+    },
+    "Étape %lld sur %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Étape %lld sur %lld"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المرحلة %lld من %lld"
+          }
+        }
+      }
+    },
+    "Étapes": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Étapes"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المراحل"
+          }
+        }
+      }
+    },
+    "Étude du dossier": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Étude du dossier"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دراسة الملف"
+          }
+        }
+      }
+    },
+    "Être rappelé": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Être rappelé"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "طلب معاودة الاتصال"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
