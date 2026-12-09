@@ -250,3 +250,12 @@ Source : page Notion « Back to the roots » (lead). Réponses du lead le 08/12 
 - **Ajouter un contrat :** rattacher un contrat existant (saisie du n°), pas de vente.
 - **Détail d'un contrat :** onglets Aperçu · Garanties · Bénéficiaires · Documents.
 - **Alertes :** toaster type Lemonade (carte blanche en haut, icône, fermer).
+
+## 09/12 · Police de l'app : Inter
+- **Décision :** Inter est la police AFA. Elle remplace DM Sans et Merriweather (titres à empattements) partout.
+- **Qui :** le lead.
+- **Mise en œuvre :** page 50 (styles « L · … » et textes) et carte holographique 313:1196 passées en Inter ; anciens titres serif → Inter Semi Bold, interlettrage −1,5 %. Reste à corriger : titre « Accueil » disparu de l'en-tête, ligne « Valable jusqu'au … · 3 bénéficiaires » mal coupée.
+
+## 09/12 · Prototype codé iOS (SwiftUI, Xcode)
+- **Décision :** le lead veut développer l'app dans Xcode, avec un agent dans une autre session.
+- **Livrable :** prompt complet `ui/2026-12-09-prompt-app-ios.md`.
