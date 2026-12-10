@@ -283,3 +283,7 @@ Source : page Notion « Back to the roots » (lead). Réponses du lead le 08/12 
 - **Décision (lead) :** l'app sera développée en **React Native**. Le design system est construit dans le fichier Figma 0nyPJyWqsfgiuOHb2BlRfT (à renommer « AFA · Design System »), puis publié en bibliothèque par le lead.
 - **Principes :** tokens sémantiques façon shadcn (portables vers NativeWind / React Native), fondations iOS (cibles 44 pt), deux modes « Clair » et « Objet précieux » (direction A), prêt pour l'arabe (RTL), WCAG 2.2 AA.
 - **Méthode (lead, « on commence ») :** par étapes. D'abord les fondations (variables + styles de texte), revue du lead par commentaires Figma, puis les composants.
+
+## 10/12 · Barre d'onglets en verre, thèmes par type de contrat
+- **Décision (lead) :** la barre d'onglets flottante passe en verre (Verre/Barre d'onglets), comme proposé dans les fondations (section 24:3). Elle remplace la pilule blanche opaque de 1:466.
+- **Demande (lead) :** chaque type de contrat (Voyage, Auto, Santé) a son propre thème de carte, avec un motif lié. Explorations à produire, puis choix du lead.

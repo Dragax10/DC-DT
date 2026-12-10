@@ -12,6 +12,7 @@ Ajout du 10/12 : le verre devient une matière visible (section **Verre 24:3**, 
 |---|---|---|
 | Couverture | Cadre « Couverture » : titre, Version 0.2 · 10/12/2026, « Fondations v0.2, en revue » | 0:1 / 8:2 |
 | Fondations | En-tête 15:2 · Couleurs sémantiques 15:12 · Contrastes 16:2 · **Décision du lead · Couleur d’erreur 16:514** · Couleurs primitives 17:2 · Typographie 17:238 · Espacements, rayons et tailles 17:346 · Élévation et matières 18:2 · **Verre 24:3** · Code · NativeWind 18:36 · Règles et notes 18:86 | 3:2 |
+| Explorations · Thèmes contrat | Explorations des thèmes de carte par type (voir « Thèmes contrat ») | 32:2 / 32:3 |
 | Composants · Patterns AFA · Documentation | vides | 3:3 · 3:4 · 3:5 |
 
 Tous les cadres de documentation sont liés aux variables : couleurs, espacements (gap et marges internes) et rayons. Aucun cadre ne rogne son contenu.
@@ -196,7 +197,7 @@ Le givre de l’effet Verre natif ne peut pas être lié à une variable (refus�
 - **Opacité minimale derrière du texte : 85 %** (`glass-fill-text`, `tab-bar`).
 - **Repli « Réduire la transparence »** : `glass-fill-opaque` (Clair #FFFFFF, Objet précieux #0D1B5D). Flou et effet Verre retirés ; contour et ombre gardés. Échantillon dans la section.
 
-**Écart avec la référence.** Dans 1:466, la pilule de la barre d’onglets (1:553) est blanche et **opaque** (100 %, sans flou), ombre #0B2A45 10 % y 10 flou 30, rayon 36, 353 × 72, onglets 66 × 72, emplacement SOS 77. Notre barre en verre est donc une **proposition à valider** ; l’ombre reprend la référence. L’encart 1:485 n’a pas de flou non plus (#06143D 40 %, contour #C6DFFF 26 %, rayon 16) : on a ajouté le flou 24.
+**Écart avec la référence.** Dans 1:466, la pilule de la barre d’onglets (1:553) est blanche et **opaque** (100 %, sans flou), ombre #0B2A45 10 % y 10 flou 30, rayon 36, 353 × 72, onglets 66 × 72, emplacement SOS 77. Notre barre en verre était une proposition ; **le lead l’a validée le 10/12** (`decisions.md`). L’ombre reprend la référence. L’encart 1:485 n’a pas de flou non plus (#06143D 40 %, contour #C6DFFF 26 %, rayon 16) : on a ajouté le flou 24.
 
 **Guillochis et sceau.** Le motif officiel « Holo · Motif de sécurité » de 1:470 est un composant distant que l’API n’a pas pu importer. La carte holo 18:15 et la scène 24:72 portent une **approximation** procédurale (ondes sinusoïdales, trait holo-foreground 0,5 pt, opacité 12 %, nœud 24:107). Le vrai motif et le sceau (logo en image) viendront avec le composant Carte holo.
 
@@ -286,6 +287,32 @@ Interdits (affichés dans 16:2) :
 Icônes : Material Symbols Rounded, glyphes de police (prennent les jetons de texte), 24 ou 20 pt, poids 400.
 RTL : auto layout, espacements logiques start / end, icônes directionnelles inversées.
 
+## Thèmes contrat (exploration, en attente du choix du lead)
+
+Demande du lead (10/12) : un thème de carte par type de contrat, avec un motif lié. Page « Explorations · Thèmes contrat » (32:2, cadre 32:3), placée avant Composants. Rien n’est lié aux collections.
+
+Invariants : structure de 1:470 (rayon 23, ombre holo, « Contrat n° », produit, statut en toutes lettres, encart en verre glass-fill + glass-border + Verre/Panneau), texte blanc ≥ 4,5:1. Pas de rouge. La couleur du thème est décorative, jamais pour du texte ni un statut. Le type se lit par motif + icône Material Symbols Rounded (flight, directions_car, health_and_safety) + mot, dans une pastille opaque en haut à droite.
+
+Motifs (vecteurs, traits 0,8 pt holo-foreground, opacité de groupe 14 %, tiers droit seulement) : Voyage = globe, méridiens et arcs de vol en pointillés ; Auto = arcs de compteur et graduations ; Santé = ondes douces verticales (pas d’ECG). Règle : aucun texte dans le tiers droit, sauf la pastille de type et l’encart (blanc sous un trait du motif : 4,17:1 sur la fin du dégradé ; sous l’encart : ≥ 7,44:1).
+
+| Option | Nœud | Idée | Marque | Reconnaissance | Accessibilité | Coût React Native |
+|---|---|---|---|---|---|---|
+| 1 · Motif seul | 32:8 | Même Dégradé/Holo partout, seul le motif change | Très forte | Moyenne (vignettes proches) | Inchangée (blanc ≥ 5,45:1) | Faible : un `<Svg>` par motif (react-native-svg), un LinearGradient |
+| 2 · Motif + teinte | 33:2 | Motifs + glissement du dégradé dans la famille bleue | Forte (règle de teinte à fixer) | Meilleure, même en pile | Blanc ≥ 5,21:1 ; daltonisme ci-dessous | Faible : 3 jeux d’arrêts |
+| Idée · zellige | 33:344 | Trame d’étoiles à huit pointes à 5 % sous toute la carte + motif du type | Ancrage marocain, à valider | Aucun gain | Pire point 4,95:1 (4,72:1 avec la teinte Santé) : plafond 5 % | Plus lourd : ~230 tracés, SVG en cache ou image pré-rendue |
+
+Brouillon de primitives de l’option 2 (non créées, non liées ; arrêts aux positions de Dégradé/Holo) :
+
+| Type | start | mid | end | Blanc sur start / mid / end |
+|---|---|---|---|---|
+| contract-voyage-* | #0A2A5E | #0E5794 | #126EAC | 13,95 / 7,47 / 5,45 |
+| contract-auto-* | #12164A | #28307E | #3D47A8 | 16,94 / 11,57 / 7,88 |
+| contract-sante-* | #0A2B52 | #0E5873 | #13778A | 14,19 / 7,89 / 5,21 |
+
+Daltonisme (Machado 2009, ΔE CIE76 sur la fin du dégradé) : protanopie V/A 19,1 · V/S 22,8 · A/S 40,2 ; deutéranopie 15,8 · 22,7 · 36,7 ; tritanopie 14,9 · **5,8** · 18,9. Voyage et Santé se rapprochent en tritanopie : le motif, l’icône et le mot portent la différence. Distance au vert de statut ≥ 53,9, au rouge SOS ≥ 86.
+
+Recommandation du studio (cadre 36:2) : option 2, sans zellige pour l’instant. Le guillochis officiel de 1:470 reste à intégrer avec le composant Carte holo.
+
 ## Questions ouvertes pour le lead
 
 1. **Couleur d’erreur (décision du lead, panneau 16:514).** Option A orange #C2410C / #FB923C (actuelle) ou option B rose #BE185D / #F472B6 (recommandée par la revue). Mes simulations (Machado 2009, ΔE CIE76) : en protanopie, l’orange et l’ambre d’avertissement se confondent (ΔE 1,2 ; la revue mesure 6,7 avec une autre méthode, même conclusion) ; le rose reste distinct (57,5). Distance au rouge SOS équivalente (28,4 contre 28,7). Les primitives rose/* sont prêtes : passer à B = changer deux alias (destructive, destructive-muted).
@@ -294,5 +321,6 @@ RTL : auto layout, espacements logiques start / end, icônes directionnelles inv
 4. **Bibliothèque « AFA Design kits ».** Visible dans l’organisation, ressemble à un kit shadcn générique, non réutilisée. À confirmer.
 5. **Renommage du fichier.** L’API ne peut pas renommer le fichier : à faire à la main (« AFA · Design System »).
 6. **Barre d’onglets sur Android.** Le grand aperçu (Large Content Viewer) n’existe que sur iOS : équivalent à définir.
-7. **Barre d’onglets en verre ou opaque ?** La référence 1:553 est opaque. Le verre (85 %, flou 24) est une proposition : à valider.
+7. ~~Barre d’onglets en verre ou opaque ?~~ **Tranché le 10/12 :** le lead valide la barre en verre (voir `decisions.md`).
 8. **Motif de sécurité.** Le composant distant « Holo · Motif de sécurité » n’a pas pu être importé. Publier la bibliothèque qui le contient, ou le copier dans ce fichier, pour remplacer l’approximation 24:107.
+9. **Thèmes contrat.** Option 1 ou 2 (page 32:2), et couche zellige oui / non.
