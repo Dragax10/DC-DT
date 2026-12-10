@@ -218,3 +218,9 @@ Merged from roadmap §9.2 and the 2026-11-17 list (desk review Part D). Website-
 - Lead fix: card shadows were cut off by clipping frames; unclipped.
 - Waiting for lead: review of lot 1 + 6 open questions (« ? » vs Aide tab, compact header on scroll, « Expire bientôt » vs « Expire dans 30 jours », double « Déclarer un sinistre », Nouveautés button target, beneficiary count).
 - Next: lot 2 — contracts list, contract detail (holo hero 313:1196 to switch to #0275C9, tabs Aperçu · Garanties · Bénéficiaires · Documents).
+
+## 10/12 · Direction de l'accueil choisie ; développement en pause
+- Référence UI : Figma « AFA app design » (tgdTiQ87ORt9qE1ADcS5l9), cadre 1:466 « A · Accueil · haut de page-chosen ».
+- Prototype SwiftUI de l'accueil écrit (`app-ios/`, non compilé) : **en pause** à la demande du lead. Remote Control : le Mac ne partage pas encore ses dossiers avec les sessions cloud (à revoir plus tard).
+- Retour à l'UX. En attente du lead : points 4-6 de la critique de l'accueil (titre « Mes contrats », « Déclarer un dossier » vs « sinistre », accès au profil), textes < 14 pt sur la carte, statut du contrat.
+- Prochain : décliner le style choisi sur les écrans suivants (liste et détail des contrats, feuille SOS, suivi).
