@@ -300,6 +300,7 @@ Motifs (vecteurs, traits 0,8 pt holo-foreground, opacité de groupe 14 %, tiers 
 | 1 · Motif seul | 32:8 | Même Dégradé/Holo partout, seul le motif change | Très forte | Moyenne (vignettes proches) | Inchangée (blanc ≥ 5,45:1) | Faible : un `<Svg>` par motif (react-native-svg), un LinearGradient |
 | 2 · Motif + teinte | 33:2 | Motifs + glissement du dégradé dans la famille bleue | Forte (règle de teinte à fixer) | Meilleure, même en pile | Blanc ≥ 5,21:1 ; daltonisme ci-dessous | Faible : 3 jeux d’arrêts |
 | Idée · zellige | 33:344 | Trame d’étoiles à huit pointes à 5 % sous toute la carte + motif du type | Ancrage marocain, à valider | Aucun gain | Pire point 4,95:1 (4,72:1 avec la teinte Santé) : plafond 5 % | Plus lourd : ~230 tracés, SVG en cache ou image pré-rendue |
+| 4 · Carte en verre | 38:2 | Dalle teintée avec effet Verre natif, aura floue + motif dans la carte, encart 85 % | La plus « objet précieux » | Bonne (teinte + aura + motif) | Pire texte 6,68:1 mesuré ; repli opaque | Le plus élevé : réfraction impossible, aura en image pré-rendue, +2 à 3 jours |
 
 Brouillon de primitives de l’option 2 (non créées, non liées ; arrêts aux positions de Dégradé/Holo) :
 
@@ -311,7 +312,30 @@ Brouillon de primitives de l’option 2 (non créées, non liées ; arrêts aux 
 
 Daltonisme (Machado 2009, ΔE CIE76 sur la fin du dégradé) : protanopie V/A 19,1 · V/S 22,8 · A/S 40,2 ; deutéranopie 15,8 · 22,7 · 36,7 ; tritanopie 14,9 · **5,8** · 18,9. Voyage et Santé se rapprochent en tritanopie : le motif, l’icône et le mot portent la différence. Distance au vert de statut ≥ 53,9, au rouge SOS ≥ 86.
 
-Recommandation du studio (cadre 36:2) : option 2, sans zellige pour l’instant. Le guillochis officiel de 1:470 reste à intégrer avec le composant Carte holo.
+### Option 4 · Carte en verre (38:2)
+
+Demande du lead : une carte en verre, accessible, avec toutes les infos.
+
+- **Matière.** Fond de carte opaque en dégradé foncé par type (Voyage #06183F → #0A2A5E, Auto #0B0F38 → #12164A, Santé #061F3C → #0A2B52). Dans la carte : aura floue de la couleur du type (Voyage #2E9BE0, Auto #6A70E8, Santé #25A6B5 ; ellipse 230 × 190, 55 %, flou 48 ; aura secondaire 30 %, flou 40) et motif du type à 18 %. Par-dessus : dalle teintée (teinte mid de l’option 2 à 25 %) avec reflet intérieur glass-highlight et **effet Verre natif** (givre 4, réfraction 0,6, profondeur 20, lumière −45° à 70 %, dispersion 0,08). Contour Verre/Reflet contour 1 pt, ombre Élévation/Carte holo. Lumière fixe, aucune animation ni inclinaison.
+- **Infos.** Pastille type (icône + mot), pastille statut (point + mot : Actif, Expire bientôt, Expiré), nom du produit, « Contrat n° » + bouton copier (zone 46 × 46, « Copier le numéro du contrat »), encart glass-fill-text 85 % : « Valable jusqu’au … » + bénéficiaires (Auto : véhicule + plaque). Rien sous 14 pt.
+- **Nœuds.** Accueil Voyage 38:6, Auto 38:60, Santé 38:124 ; pile 38:306 ; repli opaque (pile des 3) 38:442 ; contexte Objet précieux (en-tête C02, carte Santé « Expiré ») 38:447 / 38:452 ; contrastes 38:492 ; pour et contre 39:14.
+- **Repli « Réduire la transparence » / Android.** Même carte, fond dégradé opaque, sans aura, sans dalle ni effet Verre ; encart glass-fill-opaque ; motif conservé.
+
+Contrastes mesurés sur le rendu Figma réel (aura, réfraction et dispersion compris ; texte rendu invisible ; pixel le plus clair dans la boîte de chaque texte) :
+
+| Élément | Voyage | Auto | Santé | Objet précieux | Repli opaque |
+|---|---|---|---|---|---|
+| Nom du produit (22 pt, sur la dalle) | **6,68** | 9,25 | 6,81 | 6,81 | ≥ 8,76 |
+| Contrat n° (14 pt, sur la dalle) | 7,08 | 9,57 | 7,03 | 7,03 | ≥ 15,02 |
+| Libellés des pastilles (fond holo-panel opaque) | 17,87 | 17,87 | 17,87 | 17,87 | 17,87 |
+| Encart 85 % (validité, bénéficiaires / véhicule) | 15,88 | 16,30 | 15,88 | 15,88 | 15,77 |
+| Icône copier sur le fond du bouton (non textuel, seuil 3) | 4,51 | 5,70 | 4,32 | 4,33 | ≥ 8,99 |
+
+Contour des pastilles et du bouton : holo-foreground à 80 %, ≥ 6,7:1 contre la dalle (calcul). À 50 %, le contour ne passait pas 3:1 ; il a été relevé.
+
+React Native : réfraction et dispersion impossibles. expo-blur ne floute que ce qui est derrière la vue, donc l’aura et le motif deviennent une image pré-rendue par type (PNG @2x/@3x, ~60 à 120 Ko) ou un SVG, sous un BlurView facultatif. Le reflet de bord devient un contour en dégradé. Coût : ~2 à 3 jours de plus que l’option 2. Android : sans BlurView, l’image pré-floutée suffit, le rendu est très proche (sans réfraction).
+
+Recommandation du studio (cadre 36:2) : **option 2 pour les cartes de l’accueil ; verre de l’option 4 réservé à la carte de l’en-tête du détail (C02, Objet précieux)**, en version React Native (image d’aura + contour), sans promettre la réfraction montrée dans Figma. Le zellige reste une piste de marque à valider à part. Le guillochis officiel de 1:470 reste à intégrer avec le composant Carte holo.
 
 ## Questions ouvertes pour le lead
 
@@ -323,4 +347,4 @@ Recommandation du studio (cadre 36:2) : option 2, sans zellige pour l’instant.
 6. **Barre d’onglets sur Android.** Le grand aperçu (Large Content Viewer) n’existe que sur iOS : équivalent à définir.
 7. ~~Barre d’onglets en verre ou opaque ?~~ **Tranché le 10/12 :** le lead valide la barre en verre (voir `decisions.md`).
 8. **Motif de sécurité.** Le composant distant « Holo · Motif de sécurité » n’a pas pu être importé. Publier la bibliothèque qui le contient, ou le copier dans ce fichier, pour remplacer l’approximation 24:107.
-9. **Thèmes contrat.** Option 1 ou 2 (page 32:2), et couche zellige oui / non.
+9. **Thèmes contrat.** Option 1, 2, 4 ou le mélange 2 (accueil) + 4 (détail C02) (page 32:2) ; couche zellige oui / non.
