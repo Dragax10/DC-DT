@@ -335,7 +335,35 @@ Contour des pastilles et du bouton : holo-foreground à 80 %, ≥ 6,7:1 contre l
 
 React Native : réfraction et dispersion impossibles. expo-blur ne floute que ce qui est derrière la vue, donc l’aura et le motif deviennent une image pré-rendue par type (PNG @2x/@3x, ~60 à 120 Ko) ou un SVG, sous un BlurView facultatif. Le reflet de bord devient un contour en dégradé. Coût : ~2 à 3 jours de plus que l’option 2. Android : sans BlurView, l’image pré-floutée suffit, le rendu est très proche (sans réfraction).
 
-Recommandation du studio (cadre 36:2) : **option 2 pour les cartes de l’accueil ; verre de l’option 4 réservé à la carte de l’en-tête du détail (C02, Objet précieux)**, en version React Native (image d’aura + contour), sans promettre la réfraction montrée dans Figma. Le zellige reste une piste de marque à valider à part. Le guillochis officiel de 1:470 reste à intégrer avec le composant Carte holo.
+Recommandation précédente (remplacée par celle de l’option 5) : option 2 sur l’accueil, verre de l’option 4 pour l’en-tête C02.
+
+### Option 5 · Verre Apple (43:2, en haut de la page 32:2)
+
+Demande du lead : l’option 4 est une carte teintée opaque. Il veut un vrai verre clair, façon Liquid Glass d’Apple (références Mobbin : CLEAR Vault, carte Tide). Idée : la carte est presque transparente, et c’est le fond qui est riche.
+
+- **Fond vivant (changement par rapport à 1:466).** Le haut de l’accueil (salutation, « Mes contrats », carte) passe sur un fond sombre de 451 pt de haut, arrondi en bas (24) : dégradé #0D1B5D → #153DA5, orbes floues aux teintes des types (cyan, indigo, turquoise, flou ~38), lueur #0275C9 sous la carte, motif du type qui traverse le bord droit. « Mes actions » et « Nouveautés » restent clairs. « Voir tout » devient un bouton de 44 pt. Mode Objet précieux explicite sur le fond.
+- **Matière (variante A · Clair, retenue).** Remplissage blanc 5 % + reflet blanc en dégradé (16 % → 2 % → 6 %). Effet Verre natif : givre 2, réfraction 1, profondeur 40, lumière spéculaire (intensité 0,95), dispersion 0,2. Contour Verre/Reflet contour 1,2 pt, reflet intérieur (ombre intérieure blanche 50 %, y 1) et lueur basse (blanche 10 %, y −10, flou 28), ombre #06143D 40 % (y 20, flou 44). Variantes étudiées : B · Légèrement givré (blanc 10 %, givre 12), C · Clair teinté (teinte du type 14 %, givre 3).
+- **Lisibilité.** « Voile de lisibilité » local dans la carte, côté texte seulement : dégradé #06143D 40 % → 28 % (0,62) → 0 (0,85). Règle : aucun orbe lumineux sous la colonne de texte ; les orbes sont posés sur le bord droit et les coins, où le verre les fait plier.
+- **Infos.** Comme l’option 4 : pastille type (icône + mot), statut en mots, produit (28 pt), « Contrat n° » + bouton copier (44 × 44), « Valable jusqu’au », bénéficiaires (Auto : véhicule + plaque). Pastilles et bouton : fond holo-panel, contour blanc 80 %.
+- **Nœuds.** Section 43:2. Accueil complet 390 × 844 : 44:2 (fond 44:3, carte héros 44:37, « Voir tout » 49:2, barre d’onglets en verre 44:101). Variantes A / B / C : 43:14, 43:73, 43:132. Trois types (A) : Voyage 43:194, Auto 43:253, Santé 43:322. Pile de 3 (verre sur verre, cartes de devant givre 10) : 45:5. En-tête C02 : 45:111 (carte 45:132). Repli opaque : 45:173 (« Voir tout » 49:3). Contrastes : 45:292. Note React Native et recommandation : 50:18 (50:19, 50:23). Pour et contre : 50:27.
+- **Repli « Réduire la transparence » / Android.** Même composition ; la carte devient glass-fill-opaque, sans effet Verre ni flou ; pilule de la barre d’onglets opaque. « Réduire les animations » : lumière fixe (elle l’est déjà partout).
+
+Contrastes mesurés sur le rendu Figma réel (orbes, réfraction, dispersion et reflets compris ; texte rendu invisible ; pixel le plus clair dans la boîte de chaque texte) :
+
+| Élément | Mesure |
+|---|---|
+| Nom du produit (28 pt) | Accueil 11,02 · Voyage 12,29 · Auto 13,47 · Santé 13,30 · pile ≥ 10,13 · C02 12,69 · variantes B / C 10,66 / 11,60 · repli 15,77 |
+| Contrat n° (14 pt) | ≥ 12,09 |
+| Validité, bénéficiaires, véhicule (14 et 16 pt) | Pire **5,47** (« Bénéficiaires », Santé) · véhicule Auto 9,17 · dates ≥ 12,57 |
+| Pastilles, bouton copier, « Voir tout » | 17,87 (fond rendu opaque) ; contours blancs 80 % ≥ 3:1 |
+| En-têtes sur le fond | « Mes contrats » **5,33** · « Bonjour, Sanaa » 10,00 · « 9:41 » 10,11 · C02 titre 14,73, onglets 9,32 |
+| Repli opaque | 15,77 partout |
+
+Pire texte : **5,33:1** (« Mes contrats »). Corrigé en route : la première version avait un titre à 2,2:1 et « Voir tout » à 2,0:1 (orbes sous le texte). Toute nouvelle composition de fond doit être re-mesurée.
+
+React Native (note 50:19) : le fond devient une image pré-rendue @2x/@3x par type (~150 à 250 Ko) ou un Canvas react-native-skia. BlurView (expo-blur) marche ici, car le fond est vraiment derrière la carte. Contour et reflet : dégradé + ombre intérieure simulée. Réfraction et dispersion : seulement avec Liquid Glass natif d’Apple (iOS 26) via un module natif, par ex. `expo-glass-effect` (**à vérifier** : disponibilité, API, version d’Expo), ou un shader Skia maison (déconseillé). Android : image + verre clair + voile, sans réfraction. Effort : base 3 à 4 jours ; + 2 à 3 jours pour Liquid Glass iOS 26 si le module se confirme ; Skia maison 5 à 8 jours de plus. **Conseillé : 5 à 7 jours.**
+
+Recommandation du studio (cadres 50:23 et 36:2) : **option 5 pour la zone contrats de l’accueil et l’en-tête C02** ; c’est le seul « waouh » qui reste lisible, parce que le fond est à nous. En code : image de fond + BlurView partout, Liquid Glass iOS 26 en bonus, sans promettre la réfraction sur Android. Plan B si le lead refuse de changer le haut de l’accueil : option 2. Le zellige reste une piste à part. Le guillochis officiel de 1:470 reste à intégrer avec le composant Carte holo.
 
 ## Questions ouvertes pour le lead
 
@@ -347,4 +375,5 @@ Recommandation du studio (cadre 36:2) : **option 2 pour les cartes de l’accuei
 6. **Barre d’onglets sur Android.** Le grand aperçu (Large Content Viewer) n’existe que sur iOS : équivalent à définir.
 7. ~~Barre d’onglets en verre ou opaque ?~~ **Tranché le 10/12 :** le lead valide la barre en verre (voir `decisions.md`).
 8. **Motif de sécurité.** Le composant distant « Holo · Motif de sécurité » n’a pas pu être importé. Publier la bibliothèque qui le contient, ou le copier dans ce fichier, pour remplacer l’approximation 24:107.
-9. **Thèmes contrat.** Option 1, 2, 4 ou le mélange 2 (accueil) + 4 (détail C02) (page 32:2) ; couche zellige oui / non.
+9. **Thèmes contrat.** Option 5 (recommandée ; implique le fond sombre en haut de l’accueil, changement de 1:466) ou option 2 (plan B) ; 1 et 4 restent sur la page (32:2). Variante de verre A / B / C (A recommandée). Couche zellige oui / non.
+10. **expo-glass-effect.** Vérifier le module Liquid Glass iOS 26 (existence, API, version d’Expo) avant de chiffrer définitivement la réfraction.
