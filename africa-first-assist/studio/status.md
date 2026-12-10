@@ -235,3 +235,4 @@ Merged from roadmap §9.2 and the 2026-11-17 list (desk review Part D). Website-
 - En cours : fondations du design system (variables, typo) dans le fichier Figma 0nyPJyWqsfgiuOHb2BlRfT, par ui-designer, puis critic.
 - Prochaine étape : revue du lead par commentaires, puis composants.
 - En pause : A01 + C02 en direction A (reprendront avec le design system).
+- 10/12 : fondations v0.2 prêtes pour la revue du lead (critic passé, corrections appliquées). Fichier Figma 0nyPJyWqsfgiuOHb2BlRfT, page Fondations. En attente : couleur d'erreur (A orange / B rose, panneau 16:514), police arabe, taille Display, renommage du fichier.

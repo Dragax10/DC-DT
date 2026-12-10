@@ -1,0 +1,238 @@
+# Design system AFA · Fondations v0.2
+
+10 décembre 2026 · Statut : **Fondations v0.2, en revue** (revue du lead par commentaires Figma, avant les composants).
+Figma : fichier `0nyPJyWqsfgiuOHb2BlRfT` (« AFA · Design System »).
+Sources : `decisions.md` (entrées du 08/12 au 10/12), `ui/2026-12-09-prompt-app-ios.md` sections 1 et 2, référence 1:466 / 1:470 / 1:575 du fichier « AFA app design » (lecture seule).
+v0.2 applique la revue `reviews/2026-12-10-design-system-fondations.md`, sauf le choix de la couleur d’erreur (décision du lead).
+
+## Structure du fichier
+
+| Page | Contenu | Nœud |
+|---|---|---|
+| Couverture | Cadre « Couverture » : titre, Version 0.2 · 10/12/2026, « Fondations v0.2, en revue » | 0:1 / 8:2 |
+| Fondations | En-tête 15:2 · Couleurs sémantiques 15:12 · Contrastes 16:2 · **Décision du lead · Couleur d’erreur 16:514** · Couleurs primitives 17:2 · Typographie 17:238 · Espacements, rayons et tailles 17:346 · Élévation et matières 18:2 · **Code · NativeWind 18:36** · Règles et notes 18:86 | 3:2 |
+| Composants · Patterns AFA · Documentation | vides | 3:3 · 3:4 · 3:5 |
+
+Tous les cadres de documentation sont liés aux variables : couleurs, espacements (gap et marges internes) et rayons. Aucun cadre ne rogne son contenu.
+
+## Collections
+
+| Collection | Modes | Variables | Publication |
+|---|---|---|---|
+| Primitives | Valeur | 50 couleurs (dont 5 avec transparence) | masquées, scopes vides |
+| Sémantique | **Clair** · **Objet précieux** | 59 couleurs, toutes en alias des primitives | publiées |
+| Dimensions | Valeur | 43 (espacements, tailles, rayons, traits, typographie, flou, familles de police) | publiées |
+
+Syntaxe de code WEB : `var(--nom)` en kebab-case (`var(--card-foreground)`, `var(--spacing-4)`, `var(--ring-width)`). iOS et Android vides (React Native).
+
+**Objet précieux n’est pas un thème sombre général.** Il s’applique à un conteneur, sur 3 moments : carte et en-tête du détail d’un contrat, heure d’arrivée estimée (ETA), SOS. Tout le reste est en Clair.
+
+### Primitives
+
+| Groupe | Variables |
+|---|---|
+| Blanc | white #FFFFFF |
+| Gris | grey/50 #F5F6F8 · 100 #EEF0F3 · 200 #E6E8EC · 300 #D5D9DF · 400 #7A848F · 500 #6B7580 · 600 #55606C · 900 #1E2A36 |
+| Bleu AFA | blue/50 #EAF4FC · 300 #4DB3E6 · 500 #0275C9 · 600 #026FBE · 700 #015A9E |
+| Bleus profonds | deep/100 #C5D2EC · 200 #9AAAD0 · 300 #6F8AC9 · 500 #2564D4 · 600 #1E4BC0 · 700 #153DA5 · 750 #2E4A8C · 800 #152B6C · 900 #0D1B5D · 950 #06143D |
+| Marine | navy/500 #1F4E80 |
+| Rouge SOS (SOS seulement) | sos/300 #E42A44 · 400 #C41732 · 500 #981222 · 700 #730B20 |
+| Vert | green/50 #E7F6EE · 400 #3CC48A · 500 #1E9E6A · 700 #157A52 · 950 #0B3524 |
+| Ambre | amber/50 #FFF4D6 · 300 #FFD27A · 700 #8A5A00 · 900 #3D2800 |
+| Orange brûlé (erreur, option A) | orange/50 #FFF1E8 · 400 #FB923C · 700 #C2410C · 950 #3B1A0E |
+| Rose foncé (erreur, option B, en attente) | rose/50 #FDF2F8 · 400 #F472B6 · 700 #BE185D |
+| Transparences | alpha/grey-900-48 (#1E2A36 · 48 %) · alpha/deep-950-64 (#06143D · 64 %) · alpha/white-72 · alpha/deep-800-72 (#152B6C · 72 %) · alpha/white-16 |
+
+### Sémantique (Clair · Objet précieux)
+
+N = nouveau en v0.2. Scopes : fond = FRAME_FILL + SHAPE_FILL ; texte = TEXT_FILL ; trait = STROKE_COLOR ; effet = EFFECT_COLOR.
+
+| Jeton | Clair | Objet précieux | Scopes | Usage |
+|---|---|---|---|---|
+| **Surfaces et texte** | | | | |
+| background | #F5F6F8 grey/50 | #0D1B5D deep/900 | fond | Fond des écrans |
+| foreground | #1E2A36 grey/900 | #FFFFFF | texte | Texte principal, icônes (glyphes) |
+| card | #FFFFFF | #152B6C deep/800 | fond | Cartes, en-tête |
+| card-foreground | #1E2A36 | #FFFFFF | texte | Texte sur carte |
+| muted | #EEF0F3 grey/100 | #06143D deep/950 | fond | Surfaces discrètes |
+| muted-foreground | #55606C grey/600 | #C5D2EC deep/100 | texte | Dates, détails |
+| border | #E6E8EC | #2E4A8C deep/750 | trait, fond | Filets décoratifs |
+| overlay N | #1E2A36 · 48 % | #06143D · 64 % | fond | Voile sous une feuille |
+| **Actions** | | | | |
+| primary | #0275C9 | #0275C9 | fond | Bouton principal |
+| primary-foreground | #FFFFFF | #FFFFFF | texte | Texte du bouton principal |
+| primary-hover N | #026FBE | #026FBE | fond | Survol (clavier, souris) |
+| primary-pressed N | #015A9E | #015A9E | fond | Pressé |
+| secondary | #EEF0F3 | #153DA5 | fond | Bouton secondaire |
+| secondary-foreground | #1E2A36 | #FFFFFF | texte | |
+| secondary-hover N | #E6E8EC | #1E4BC0 | fond | |
+| secondary-pressed N | #D5D9DF | #2E4A8C | fond | |
+| link | #026FBE | #4DB3E6 | texte, forme | Liens, onglet actif, accents |
+| disabled N | #EEF0F3 | #2E4A8C | fond | Fond désactivé |
+| disabled-foreground N | #6B7580 | #9AAAD0 | texte | Texte désactivé (exempté ; 4,10 et 3,65:1) |
+| disabled-border N | #E6E8EC | #2E4A8C | trait | |
+| **Focus et champs** | | | | |
+| input | #7A848F | #6F8AC9 | trait | Contour des champs (≥ 3:1) |
+| ring | #0275C9 | #4DB3E6 | trait, effet | Anneau de focus |
+| ring-offset N | #F5F6F8 (= background) | #0D1B5D (= background) | trait, effet | Bande de 2 pt entre l’élément et l’anneau ; sur une carte, utiliser card |
+| **Retours et statuts** | | | | |
+| success N | #157A52 green/700 | #3CC48A green/400 | fond | Indicateur plein (coche). Texte dessus : blanc (5,33:1) / grey/900 (6,57:1) |
+| success-foreground N | #157A52 | #3CC48A | texte | « Dossier envoyé » |
+| success-muted N | #E7F6EE | #0B3524 | fond | Fond d’alerte succès ; contour success obligatoire en Objet précieux |
+| destructive | #C2410C | #FB923C | fond, texte, trait | Erreur (option A, **en attente de décision**) |
+| destructive-foreground | #FFFFFF | #1E2A36 | texte | |
+| destructive-muted | #FFF1E8 | **#3B1A0E orange/950** (était deep/950) | fond | Fond d’alerte erreur ; contour destructive obligatoire en Objet précieux |
+| warning | #FFF4D6 | #FFD27A | fond | Pastille « Expire bientôt » |
+| warning-foreground | #8A5A00 | #3D2800 | texte | |
+| info | #EAF4FC | #153DA5 | fond | |
+| info-foreground | #015A9E | #FFFFFF | texte | |
+| status-active | #1E9E6A | #3CC48A | **fond seulement** (TEXT_FILL retiré) | Point « Actif ». Libellé en foreground |
+| status-expired | #6B7580 | #7A848F | fond | Point « Expiré ». Libellé en foreground |
+| **Marque** | | | | |
+| brand-navy · brand-navy-foreground | #1F4E80 · #FFFFFF | idem | fond · texte | Toaster urgent |
+| **SOS (rouge réservé au SOS)** | | | | |
+| sos · sos-foreground | #981222 · #FFFFFF | idem | fond · texte | SOS uniquement |
+| sos-pressed N | #730B20 | idem | fond | SOS pressé |
+| sos-ring | #FFFFFF | idem | trait, fond | Anneau verre (porte le contraste en Objet précieux) |
+| sos-core-start / mid / end | #E42A44 / #C41732 / #730B20 | idem | fond | Dégradé du cœur SOS |
+| **Carte holographique** | | | | |
+| holo-start / mid / end | #0D1B5D / #153DA5 / #2564D4 | idem | fond | Dégradé de la carte (1:470) |
+| holo-foreground N | #FFFFFF | #FFFFFF | texte | Tout texte sur la carte holo |
+| holo-panel | #06143D | idem | fond | Encart, à 40 % |
+| holo-shadow | #152B6C | idem | effet | Ombre, à 34 % |
+| **Composants** | | | | |
+| tab-bar N | #FFFFFF · 72 % | #152B6C · 72 % | fond | Pilule en verre, flou blur/tab-bar |
+| tab-bar-border N | #E6E8EC | #FFFFFF · 16 % | trait | |
+| bubble-agent · -foreground N | #FFFFFF · #1E2A36 | #152B6C · #FFFFFF | fond · texte | Bulle AFA |
+| bubble-user · -foreground N | #0275C9 · #FFFFFF | idem | fond · texte | Bulle de la personne |
+| offline · offline-foreground N | #1E2A36 · #FFFFFF | #EEF0F3 · #1E2A36 | fond · texte | Bandeau « Hors ligne · mis à jour à 14:32 » |
+| skeleton N | #E6E8EC | #2E4A8C | fond | Chargement |
+
+### Dimensions
+
+| Groupe | Variables | Scopes |
+|---|---|---|
+| Espacements (base 4) | spacing/1 = 4 · 2 = 8 · 3 = 12 · 4 = 16 · 5 = 20 · 6 = 24 · 8 = 32 · 10 = 40 · 12 = 48 ; spacing/screen-margin = alias de spacing/5 | GAP seul (WIDTH_HEIGHT retiré) |
+| Tailles | size/touch-target 44 · size/sos 64 N · size/sos-glass 72 N · icon/sm 20 N · icon/md 24 N | WIDTH_HEIGHT |
+| Traits N | stroke/1 = 1 · stroke/2 = 2 · ring-width = 2 · ring-offset-width = 2 | STROKE_FLOAT |
+| Flou N | blur/tab-bar = 24 | EFFECT_FLOAT |
+| Rayons | radius/sm 8 · md 12 · lg 16 · xl 20 · 2xl 24 · holo 23 · full 9999 | CORNER_RADIUS |
+| Tailles de texte | font-size/display 36 · title-screen 28 · title-card 22 · title-section 20 · action 17 · body 16 · small 14 | FONT_SIZE |
+| Interlignes | line-height/display **44** (était 40) · title-screen 34 · title-card 28 · title-section 26 · action 22 · body 24 · small 20 | LINE_HEIGHT |
+| Familles N | font-family/sans = « Inter » (liée à tous les styles de texte) · font-family/arabic = « à choisir » | FONT_FAMILY / aucun |
+
+## Styles de texte (Inter seule, rien sous 14 pt / 14 sp)
+
+Taille, interligne et famille liés aux variables. En React Native, `fontScale` est linéaire : chaque style a un plafond `maxFontSizeMultiplier`, et ses conteneurs ont une hauteur libre.
+
+| Style | Taille / interligne | Graisse | Interlettrage | Plafond | Équivalent iOS | Usage |
+|---|---|---|---|---|---|---|
+| Display | 36 / 44 | Semi Bold | −2 % | 1,3 | Large Title (34/41) | Chiffre seul de l’ETA (« 23:15 », chiffres tabulaires) |
+| Titre écran | 28 / 34 | Semi Bold | −1,5 % | 1,5 | Title 1 | « Bonjour, Sanaa » |
+| Titre carte | 22 / 28 | Semi Bold | −1,5 % | 1,5 | Title 2 | Produit sur carte |
+| Titre section | 20 / 26 | Semi Bold | 0 | 1,5 | Title 3 | « Mes contrats » |
+| Ligne d’action | 17 / 22 | Medium | 0 | 2 | Body | Lignes de liste |
+| Corps | 16 / 24 | Regular | 0 | 2 | Callout | Texte courant |
+| Corps fort | 16 / 24 | Semi Bold | 0 | 2 | Callout | Mots clés ; phrase ETA complète |
+| Secondaire | 14 / 20 | Regular | 0 | 2 | Subheadline (ramené à 14) | Dates, détails |
+| Statut | 14 / 20 | Semi Bold | 0 | 1,5 | Subheadline | Pastilles |
+| Onglet | 14 / 20 | Medium | 0 | 1,3 + grand aperçu | Subheadline | Barre d’onglets : au-delà du plafond, appui long = Large Content Viewer (iOS), équivalent Android à prévoir |
+| Lien majuscules | 14 / 20 | Bold | +4 %, majuscules | 2 | Subheadline | « DÉCLARER UN SINISTRE » |
+
+Arabe : les interlignes devront grandir de 20 à 25 % (signes diacritiques). Une collection « Langue » (fr / ar) portera la famille et les interlignes quand la police arabe sera choisie.
+
+## Styles d’effet et de peinture
+
+| Style | Valeur |
+|---|---|
+| Élévation/Carte | Ombre portée noir 6 %, y 8, flou 24 |
+| Élévation/Carte holo | Ombre portée holo-shadow (#152B6C) à 34 %, y 8, flou 22 |
+| Dégradé/Holo N | Linéaire holo-start → holo-mid (55 %) → holo-end, arrêts liés aux variables |
+| Dégradé/Cœur SOS N | Linéaire sos-core-start → sos-core-mid → sos-core-end, arrêts liés ; SOS uniquement |
+
+## Focus
+
+Anneau `ring` de 2 pt (`ring-width`), décalé de 2 pt (`ring-offset-width`) par une bande `ring-offset` (= background ; sur une carte, `card`). Sans décalage, l’anneau disparaît : ring sur primary = 1,00:1 (Clair) et 2,03:1 (Objet précieux) ; ring sur sos = 1,80:1 (Clair). Avec décalage : ring sur ring-offset = 4,42:1 (Clair) et 6,69:1 (Objet précieux) ; ring sur card = 4,78:1 et 5,59:1. Échantillons focalisés (bouton principal, SOS) dans 16:2.
+
+## Contrastes (WCAG 2.2 AA)
+
+Texte ≥ 4,5:1 ; interface ≥ 3:1. Calculés sur les valeurs des variables ; dans 16:2, le fond de chaque échantillon est le fond du calcul.
+
+| Paire | Clair | Objet précieux | Seuil |
+|---|---|---|---|
+| foreground / background · card · muted | 13,49 · 14,59 · 12,78 | 15,77 · 13,17 · 17,87 | 4,5 |
+| muted-foreground / background · card · muted | 5,93 · 6,41 · 5,61 | 10,36 · 8,66 · 11,75 | 4,5 |
+| primary-foreground / primary · primary-pressed | 4,78 · 7,10 | idem | 4,5 |
+| secondary-foreground / secondary | 12,78 | 9,36 | 4,5 |
+| link / background · card · muted | 4,83 · 5,22 · 4,58 | 6,69 · 5,59 · 7,58 | 4,5 |
+| success-foreground / card · background · success-muted | 5,33 · 4,93 · 4,78 | 5,93 · 7,10 · 6,10 | 4,5 |
+| destructive / background · card · destructive-muted | 4,79 · 5,18 · 4,69 | 6,97 · 5,82 · 6,92 | 4,5 |
+| destructive-foreground / destructive | 5,18 | 6,45 | 4,5 |
+| warning-foreground / warning | 5,41 | 9,82 | 4,5 |
+| info-foreground / info | 6,37 | 9,36 | 4,5 |
+| brand-navy-foreground / brand-navy | 8,54 | 8,54 | 4,5 |
+| sos-foreground / sos | 8,59 | 8,59 | 4,5 |
+| holo-foreground / holo-start · mid · end | 15,77 · 9,36 · 5,45 | idem | 4,5 |
+| bubble-agent-foreground / bubble-agent | 14,59 | 13,17 | 4,5 |
+| bubble-user-foreground / bubble-user | 4,78 | 4,78 | 4,5 |
+| offline-foreground / offline | 14,59 | 12,78 | 4,5 |
+| status-active / card (point) | 3,41 | 5,93 | 3 |
+| status-expired / card (point) | 4,69 | 3,47 | 3 |
+| input / card · background | 3,80 · 3,52 | 3,86 · 4,62 | 3 |
+| ring / ring-offset · card | 4,42 · 4,78 | 6,69 · 5,59 | 3 |
+| ring / primary (sans décalage) | 1,00 → interdit | 2,03 → interdit | 3 |
+| ring / sos (sans décalage) | 1,80 → interdit | 3,64 | 3 |
+| sos / background | 7,94 | 1,84 → compensé par sos-ring (15,77:1) | 3 |
+| sos / card (barre d’onglets) | 8,59 | 1,53 → compensé par sos-ring (13,17:1) | 3 |
+| sos-ring / sos | 8,59 | 8,59 | 3 |
+
+En Clair, l’anneau sos-ring est invisible sur le fond (1,08:1) : c’est le cœur rouge qui porte le contraste. En Objet précieux, c’est l’inverse.
+
+Interdits (affichés dans 16:2) :
+1. `link` sur `holo-mid` (3,97:1) : sur la carte holo, tout texte en `holo-foreground`.
+2. #0275C9 en texte sur `background` Clair (4,42:1) : les liens utilisent `link` #026FBE.
+3. `status-active` / `status-expired` en texte (3,41:1 sur card, 3,16:1 sur background en Clair) : points seulement.
+4. Bouton `primary` sans libellé sur `card` Objet précieux (contour 2,75:1).
+5. Anneau de focus sans décalage.
+
+## Code · NativeWind (React Native)
+
+1. **Variables CSS en canaux RVB** séparés par des espaces, sans hex : `:root { --background: 245 246 248; --primary: 2 117 201; }`. Dans `tailwind.config.js` : `background: 'rgb(var(--background) / <alpha-value>)'`. Les modificateurs d’opacité marchent : `bg-holo-panel/40`. Les jetons qui portent déjà une opacité (overlay, tab-bar, tab-bar-border) sont exportés en rgba complet.
+2. **Objet précieux s’applique à un conteneur.** Clair sur `:root` ; Objet précieux redéfinit les mêmes variables sur un sous-arbre : classe `.theme-precieux` ou `vars()` de NativeWind sur la `View` du moment fort. Pas de bascule globale, aucun lien avec le mode sombre du téléphone.
+3. **Correspondance** :
+
+| Figma | Tailwind / NativeWind | Valeurs |
+|---|---|---|
+| Sémantique | theme.extend.colors | 59 jetons en `rgb(var(--x) / <alpha-value>)`, groupés (primary: { DEFAULT, foreground, hover, pressed }) |
+| spacing/* | theme.extend.spacing | 1: 4 … 12: 48, screen-margin: 20 |
+| radius/* | theme.extend.borderRadius | sm 8, md 12, lg 16, xl 20, 2xl 24, holo 23, full 9999 |
+| font-size + line-height | theme.extend.fontSize | display [36, 44], title-screen [28, 34], title-card [22, 28], title-section [20, 26], action [17, 22], body [16, 24], small [14, 20] |
+| font-family/* | theme.extend.fontFamily | sans: Inter ; arabic: à choisir |
+| stroke/*, ring-* | borderWidth, ringWidth, ringOffsetWidth | 1, 2 ; 2 ; 2 |
+| icon/*, size/* | theme.extend.size | icon-sm 20, icon-md 24, touch 44, sos 64, sos-glass 72 |
+| Styles d’effet | boxShadow ou style RN | à vérifier sur Android (elevation) |
+| Styles de texte | composant `<Text variant>` | classes + maxFontSizeMultiplier par style |
+
+## Règles (affichées dans 18:86)
+
+1. Rouge SOS #981222 (et dégradé du cœur SOS) : SOS uniquement.
+2. Jamais « proche » : « bénéficiaire ».
+3. Aucun texte sous 14 pt (iOS) / 14 sp (Android) ; micro-impression décorative masquée pour les lecteurs d’écran.
+4. Étincelle = suggestion : `auto_awesome` (spécimen affiché).
+5. Erreur = icône cercle (`error`), avertissement = icône triangle (`warning`), toujours avec un texte. Encart d’erreur ou de succès en Objet précieux : contour obligatoire.
+6. La couleur n’est jamais seule : point + libellé ; status-active / status-expired = points seulement.
+7. Focus : anneau 2 pt décalé de 2 pt.
+8. Objet précieux : 3 moments, sur un conteneur.
+9. Cibles tactiles ≥ 44 × 44 pt (48 dp Android).
+
+Icônes : Material Symbols Rounded, glyphes de police (prennent les jetons de texte), 24 ou 20 pt, poids 400.
+RTL : auto layout, espacements logiques start / end, icônes directionnelles inversées.
+
+## Questions ouvertes pour le lead
+
+1. **Couleur d’erreur (décision du lead, panneau 16:514).** Option A orange #C2410C / #FB923C (actuelle) ou option B rose #BE185D / #F472B6 (recommandée par la revue). Mes simulations (Machado 2009, ΔE CIE76) : en protanopie, l’orange et l’ambre d’avertissement se confondent (ΔE 1,2 ; la revue mesure 6,7 avec une autre méthode, même conclusion) ; le rose reste distinct (57,5). Distance au rouge SOS équivalente (28,4 contre 28,7). Les primitives rose/* sont prêtes : passer à B = changer deux alias (destructive, destructive-muted).
+2. **Police arabe.** IBM Plex Sans Arabic ou Noto Sans Arabic. Variable `font-family/arabic` = « à choisir ».
+3. **Display.** 36 / 44, chiffre seul. À valider sur la carte 1:470 et l’écran ETA.
+4. **Bibliothèque « AFA Design kits ».** Visible dans l’organisation, ressemble à un kit shadcn générique, non réutilisée. À confirmer.
+5. **Renommage du fichier.** L’API ne peut pas renommer le fichier : à faire à la main (« AFA · Design System »).
+6. **Barre d’onglets sur Android.** Le grand aperçu (Large Content Viewer) n’existe que sur iOS : équivalent à définir.
