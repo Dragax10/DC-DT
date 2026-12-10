@@ -224,3 +224,9 @@ Merged from roadmap §9.2 and the 2026-11-17 list (desk review Part D). Website-
 - Prototype SwiftUI de l'accueil écrit (`app-ios/`, non compilé) : **en pause** à la demande du lead. Remote Control : le Mac ne partage pas encore ses dossiers avec les sessions cloud (à revoir plus tard).
 - Retour à l'UX. En attente du lead : points 4-6 de la critique de l'accueil (titre « Mes contrats », « Déclarer un dossier » vs « sinistre », accès au profil), textes < 14 pt sur la carte, statut du contrat.
 - Prochain : décliner le style choisi sur les écrans suivants (liste et détail des contrats, feuille SOS, suivi).
+
+## 10/12 · Wireframes v2 · lot 1 (Accueil + Contrats) prêt pour la revue du lead
+- Figma « AFA · Wireframes », page « 60 · Wireframes v2 » (357:2). Sections Accueil 359:28, Contrats 362:774, Ajouter 363:1220, « À dessiner » 375:1937, composants 357:3.
+- Critic : reviews/2026-12-10-wireframes-v2-lot1.md (0 bloquant, 6 importants) → corrections appliquées (A05 trois contrats, « Tout voir », C04a/e/f/g, attestation hors ligne, E05b…).
+- En attente : revue du lead par commentaires Figma ; choix : ligne « dernière nouvelle » dans En cours, sous-titre « Hors urgence », raccourci attestation, « Ajouter » vs « Rattacher ».
+- Ensuite : lot 2 SOS.
