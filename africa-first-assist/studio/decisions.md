@@ -269,3 +269,6 @@ Source : page Notion « Back to the roots » (lead). Réponses du lead le 08/12 
 ## 10/12 · Accueil : recommandations du studio acceptées
 - **Décision (lead, « on reste sur la dernière proposition ») :** titre « Mes contrats » au-dessus de la carte ; « Déclarer un sinistre » (pas « dossier ») ; accès au profil à gauche de « Bonjour, prénom » ; textes de la carte à 14 px minimum ; statut du contrat en toutes lettres sur la carte.
 - **Suite :** adapter les wireframes à l'accueil choisi → revue du lead → version validée → on continue.
+
+## 10/12 · Wireframes v2 : où et comment
+- **Décision (lead) :** les wireframes v2 restent dans l'ancien fichier « AFA · Wireframes » (zu5soLrhCl2QgFV1IIRdXM), nouvelle page « 60 · Wireframes v2 ». Revue du lead par commentaires Figma. Travail par lots (1 Accueil + Contrats, 2 SOS, 3 Déclarer, 4 Sinistres et suivi), critic avant chaque envoi.
