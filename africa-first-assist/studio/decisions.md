@@ -272,3 +272,9 @@ Source : page Notion « Back to the roots » (lead). Réponses du lead le 08/12 
 
 ## 10/12 · Wireframes v2 : où et comment
 - **Décision (lead) :** les wireframes v2 restent dans l'ancien fichier « AFA · Wireframes » (zu5soLrhCl2QgFV1IIRdXM), nouvelle page « 60 · Wireframes v2 ». Revue du lead par commentaires Figma. Travail par lots (1 Accueil + Contrats, 2 SOS, 3 Déclarer, 4 Sinistres et suivi), critic avant chaque envoi.
+
+## 10/12 · Direction visuelle A « L'objet précieux » (gate 2)
+- **Décision :** le lead choisit la direction A du benchmark Mobbin (`research/2026-12-10-benchmark-mobbin.md`).
+- **Principe :** sombre et immersif seulement sur 3 moments forts (carte / détail contrat, ETA, SOS) ; le reste clair, façon Lemonade.
+- **Pourquoi :** effet « waouh » pour les parties prenantes sans charger les écrans de tâche (règle peak-end). Prolonge 1:466.
+- **Qui :** le lead.
