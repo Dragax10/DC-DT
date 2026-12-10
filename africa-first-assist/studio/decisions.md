@@ -259,3 +259,9 @@ Source : page Notion « Back to the roots » (lead). Réponses du lead le 08/12 
 ## 09/12 · Prototype codé iOS (SwiftUI, Xcode)
 - **Décision :** le lead veut développer l'app dans Xcode, avec un agent dans une autre session.
 - **Livrable :** prompt complet `ui/2026-12-09-prompt-app-ios.md`.
+
+## 10/12 · Direction de l'accueil choisie
+- **Décision :** le lead choisit son accueil « A · Accueil · haut de page-chosen » (Figma « AFA app design », tgdTiQ87ORt9qE1ADcS5l9, nœud 1:466) et veut continuer sur cette version.
+- **Ce qu'elle fixe :** en-tête « Bonjour, prénom » + pilule Nouveautés (diamant) ; carte contrat bleue holographique en tête de l'accueil (plus seulement dans le détail) ; « Mes actions » (Déclarer un dossier, Historique des sinistres, Ajouter un contrat) ; Nouveautés en carrousel ; SOS bouton verre surélevé, cœur rouge en dégradé.
+- **Qui :** le lead.
+- **Prompt iOS mis à jour** pour en faire la référence principale.

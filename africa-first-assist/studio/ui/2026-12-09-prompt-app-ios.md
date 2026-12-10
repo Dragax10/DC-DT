@@ -29,7 +29,8 @@ Travaille en autonomie jusqu'au bout. Compile souvent. Lance l'app dans le simul
 | `logo-afa.svg` | Le logo. Si le fichier manque, mets un emplacement réservé, sans dessiner de logo. |
 | `icones-3d/*.png` | 13 icônes 3D décoratives, dont panne, accident, santé et voyage. |
 | Captures Lemonade (`roots/img1-4.png`) | La référence visuelle. |
-| Figma `zu5soLrhCl2QgFV1IIRdXM` | La page « 50 · UI Lemonade · lot 1 » est la référence des composants et de l'accueil. Les pages 10 à 12 contiennent les wireframes de tous les écrans. La carte holographique est le nœud 313:1196 (page 41). |
+| **Figma `tgdTiQ87ORt9qE1ADcS5l9` (« AFA app design »), cadre « A · Accueil · haut de page-chosen » (1:466)** | **Référence principale, choisie par le responsable le 10/12.** Elle prime sur tout le reste en cas de conflit. |
+| Figma `zu5soLrhCl2QgFV1IIRdXM` | La page « 50 · UI Lemonade · lot 1 » sert de référence secondaire pour les composants. Les pages 10 à 12 contiennent les wireframes de tous les écrans. La carte holographique est le nœud 313:1196 (page 41). |
 
 Si tu as accès au serveur MCP Figma, lis ces pages avant de coder. Si tu ne l'as pas, appuie-toi sur ce prompt et sur les captures.
 
@@ -143,7 +144,15 @@ Construis-les avant les écrans, chacun avec une `#Preview` qui montre toutes se
 
 Pour les textes exacts et les cas d'erreur, suis `flows/2026-12-02-user-flows-a-jour.md`. Chaque écran doit avoir ses états : chargement, vide, erreur, hors ligne.
 
-### Accueil
+### Accueil (référence : cadre 1:466 du fichier « AFA app design »)
+- **En-tête blanc :** « Bonjour, Sanaa » (prénom de la personne) à gauche ; pilule « Nouveautés » avec un diamant bleu à droite. Pas de titre « Accueil ».
+- **Carte contrat bleue holographique** en tête : dégradé #0D1B5D → #153DA5 → #2564D4, rayon 23, puce holographique en haut à droite, « Contrat n° » + numéro avec copie, produit en grand, puis un encart verre avec Date d'effet · Date de fin · Bénéficiaires. Plusieurs contrats : cartes empilées, à faire défiler.
+- **« Mes actions »** : Déclarer un dossier · Historique des sinistres · Ajouter un contrat (bouton bleu rond).
+- **« Nouveautés »** : carrousel horizontal de cartes (293 × 316).
+- **SOS** : bouton verre surélevé de 72 pt, cœur rouge en dégradé #E42A44 → #C41732 → #730B20.
+- Corrections à appliquer par rapport à la maquette : aucun texte sous 14 pt sur la carte (« Contrat n° » et les libellés y sont à 9 et 11) ; la micro-impression décorative à 3 pt est masquée pour VoiceOver ; le statut du contrat (Actif / Expire bientôt / Expiré) reste visible en toutes lettres ; titre du produit en Inter, pas en DM Sans.
+
+#### Ancienne description (lot 1, à n'utiliser que si la référence ne dit rien)
 - **En-tête blanc :**
   - à gauche, le profil ;
   - à droite, le bouton pilule « Nouveautés » (mégaphone et libellé) et « ? » ;
