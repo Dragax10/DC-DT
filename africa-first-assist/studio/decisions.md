@@ -287,3 +287,8 @@ Source : page Notion « Back to the roots » (lead). Réponses du lead le 08/12 
 ## 10/12 · Barre d'onglets en verre, thèmes par type de contrat
 - **Décision (lead) :** la barre d'onglets flottante passe en verre (Verre/Barre d'onglets), comme proposé dans les fondations (section 24:3). Elle remplace la pilule blanche opaque de 1:466.
 - **Demande (lead) :** chaque type de contrat (Voyage, Auto, Santé) a son propre thème de carte, avec un motif lié. Explorations à produire, puis choix du lead.
+
+## 10/12 · Thème des cartes contrat : option 1 « Motif seul »
+- **Décision (lead) :** option 1 de la page « Explorations · Thèmes contrat » (Figma 0nyPJyWqsfgiuOHb2BlRfT, section 32:8). Même dégradé bleu AFA sur toutes les cartes ; seul le motif guilloché change selon le type (Voyage : globe et arcs de vol ; Auto : arcs de compteur ; Santé : vagues douces). Pastille icône + mot pour le type.
+- **Écartées :** option 2 (teinte par type), option 4 (carte en verre teinté), option 5 (verre Apple sur fond sombre en haut de l'accueil). L'accueil reste clair, comme dans 1:466. Le verre reste réservé à la barre d'onglets, au SOS et au panneau de la carte.
+- **Qui :** le lead.
