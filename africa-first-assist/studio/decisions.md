@@ -278,3 +278,8 @@ Source : page Notion « Back to the roots » (lead). Réponses du lead le 08/12 
 - **Principe :** sombre et immersif seulement sur 3 moments forts (carte / détail contrat, ETA, SOS) ; le reste clair, façon Lemonade.
 - **Pourquoi :** effet « waouh » pour les parties prenantes sans charger les écrans de tâche (règle peak-end). Prolonge 1:466.
 - **Qui :** le lead.
+
+## 10/12 · Design system AFA : techno et méthode
+- **Décision (lead) :** l'app sera développée en **React Native**. Le design system est construit dans le fichier Figma 0nyPJyWqsfgiuOHb2BlRfT (à renommer « AFA · Design System »), puis publié en bibliothèque par le lead.
+- **Principes :** tokens sémantiques façon shadcn (portables vers NativeWind / React Native), fondations iOS (cibles 44 pt), deux modes « Clair » et « Objet précieux » (direction A), prêt pour l'arabe (RTL), WCAG 2.2 AA.
+- **Méthode (lead, « on commence ») :** par étapes. D'abord les fondations (variables + styles de texte), revue du lead par commentaires Figma, puis les composants.

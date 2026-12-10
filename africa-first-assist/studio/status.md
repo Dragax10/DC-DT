@@ -230,3 +230,8 @@ Merged from roadmap §9.2 and the 2026-11-17 list (desk review Part D). Website-
 - Critic : reviews/2026-12-10-wireframes-v2-lot1.md (0 bloquant, 6 importants) → corrections appliquées (A05 trois contrats, « Tout voir », C04a/e/f/g, attestation hors ligne, E05b…).
 - En attente : revue du lead par commentaires Figma ; choix : ligne « dernière nouvelle » dans En cours, sous-titre « Hors urgence », raccourci attestation, « Ajouter » vs « Rattacher ».
 - Ensuite : lot 2 SOS.
+
+## 10/12 · Design system
+- En cours : fondations du design system (variables, typo) dans le fichier Figma 0nyPJyWqsfgiuOHb2BlRfT, par ui-designer, puis critic.
+- Prochaine étape : revue du lead par commentaires, puis composants.
+- En pause : A01 + C02 en direction A (reprendront avec le design system).
