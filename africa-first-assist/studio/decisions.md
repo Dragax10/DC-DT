@@ -265,3 +265,7 @@ Source : page Notion « Back to the roots » (lead). Réponses du lead le 08/12 
 - **Ce qu'elle fixe :** en-tête « Bonjour, prénom » + pilule Nouveautés (diamant) ; carte contrat bleue holographique en tête de l'accueil (plus seulement dans le détail) ; « Mes actions » (Déclarer un dossier, Historique des sinistres, Ajouter un contrat) ; Nouveautés en carrousel ; SOS bouton verre surélevé, cœur rouge en dégradé.
 - **Qui :** le lead.
 - **Prompt iOS mis à jour** pour en faire la référence principale.
+
+## 10/12 · Accueil : recommandations du studio acceptées
+- **Décision (lead, « on reste sur la dernière proposition ») :** titre « Mes contrats » au-dessus de la carte ; « Déclarer un sinistre » (pas « dossier ») ; accès au profil à gauche de « Bonjour, prénom » ; textes de la carte à 14 px minimum ; statut du contrat en toutes lettres sur la carte.
+- **Suite :** adapter les wireframes à l'accueil choisi → revue du lead → version validée → on continue.
