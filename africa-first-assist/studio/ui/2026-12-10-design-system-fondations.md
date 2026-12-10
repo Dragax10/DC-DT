@@ -1,16 +1,17 @@
-# Design system AFA · Fondations v0.2
+# Design system AFA · Fondations v0.2 (+ Verre)
 
 10 décembre 2026 · Statut : **Fondations v0.2, en revue** (revue du lead par commentaires Figma, avant les composants).
 Figma : fichier `0nyPJyWqsfgiuOHb2BlRfT` (« AFA · Design System »).
 Sources : `decisions.md` (entrées du 08/12 au 10/12), `ui/2026-12-09-prompt-app-ios.md` sections 1 et 2, référence 1:466 / 1:470 / 1:575 du fichier « AFA app design » (lecture seule).
 v0.2 applique la revue `reviews/2026-12-10-design-system-fondations.md`, sauf le choix de la couleur d’erreur (décision du lead).
+Ajout du 10/12 : le verre devient une matière visible (section **Verre 24:3**, jetons glass-*, styles Verre/*). Valeurs extraites en lecture seule de 1:575 (bouton SOS) et 1:466 (encart 1:485, barre 1:553) ; le fichier du lead n’a pas été modifié.
 
 ## Structure du fichier
 
 | Page | Contenu | Nœud |
 |---|---|---|
 | Couverture | Cadre « Couverture » : titre, Version 0.2 · 10/12/2026, « Fondations v0.2, en revue » | 0:1 / 8:2 |
-| Fondations | En-tête 15:2 · Couleurs sémantiques 15:12 · Contrastes 16:2 · **Décision du lead · Couleur d’erreur 16:514** · Couleurs primitives 17:2 · Typographie 17:238 · Espacements, rayons et tailles 17:346 · Élévation et matières 18:2 · **Code · NativeWind 18:36** · Règles et notes 18:86 | 3:2 |
+| Fondations | En-tête 15:2 · Couleurs sémantiques 15:12 · Contrastes 16:2 · **Décision du lead · Couleur d’erreur 16:514** · Couleurs primitives 17:2 · Typographie 17:238 · Espacements, rayons et tailles 17:346 · Élévation et matières 18:2 · **Verre 24:3** · Code · NativeWind 18:36 · Règles et notes 18:86 | 3:2 |
 | Composants · Patterns AFA · Documentation | vides | 3:3 · 3:4 · 3:5 |
 
 Tous les cadres de documentation sont liés aux variables : couleurs, espacements (gap et marges internes) et rayons. Aucun cadre ne rogne son contenu.
@@ -19,9 +20,9 @@ Tous les cadres de documentation sont liés aux variables : couleurs, espacement
 
 | Collection | Modes | Variables | Publication |
 |---|---|---|---|
-| Primitives | Valeur | 50 couleurs (dont 5 avec transparence) | masquées, scopes vides |
-| Sémantique | **Clair** · **Objet précieux** | 59 couleurs, toutes en alias des primitives | publiées |
-| Dimensions | Valeur | 43 (espacements, tailles, rayons, traits, typographie, flou, familles de police) | publiées |
+| Primitives | Valeur | 61 couleurs (dont 16 avec transparence) | masquées, scopes vides |
+| Sémantique | **Clair** · **Objet précieux** | 66 couleurs (dont 7 glass-*), toutes en alias des primitives | publiées |
+| Dimensions | Valeur | 45 (espacements, tailles, rayons, traits, typographie, flou, familles de police) | publiées |
 
 Syntaxe de code WEB : `var(--nom)` en kebab-case (`var(--card-foreground)`, `var(--spacing-4)`, `var(--ring-width)`). iOS et Android vides (React Native).
 
@@ -35,13 +36,13 @@ Syntaxe de code WEB : `var(--nom)` en kebab-case (`var(--card-foreground)`, `var
 | Gris | grey/50 #F5F6F8 · 100 #EEF0F3 · 200 #E6E8EC · 300 #D5D9DF · 400 #7A848F · 500 #6B7580 · 600 #55606C · 900 #1E2A36 |
 | Bleu AFA | blue/50 #EAF4FC · 300 #4DB3E6 · 500 #0275C9 · 600 #026FBE · 700 #015A9E |
 | Bleus profonds | deep/100 #C5D2EC · 200 #9AAAD0 · 300 #6F8AC9 · 500 #2564D4 · 600 #1E4BC0 · 700 #153DA5 · 750 #2E4A8C · 800 #152B6C · 900 #0D1B5D · 950 #06143D |
-| Marine | navy/500 #1F4E80 |
+| Marine | navy/500 #1F4E80 · navy/950 #0B2A45 (ombres du verre) |
 | Rouge SOS (SOS seulement) | sos/300 #E42A44 · 400 #C41732 · 500 #981222 · 700 #730B20 |
 | Vert | green/50 #E7F6EE · 400 #3CC48A · 500 #1E9E6A · 700 #157A52 · 950 #0B3524 |
 | Ambre | amber/50 #FFF4D6 · 300 #FFD27A · 700 #8A5A00 · 900 #3D2800 |
 | Orange brûlé (erreur, option A) | orange/50 #FFF1E8 · 400 #FB923C · 700 #C2410C · 950 #3B1A0E |
 | Rose foncé (erreur, option B, en attente) | rose/50 #FDF2F8 · 400 #F472B6 · 700 #BE185D |
-| Transparences | alpha/grey-900-48 (#1E2A36 · 48 %) · alpha/deep-950-64 (#06143D · 64 %) · alpha/white-72 · alpha/deep-800-72 (#152B6C · 72 %) · alpha/white-16 |
+| Transparences | alpha/grey-900-48 (#1E2A36 · 48 %) · alpha/deep-950-64 (#06143D · 64 %) · alpha/white-72 · alpha/deep-800-72 (#152B6C · 72 %) · alpha/white-16 · verre : alpha/white-62 · 85 · 55 · 60 · alpha/deep-950-40 · deep-950-85 · alpha/deep-800-85 · alpha/ice-26 (#C6DFFF · 26 %) · alpha/ink-16 · ink-10 (#0B2A45) |
 
 ### Sémantique (Clair · Objet précieux)
 
@@ -101,12 +102,20 @@ N = nouveau en v0.2. Scopes : fond = FRAME_FILL + SHAPE_FILL ; texte = TEXT_FILL
 | holo-panel | #06143D | idem | fond | Encart, à 40 % |
 | holo-shadow | #152B6C | idem | effet | Ombre, à 34 % |
 | **Composants** | | | | |
-| tab-bar N | #FFFFFF · 72 % | #152B6C · 72 % | fond | Pilule en verre, flou blur/tab-bar |
+| tab-bar N | #FFFFFF · **85 %** | #152B6C · **85 %** | fond | Pilule en verre, flou blur/tab-bar (72 % en v0.2 : trop faible pour le texte, voir Verre) |
 | tab-bar-border N | #E6E8EC | #FFFFFF · 16 % | trait | |
 | bubble-agent · -foreground N | #FFFFFF · #1E2A36 | #152B6C · #FFFFFF | fond · texte | Bulle AFA |
 | bubble-user · -foreground N | #0275C9 · #FFFFFF | idem | fond · texte | Bulle de la personne |
 | offline · offline-foreground N | #1E2A36 · #FFFFFF | #EEF0F3 · #1E2A36 | fond · texte | Bandeau « Hors ligne · mis à jour à 14:32 » |
 | skeleton N | #E6E8EC | #2E4A8C | fond | Chargement |
+| **Verre** (nouveau, VariableID 22:13 à 22:19) | | | | |
+| glass-fill | #FFFFFF · 62 % | #06143D · 40 % | fond | Matière décorative (anneau SOS, encart holo). Pas de texte dessus, sauf fond maîtrisé |
+| glass-fill-text | #FFFFFF · 85 % | #06143D · 85 % | fond | Verre qui porte du texte (minimum 85 %) |
+| glass-fill-opaque | #FFFFFF | #0D1B5D | fond | Repli « Réduire la transparence » et Android |
+| glass-border | #FFFFFF · 55 % | #C6DFFF · 26 % | trait | Contour 0,7 à 1 pt |
+| glass-highlight | #FFFFFF · 60 % | #FFFFFF · 16 % | effet | Reflet intérieur |
+| glass-shadow | #0B2A45 · 16 % | idem | effet | Ombre de l’anneau SOS |
+| glass-shadow-soft | #0B2A45 · 10 % | idem | effet | Ombre de la barre d’onglets |
 
 ### Dimensions
 
@@ -115,7 +124,7 @@ N = nouveau en v0.2. Scopes : fond = FRAME_FILL + SHAPE_FILL ; texte = TEXT_FILL
 | Espacements (base 4) | spacing/1 = 4 · 2 = 8 · 3 = 12 · 4 = 16 · 5 = 20 · 6 = 24 · 8 = 32 · 10 = 40 · 12 = 48 ; spacing/screen-margin = alias de spacing/5 | GAP seul (WIDTH_HEIGHT retiré) |
 | Tailles | size/touch-target 44 · size/sos 64 N · size/sos-glass 72 N · icon/sm 20 N · icon/md 24 N | WIDTH_HEIGHT |
 | Traits N | stroke/1 = 1 · stroke/2 = 2 · ring-width = 2 · ring-offset-width = 2 | STROKE_FLOAT |
-| Flou N | blur/tab-bar = 24 | EFFECT_FLOAT |
+| Flou N | glass-blur = 24 · glass-blur-ring = 7 · blur/tab-bar = alias de glass-blur | EFFECT_FLOAT |
 | Rayons | radius/sm 8 · md 12 · lg 16 · xl 20 · 2xl 24 · holo 23 · full 9999 | CORNER_RADIUS |
 | Tailles de texte | font-size/display 36 · title-screen 28 · title-card 22 · title-section 20 · action 17 · body 16 · small 14 | FONT_SIZE |
 | Interlignes | line-height/display **44** (était 40) · title-screen 34 · title-card 28 · title-section 26 · action 22 · body 24 · small 20 | LINE_HEIGHT |
@@ -149,6 +158,47 @@ Arabe : les interlignes devront grandir de 20 à 25 % (signes diacritiques). Une
 | Élévation/Carte holo | Ombre portée holo-shadow (#152B6C) à 34 %, y 8, flou 22 |
 | Dégradé/Holo N | Linéaire holo-start → holo-mid (55 %) → holo-end, arrêts liés aux variables |
 | Dégradé/Cœur SOS N | Linéaire sos-core-start → sos-core-mid → sos-core-end, arrêts liés ; SOS uniquement |
+| Élévation/Cœur SOS | Ombre portée #991221 · 40 %, y 4,15, flou 11,08 (valeurs de 1:575 ; SOS uniquement) |
+| Verre/Reflet contour | Trait dégradé blanc 100 % → 0 % (45 %) → 55 %, 0,7 pt intérieur (contour de 1:575) |
+| Verre/Reflet cœur SOS | Trait dégradé blanc 48 % → #FF9BA7 12 % → #6B0E1F 54 % (contour du cœur de 1:575) |
+
+## Verre (section 24:3)
+
+Le verre ne se lit que posé sur du contenu. La section montre trois scènes sur fonds chargés (dégradé holo, carte d’actualité, liste claire), avec libellé, jetons et valeurs sous chacune.
+
+| Exemple | Nœud | Jetons | Style d’effet |
+|---|---|---|---|
+| Barre d’onglets flottante (Accueil · Contrats · SOS · Sinistres · Aide, icône + libellé, SOS surélevé 72 en verre + cœur 64 rouge) | 24:21 | tab-bar (85 %), tab-bar-border, onglet actif : icône et barre en link, libellé en foreground | Verre/Barre d’onglets |
+| Bouton SOS en verre, affiché ×2, à cheval sur le holo et une liste (= 1:575) | 24:60 | glass-fill (62 %), Verre/Reflet contour 0,7 pt ; cœur Dégradé/Cœur SOS + Verre/Reflet cœur SOS 1 pt + Élévation/Cœur SOS | Verre/Anneau SOS |
+| Encart en verre sur la carte holographique | 24:72 | glass-fill (Objet précieux, 40 %), glass-border, radius/lg, textes holo-foreground et muted-foreground | Verre/Panneau |
+
+Styles d’effet :
+
+| Style | Couches (de bas en haut) |
+|---|---|
+| Verre/Anneau SOS | Ombre portée glass-shadow (#0B2A45 16 %) x 0, y 5,54, flou 16,62 · Ombre intérieure glass-highlight (blanc 60 %) y 0,69, flou 6,92 · **Effet Verre natif Figma** : givre 6,92, réfraction 0,4, profondeur 11,08, angle de lumière −45°, intensité 0,8, dispersion 0,05 (valeurs exactes de 1:575) |
+| Verre/Barre d’onglets | Ombre portée glass-shadow-soft (#0B2A45 10 %) y 10, flou 30 · Ombre intérieure glass-highlight y 1, flou 6 · Flou d’arrière-plan 24, lié à glass-blur |
+| Verre/Panneau | Ombre intérieure glass-highlight (Objet précieux : blanc 16 %) y 1, flou 4 · Flou d’arrière-plan 24, lié à glass-blur |
+
+Le givre de l’effet Verre natif ne peut pas être lié à une variable (refusé par l’API) : 6,92 est fixé, `glass-blur-ring` = 7 le documente. Couleurs des ombres et reflets liées aux jetons dans les trois styles.
+
+**Accessibilité du verre.** Calcul au pire cas, sans compter le flou (qui n’est pas garanti, et absent sur Android) :
+
+| Cas | Résultat | Règle |
+|---|---|---|
+| Clair, verre blanc 85 % sur noir | foreground 10,31:1 · muted-foreground 4,53:1 · icône link 3,69:1 | Texte possible |
+| Clair, verre blanc 72 % (ancien tab-bar) sur noir | muted-foreground 3,22:1 | Échec : tab-bar passe à 85 % |
+| Objet précieux, verre 85 % sur blanc | blanc 8,43 à 11,64:1 · muted-foreground 5,54:1 · #4DB3E6 3,57:1 (icône seulement) | Texte possible |
+| Libellé actif en bleu sur verre Clair | exigerait 94 à 98 % d’opacité | Libellé actif en foreground ; le bleu reste sur l’icône et la barre (≥ 3:1) |
+| Encart holo à 40 % (Objet précieux) | sur le dégradé holo : blanc 9,06:1 · muted 5,96:1 au pire point | Permis seulement sur fond maîtrisé ; échoue sur blanc |
+| Anneau SOS blanc 62 % | décoratif | Aucun texte dessus |
+
+- **Opacité minimale derrière du texte : 85 %** (`glass-fill-text`, `tab-bar`).
+- **Repli « Réduire la transparence »** : `glass-fill-opaque` (Clair #FFFFFF, Objet précieux #0D1B5D). Flou et effet Verre retirés ; contour et ombre gardés. Échantillon dans la section.
+
+**Écart avec la référence.** Dans 1:466, la pilule de la barre d’onglets (1:553) est blanche et **opaque** (100 %, sans flou), ombre #0B2A45 10 % y 10 flou 30, rayon 36, 353 × 72, onglets 66 × 72, emplacement SOS 77. Notre barre en verre est donc une **proposition à valider** ; l’ombre reprend la référence. L’encart 1:485 n’a pas de flou non plus (#06143D 40 %, contour #C6DFFF 26 %, rayon 16) : on a ajouté le flou 24.
+
+**Guillochis et sceau.** Le motif officiel « Holo · Motif de sécurité » de 1:470 est un composant distant que l’API n’a pas pu importer. La carte holo 18:15 et la scène 24:72 portent une **approximation** procédurale (ondes sinusoïdales, trait holo-foreground 0,5 pt, opacité 12 %, nœud 24:107). Le vrai motif et le sceau (logo en image) viendront avec le composant Carte holo.
 
 ## Focus
 
@@ -197,13 +247,18 @@ Interdits (affichés dans 16:2) :
 
 ## Code · NativeWind (React Native)
 
-1. **Variables CSS en canaux RVB** séparés par des espaces, sans hex : `:root { --background: 245 246 248; --primary: 2 117 201; }`. Dans `tailwind.config.js` : `background: 'rgb(var(--background) / <alpha-value>)'`. Les modificateurs d’opacité marchent : `bg-holo-panel/40`. Les jetons qui portent déjà une opacité (overlay, tab-bar, tab-bar-border) sont exportés en rgba complet.
+1. **Variables CSS en canaux RVB** séparés par des espaces, sans hex : `:root { --background: 245 246 248; --primary: 2 117 201; }`. Dans `tailwind.config.js` : `background: 'rgb(var(--background) / <alpha-value>)'`. Les modificateurs d’opacité marchent : `bg-holo-panel/40`. Les jetons qui portent déjà une opacité (overlay, tab-bar, tab-bar-border, glass-*) sont exportés en rgba complet.
 2. **Objet précieux s’applique à un conteneur.** Clair sur `:root` ; Objet précieux redéfinit les mêmes variables sur un sous-arbre : classe `.theme-precieux` ou `vars()` de NativeWind sur la `View` du moment fort. Pas de bascule globale, aucun lien avec le mode sombre du téléphone.
-3. **Correspondance** :
+3. **Verre en React Native** (bloc 28:2). L’effet Verre natif de Figma (réfraction, dispersion) n’existe pas en React Native : c’est le rendu cible. En code :
+   - iOS : `<BlurView>` d’`expo-blur` sous le contenu, puis un calque `glass-fill` par-dessus. `intensity` ≈ glass-blur × 2,5 (24 → 60 pour la barre et l’encart ; 7 → 20 pour l’anneau SOS), à régler sur appareil. `tint` : `light` en Clair, `dark` en Objet précieux (ou `systemChromeMaterialLight` / `Dark`).
+   - Android : flou limité et coûteux (`experimentalBlurMethod`, API 31+). Par défaut, pas de flou : `glass-fill-opaque`, contour et ombre gardés.
+   - Accessibilité : lire `AccessibilityInfo.isReduceTransparencyEnabled()` et écouter `reduceTransparencyChanged` ; si actif, `glass-fill-opaque` à la place de BlurView + glass-fill.
+   - `const opaque = Platform.OS === 'android' || reduceTransparency;`
+4. **Correspondance** :
 
 | Figma | Tailwind / NativeWind | Valeurs |
 |---|---|---|
-| Sémantique | theme.extend.colors | 59 jetons en `rgb(var(--x) / <alpha-value>)`, groupés (primary: { DEFAULT, foreground, hover, pressed }) |
+| Sémantique | theme.extend.colors | 66 jetons en `rgb(var(--x) / <alpha-value>)`, groupés (primary: { DEFAULT, foreground, hover, pressed }) |
 | spacing/* | theme.extend.spacing | 1: 4 … 12: 48, screen-margin: 20 |
 | radius/* | theme.extend.borderRadius | sm 8, md 12, lg 16, xl 20, 2xl 24, holo 23, full 9999 |
 | font-size + line-height | theme.extend.fontSize | display [36, 44], title-screen [28, 34], title-card [22, 28], title-section [20, 26], action [17, 22], body [16, 24], small [14, 20] |
@@ -211,6 +266,7 @@ Interdits (affichés dans 16:2) :
 | stroke/*, ring-* | borderWidth, ringWidth, ringOffsetWidth | 1, 2 ; 2 ; 2 |
 | icon/*, size/* | theme.extend.size | icon-sm 20, icon-md 24, touch 44, sos 64, sos-glass 72 |
 | Styles d’effet | boxShadow ou style RN | à vérifier sur Android (elevation) |
+| Verre/* · glass-* (ligne 28:5) | BlurView + classes bg-glass-* | couleurs glass-* ; glass-blur 24 et glass-blur-ring 7 (intensity ≈ × 2,5) |
 | Styles de texte | composant `<Text variant>` | classes + maxFontSizeMultiplier par style |
 
 ## Règles (affichées dans 18:86)
@@ -224,6 +280,8 @@ Interdits (affichés dans 16:2) :
 7. Focus : anneau 2 pt décalé de 2 pt.
 8. Objet précieux : 3 moments, sur un conteneur.
 9. Cibles tactiles ≥ 44 × 44 pt (48 dp Android).
+10. Texte sur verre : fond à 85 % minimum (ligne 28:9).
+11. « Réduire la transparence » et Android : verre opaque, glass-fill-opaque (ligne 28:13).
 
 Icônes : Material Symbols Rounded, glyphes de police (prennent les jetons de texte), 24 ou 20 pt, poids 400.
 RTL : auto layout, espacements logiques start / end, icônes directionnelles inversées.
@@ -236,3 +294,5 @@ RTL : auto layout, espacements logiques start / end, icônes directionnelles inv
 4. **Bibliothèque « AFA Design kits ».** Visible dans l’organisation, ressemble à un kit shadcn générique, non réutilisée. À confirmer.
 5. **Renommage du fichier.** L’API ne peut pas renommer le fichier : à faire à la main (« AFA · Design System »).
 6. **Barre d’onglets sur Android.** Le grand aperçu (Large Content Viewer) n’existe que sur iOS : équivalent à définir.
+7. **Barre d’onglets en verre ou opaque ?** La référence 1:553 est opaque. Le verre (85 %, flou 24) est une proposition : à valider.
+8. **Motif de sécurité.** Le composant distant « Holo · Motif de sécurité » n’a pas pu être importé. Publier la bibliothèque qui le contient, ou le copier dans ce fichier, pour remplacer l’approximation 24:107.
